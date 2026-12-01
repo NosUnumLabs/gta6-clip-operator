@@ -1,0 +1,145 @@
+{
+  "id": "20261201-012229-9970a9",
+  "account_id": "yt_main",
+  "platform": "youtube",
+  "campaign_id": "vicecast_own",
+  "campaign_url": "",
+  "submit_within_min": 0,
+  "after_post_note": "",
+  "source": "https://clips.twitch.tv/BusyPlacidBeefHassanChop-mEwh1NbVPtAFlS9z",
+  "vod_title": "Jason Selling It\ud83e\udd23",
+  "streamer": "0072Gaming",
+  "rights_ok": true,
+  "highlight": {
+    "start": 0.0,
+    "end": 6.5,
+    "score": 1.887,
+    "peak": 3.5,
+    "peak_rel": 3.5
+  },
+  "render": {
+    "start": 0.0,
+    "duration": 8.7,
+    "zoom": 1.099,
+    "layout": "blurfill"
+  },
+  "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-012229-9970a9.mp4",
+  "hook": "Wait for it\u2026 (0072Gaming in GTA 6)",
+  "hook_id": "s_waitforit",
+  "hook_kind": "template",
+  "edit": {
+    "bounds": [
+      0.0,
+      7.0
+    ],
+    "segments": [
+      [
+        0.0,
+        7.0
+      ]
+    ],
+    "cold_open": [
+      3.0,
+      4.7
+    ],
+    "cuts": 0
+  },
+  "captions": true,
+  "caption_words": 1,
+  "caption": "Wait for it\u2026 (0072Gaming in GTA 6)\n\n\ud83c\udfa5 0072Gaming\n\ud83c\udfa5 0072Gaming on Twitch: twitch.tv/0072gaming\n\n#gta6 #gaming #gtavi #shorts",
+  "title": "Wait for it\u2026 (0072Gaming in GTA 6) | GTA 6",
+  "disclosure_rendered": false,
+  "muted_words": 0,
+  "transcript": "You",
+  "inspect": {
+    "letterbox": 0.0,
+    "black": 0.0,
+    "hash": [
+      4957005002190218529,
+      14071451226909589053,
+      14827509636519967806,
+      9503267639499785476,
+      9503548805097309444,
+      9333611714489981316,
+      6344522962779613324,
+      14467897675495566486,
+      8531334397330515181,
+      12001050723444100236,
+      8879150191036747976,
+      17883621365461380444
+    ],
+    "mean_db": -26.2,
+    "duration": 54.421033
+  },
+  "status": "rejected",
+  "created": "2026-12-01T01:23:03.640321",
+  "checks": {
+    "no_story_spoiler": true,
+    "no_licensed_music": null,
+    "footage_rights_ok": true,
+    "disclosure_ok": true
+  },
+  "quality": 0.294,
+  "reaction_score": 0,
+  "compliance": {
+    "platform_allowed": {
+      "pass": true,
+      "why": ""
+    },
+    "campaign_window": {
+      "pass": true,
+      "why": ""
+    },
+    "source_authorized": {
+      "pass": true,
+      "why": ""
+    },
+    "duration": {
+      "pass": true,
+      "why": ""
+    },
+    "captions_present": {
+      "pass": false,
+      "why": "no clean subtitles (too little detected speech)"
+    },
+    "transcript_safe": {
+      "pass": true,
+      "why": ""
+    },
+    "title_clean": {
+      "pass": true,
+      "why": ""
+    },
+    "no_spoiler_in_title": {
+      "pass": true,
+      "why": ""
+    },
+    "title_accurate": {
+      "pass": true,
+      "why": ""
+    },
+    "unique_to_campaign": {
+      "pass": true,
+      "why": ""
+    },
+    "daily_cap": {
+      "pass": true,
+      "why": ""
+    },
+    "quality_floor": {
+      "pass": false,
+      "why": "quality 0.29 below floor"
+    }
+  },
+  "twitch_clip": {
+    "slug": "BusyPlacidBeefHassanChop-mEwh1NbVPtAFlS9z",
+    "views": 714,
+    "login": "0072gaming",
+    "title": "Jason Selling It\ud83e\udd23"
+  },
+  "reject_reasons": [
+    "captions_present: no clean subtitles (too little detected speech)",
+    "quality_floor: quality 0.29 below floor",
+    "no_reaction: only 0 reaction words within 4 s of the peak"
+  ]
+}

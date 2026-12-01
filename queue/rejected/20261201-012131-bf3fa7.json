@@ -1,0 +1,147 @@
+{
+  "id": "20261201-012131-bf3fa7",
+  "account_id": "yt_main",
+  "platform": "youtube",
+  "campaign_id": "vicecast_own",
+  "campaign_url": "",
+  "submit_within_min": 0,
+  "after_post_note": "",
+  "source": "https://clips.twitch.tv/InexpensiveAlluringWebChefFrank-LdC22UryYV712Jic",
+  "vod_title": "NickEh30 got the Breakup + Failed Penthouse Ending",
+  "streamer": "NickEh30",
+  "rights_ok": true,
+  "highlight": {
+    "start": 26.0,
+    "end": 36.0,
+    "score": 1.534,
+    "peak": 33.0,
+    "peak_rel": 33.0
+  },
+  "render": {
+    "start": 0.0,
+    "duration": 15.37,
+    "zoom": 1.076,
+    "layout": "blurfill"
+  },
+  "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-012131-bf3fa7.mp4",
+  "hook": "\u201cMy god you don't have a lot of\u2026\u201d",
+  "hook_id": "quote",
+  "hook_kind": "quote",
+  "edit": {
+    "bounds": [
+      25.24,
+      40.37
+    ],
+    "segments": [
+      [
+        25.24,
+        32.28
+      ],
+      [
+        33.75,
+        40.37
+      ]
+    ],
+    "cold_open": [
+      32.5,
+      34.2
+    ],
+    "cuts": 1
+  },
+  "captions": true,
+  "caption_words": 18,
+  "caption": "\u201cMy god you don't have a lot of\u2026\u201d\n\n\ud83c\udfa5 NickEh30\n\ud83c\udfa5 NickEh30 on Twitch: twitch.tv/nickeh30\n\n#gtavi #gta6 #shorts #gaming",
+  "title": "NickEh30: \u201cMy god you don't have a lot of\u2026\u201d | GTA 6",
+  "disclosure_rendered": false,
+  "muted_words": 0,
+  "transcript": "oh my gosh what no oh he's dead oh that was sad wait defend Jason stay down oh my god you don't have a lot of time defend no no after all that no I that I would have been too sad of an ending if we just sat there and let Jason do the thing. I couldn't do that that actually would have made me sad. I'm not gonna lie",
+  "inspect": {
+    "letterbox": 0.167,
+    "black": 0.0,
+    "hash": [
+      417086036584950769,
+      2315591495569709875,
+      5477222685343159830,
+      17510843122094051914,
+      17348165456736953390,
+      14909932654103159268,
+      9180843953130581887,
+      18229693758874376664,
+      5633128886276491504,
+      14323077564349342924,
+      378588310714976273,
+      153161432937039000
+    ],
+    "mean_db": -17.8,
+    "duration": 60.01
+  },
+  "status": "rejected",
+  "created": "2026-12-01T01:22:29.172369",
+  "checks": {
+    "no_story_spoiler": true,
+    "no_licensed_music": null,
+    "footage_rights_ok": true,
+    "disclosure_ok": true
+  },
+  "quality": 0.662,
+  "reaction_score": 3,
+  "compliance": {
+    "platform_allowed": {
+      "pass": true,
+      "why": ""
+    },
+    "campaign_window": {
+      "pass": true,
+      "why": ""
+    },
+    "source_authorized": {
+      "pass": true,
+      "why": ""
+    },
+    "duration": {
+      "pass": true,
+      "why": ""
+    },
+    "captions_present": {
+      "pass": true,
+      "why": ""
+    },
+    "transcript_safe": {
+      "pass": true,
+      "why": ""
+    },
+    "title_clean": {
+      "pass": true,
+      "why": ""
+    },
+    "no_spoiler_in_title": {
+      "pass": true,
+      "why": ""
+    },
+    "title_accurate": {
+      "pass": true,
+      "why": ""
+    },
+    "unique_to_campaign": {
+      "pass": true,
+      "why": ""
+    },
+    "daily_cap": {
+      "pass": true,
+      "why": ""
+    },
+    "quality_floor": {
+      "pass": true,
+      "why": ""
+    }
+  },
+  "twitch_clip": {
+    "slug": "InexpensiveAlluringWebChefFrank-LdC22UryYV712Jic",
+    "views": 917,
+    "login": "nickeh30",
+    "title": "NickEh30 got the Breakup + Failed Penthouse Ending"
+  },
+  "reject_reasons": [
+    "spoiler: VOD title contains 'ending'"
+  ]
+}

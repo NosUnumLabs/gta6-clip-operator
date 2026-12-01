@@ -451,3 +451,8 @@
 2026-12-01 01:19:45 [clip] HasanAbi 'OH SHIT' (1112 views) -> pending
 2026-12-01 01:20:15 [gate] reject 20261201-011945-fc16f6 (yourragegaming): no_reaction: only 0 reaction words within 4 s of the peak
 2026-12-01 01:20:23 [cycle] made=2 approved=0 scheduled=0 posted=0 learned=0
+2026-12-01 01:21:31 [clip] twitch returned 49 clips; top: ohnePixel 7904v EN, NickEh30 4215v EN, BauPenner 3981v DE, ZoReee 3037v EN, ironmouse 2669v EN
+2026-12-01 01:21:31 [clip] 2 new clips pass filters
+2026-12-01 01:22:29 [gate] reject 20261201-012131-bf3fa7 (NickEh30): spoiler: VOD title contains 'ending'
+2026-12-01 01:23:03 [gate] reject 20261201-012229-9970a9 (0072Gaming): captions_present: no clean subtitles (too little detected speech); quality_floor: quality 0.29 below floor; no_reaction: only 0 reaction words within 4 s of the peak
+2026-12-01 01:23:03 [cycle] made=0 approved=0 scheduled=0 posted=0 learned=0
