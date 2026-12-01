@@ -47,3 +47,9 @@
 ## 2026-12-01 run 5: 0 approved, 1 rejected (vicecast_own)
 - 20261201-143955-a57c50 REJECT (avg 4.0): Yoon_Froggy - NPC carjacks her car; frame one is decent (NPC climbing in) but captions are garbled ("you're going to kill me, NPC" -> "YOU'RE GOING" / "ME, NPC!", which then freezes ~4 s over other audio), cut ends mid-sentence ("Dude, that..."), back half is the car driving off with no reaction; blurfill, face a thumbnail; template hook "wasn't ready for this".
 - SYSTEMIC: caption renderer drops words and holds the last caption over later speech (only 6 caption words for 7 s); blurfill still the own-channel layout (issue open); edit ends at a fixed 7 s window instead of a sentence/reaction boundary.
+
+## 2026-12-01 run 6: 0 approved, 3 rejected (vicecast_own)
+- 20261201-174034-ec159e REJECT (avg 4.5): ohnePixel wrecked Bugatti - fixed 7 s cut ends mid-sentence ("That ain't even a car no...") before the punchline ("not paying 6k... a bugari is a bugari"); blurfill, face an inset; template "Wait for it..." hook. Re-cut to ~18 s ending after "a bugari is a bugari".
+- 20261201-174051-243ba1 REJECT (avg 1.75): CohhCarnage - story cutscene (Todd dialogue subtitle) with no visible reaction, then ~4.5 s pause-map dead air under a frozen "OFF OH" caption; quote hook; reaction_score 1.
+- 20261201-174127-f84b40 REJECT (avg 3.0): BanksAtkin bank "glitch" not visible on screen; frame one = armed robber over downed NPCs; caption "RIGHT THERE'S" frozen ~4.5 s, last 3.5 s uncaptioned; flat reaction, tiny face; template hook.
+- SYSTEMIC: 3/3 blurfill again (issue #2). Edit timing: 2/3 renders are exactly 7.0 s (min length) and end mid-sentence; caption renderer freezes a word pair over later speech/dead air (2/3, also a57c50 last run). No cutscene/pause-map detection. quality_floor still passes reaction_score 1. Opened issue for edit window + caption freeze.
