@@ -1,0 +1,140 @@
+{
+  "id": "20261201-174254-951a55",
+  "account_id": "yt_main",
+  "platform": "youtube",
+  "campaign_id": "vicecast_own",
+  "campaign_url": "",
+  "submit_within_min": 0,
+  "after_post_note": "",
+  "source": "https://clips.twitch.tv/CorrectSullenFoxShadyLulu-xtyeuqtUa10BOQMC",
+  "vod_title": "NPC Plane Crash in GTA6",
+  "streamer": "BanksAtkin",
+  "rights_ok": true,
+  "highlight": {
+    "start": 18.5,
+    "end": 28.5,
+    "score": 1.5,
+    "peak": 25.5,
+    "peak_rel": 25.5
+  },
+  "render": {
+    "start": 0.0,
+    "duration": 6.2,
+    "zoom": 1.048,
+    "layout": "blurfill"
+  },
+  "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-174254-951a55.mp4",
+  "hook": "BanksAtkin wasn't ready for this",
+  "hook_id": "s_notready",
+  "hook_kind": "template",
+  "edit": {
+    "bounds": [
+      26.7,
+      33.7
+    ],
+    "segments": [
+      [
+        26.7,
+        33.7
+      ]
+    ],
+    "cold_open": null,
+    "cuts": 0
+  },
+  "captions": true,
+  "caption_words": 10,
+  "caption": "BanksAtkin wasn't ready for this\n\n\ud83c\udfa5 BanksAtkin\n\ud83c\udfa5 BanksAtkin on Twitch: twitch.tv/banksatkin\n\n#gtavi #gta6 #shorts #gaming",
+  "title": "BanksAtkin wasn't ready for this | GTA 6",
+  "disclosure_rendered": false,
+  "muted_words": 0,
+  "transcript": "Fuck was that yo that plane by the crash gang. No way he's about a crash bro. He's about a crash Oh my god, what the fuck nah, that is crazy",
+  "inspect": {
+    "letterbox": 0.0,
+    "black": 0.0,
+    "hash": [
+      13889366362417851847,
+      17653766361012474467,
+      18446742394308980679,
+      17261344080046042343,
+      14109739124666559974,
+      14118658099534327271,
+      16492397120065432259,
+      10142666889477409223,
+      17413412525843508455,
+      16062929058349934307,
+      15037983372249918735,
+      13308666600215268430
+    ],
+    "mean_db": -26.0,
+    "duration": 32.833333
+  },
+  "status": "rejected",
+  "created": "2026-12-01T17:43:05.193509",
+  "checks": {
+    "no_story_spoiler": true,
+    "no_licensed_music": null,
+    "footage_rights_ok": true,
+    "disclosure_ok": true
+  },
+  "quality": 0.721,
+  "reaction_score": 3,
+  "compliance": {
+    "platform_allowed": {
+      "pass": true,
+      "why": ""
+    },
+    "campaign_window": {
+      "pass": true,
+      "why": ""
+    },
+    "source_authorized": {
+      "pass": true,
+      "why": ""
+    },
+    "duration": {
+      "pass": false,
+      "why": "6.2s outside 7-20s"
+    },
+    "captions_present": {
+      "pass": true,
+      "why": ""
+    },
+    "transcript_safe": {
+      "pass": true,
+      "why": ""
+    },
+    "title_clean": {
+      "pass": true,
+      "why": ""
+    },
+    "no_spoiler_in_title": {
+      "pass": true,
+      "why": ""
+    },
+    "title_accurate": {
+      "pass": true,
+      "why": ""
+    },
+    "unique_to_campaign": {
+      "pass": true,
+      "why": ""
+    },
+    "daily_cap": {
+      "pass": true,
+      "why": ""
+    },
+    "quality_floor": {
+      "pass": true,
+      "why": ""
+    }
+  },
+  "twitch_clip": {
+    "slug": "CorrectSullenFoxShadyLulu-xtyeuqtUa10BOQMC",
+    "views": 503,
+    "login": "banksatkin",
+    "title": "NPC Plane Crash in GTA6"
+  },
+  "reject_reasons": [
+    "duration: 6.2s outside 7-20s"
+  ]
+}

@@ -508,3 +508,14 @@
 2026-12-01 15:36:42 [clip] twitch returned 49 clips; top: lilypichu 4990v EN, HappyDies 2574v RU, sashagrey 1844v EN, bratishkinOFF 1507v RU, alanzoka 1308v PT
 2026-12-01 15:36:42 [clip] 0 new clips pass filters
 2026-12-01 15:36:42 [cycle] made=0 approved=0 scheduled=0 posted=0 learned=0
+2026-12-01 17:40:34 [clip] twitch returned 50 clips; top: ohnePixel 10233v EN, lilypichu 6182v EN, HappyDies 2655v RU, sashagrey 1963v EN, alanzoka 1620v PT
+2026-12-01 17:40:34 [clip] 8 new clips pass filters
+2026-12-01 17:40:51 [clip] ohnePixel 'A gatti is a gatii' (10233 views) -> pending
+2026-12-01 17:41:15 [clip] CohhCarnage 'Cohh witnesses the most Florida Man mome' (959 views) -> pending
+2026-12-01 17:41:27 [gate] reject 20261201-174115-c6ae86 (EpicVoyages): quality_floor: quality 0.25 below floor
+2026-12-01 17:41:39 [clip] BanksAtkin 'Bank Robbery GLITCH GTA6' (770 views) -> pending
+2026-12-01 17:42:31 [gate] reject 20261201-174139-df689f (MissMikkaa): captions_present: no clean subtitles (too little detected speech); quality_floor: quality 0.51 below floor
+2026-12-01 17:42:37 [gate] reject 20261201-174231-43d901 (ohnePixel): duration: 3.5s outside 7-20s
+2026-12-01 17:42:54 [gate] reject 20261201-174237-6da04b (RealKatieB): no_reaction: only 0 reaction words within 4 s of the peak
+2026-12-01 17:43:05 [gate] reject 20261201-174254-951a55 (BanksAtkin): duration: 6.2s outside 7-20s
+2026-12-01 17:43:11 [cycle] made=3 approved=0 scheduled=0 posted=0 learned=0

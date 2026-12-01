@@ -1,0 +1,144 @@
+{
+  "id": "20261201-174139-df689f",
+  "account_id": "yt_main",
+  "platform": "youtube",
+  "campaign_id": "vicecast_own",
+  "campaign_url": "",
+  "submit_within_min": 0,
+  "after_post_note": "",
+  "source": "https://clips.twitch.tv/GrotesqueGenerousClamJebaited-Wzt7VpTnfA-v_Wjm",
+  "vod_title": "Gravity fought back",
+  "streamer": "MissMikkaa",
+  "rights_ok": true,
+  "highlight": {
+    "start": 30.0,
+    "end": 40.0,
+    "score": 1.769,
+    "peak": 37.0,
+    "peak_rel": 37.0
+  },
+  "render": {
+    "start": 0.0,
+    "duration": 10.5,
+    "zoom": 1.085,
+    "layout": "blurfill"
+  },
+  "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-174139-df689f.mp4",
+  "hook": "\u201cGood luck, Shakespeare!\u201d",
+  "hook_id": "quote",
+  "hook_kind": "quote",
+  "edit": {
+    "bounds": [
+      32.66,
+      41.46
+    ],
+    "segments": [
+      [
+        32.66,
+        41.46
+      ]
+    ],
+    "cold_open": [
+      36.5,
+      38.2
+    ],
+    "cuts": 0
+  },
+  "captions": true,
+  "caption_words": 5,
+  "caption": "\u201cGood luck, Shakespeare!\u201d\n\n\ud83c\udfa5 MissMikkaa\n\ud83c\udfa5 MissMikkaa on Twitch: twitch.tv/missmikkaa\n\n#shorts #gaming #gtavi #gta6",
+  "title": "MissMikkaa: \u201cGood luck, Shakespeare!\u201d | GTA 6",
+  "disclosure_rendered": false,
+  "muted_words": 0,
+  "transcript": "Oh no. It's turning left positively. Help, help, help, help, help, help, help, help, help, help, help, help, help! It's not stuck yet. Oh, oh oh, oh, oh. Good luck, Lucia. Good luck, Shakespeare! No! I got him. Why did that happen? Couldn't have just gone down? Geez! Now I'm on muddy! Ooh!",
+  "inspect": {
+    "letterbox": 0.0,
+    "black": 0.0,
+    "hash": [
+      9825963719898558166,
+      10252416680213771982,
+      10921612623779712710,
+      11498214233847350982,
+      17358816829787574216,
+      15523113425467543342,
+      17723896055089319176,
+      2057809195726434046,
+      13598125118552002286,
+      9512033273842801310,
+      54824699474779734,
+      1729382283385931288
+    ],
+    "mean_db": -22.9,
+    "duration": 60.01
+  },
+  "status": "rejected",
+  "created": "2026-12-01T17:42:31.254481",
+  "checks": {
+    "no_story_spoiler": true,
+    "no_licensed_music": null,
+    "footage_rights_ok": true,
+    "disclosure_ok": true
+  },
+  "quality": 0.508,
+  "reaction_score": 2,
+  "compliance": {
+    "platform_allowed": {
+      "pass": true,
+      "why": ""
+    },
+    "campaign_window": {
+      "pass": true,
+      "why": ""
+    },
+    "source_authorized": {
+      "pass": true,
+      "why": ""
+    },
+    "duration": {
+      "pass": true,
+      "why": ""
+    },
+    "captions_present": {
+      "pass": false,
+      "why": "no clean subtitles (too little detected speech)"
+    },
+    "transcript_safe": {
+      "pass": true,
+      "why": ""
+    },
+    "title_clean": {
+      "pass": true,
+      "why": ""
+    },
+    "no_spoiler_in_title": {
+      "pass": true,
+      "why": ""
+    },
+    "title_accurate": {
+      "pass": true,
+      "why": ""
+    },
+    "unique_to_campaign": {
+      "pass": true,
+      "why": ""
+    },
+    "daily_cap": {
+      "pass": true,
+      "why": ""
+    },
+    "quality_floor": {
+      "pass": false,
+      "why": "quality 0.51 below floor"
+    }
+  },
+  "twitch_clip": {
+    "slug": "GrotesqueGenerousClamJebaited-Wzt7VpTnfA-v_Wjm",
+    "views": 628,
+    "login": "missmikkaa",
+    "title": "Gravity fought back"
+  },
+  "reject_reasons": [
+    "captions_present: no clean subtitles (too little detected speech)",
+    "quality_floor: quality 0.51 below floor"
+  ]
+}

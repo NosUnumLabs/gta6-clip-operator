@@ -1,0 +1,140 @@
+{
+  "id": "20261201-174237-6da04b",
+  "account_id": "yt_main",
+  "platform": "youtube",
+  "campaign_id": "vicecast_own",
+  "campaign_url": "",
+  "submit_within_min": 0,
+  "after_post_note": "",
+  "source": "https://clips.twitch.tv/LuckySaltyPuppyDancingBanana-U-Aj5WPWs_KxbLah",
+  "vod_title": "LMAO",
+  "streamer": "RealKatieB",
+  "rights_ok": true,
+  "highlight": {
+    "start": 11.5,
+    "end": 21.5,
+    "score": 1.5,
+    "peak": 18.5,
+    "peak_rel": 18.5
+  },
+  "render": {
+    "start": 0.0,
+    "duration": 8.54,
+    "zoom": 1.12,
+    "layout": "blurfill"
+  },
+  "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-174237-6da04b.mp4",
+  "hook": "RealKatieB vs Vice City",
+  "hook_id": "s_vicecity",
+  "hook_kind": "template",
+  "edit": {
+    "bounds": [
+      17.17,
+      25.71
+    ],
+    "segments": [
+      [
+        17.17,
+        25.71
+      ]
+    ],
+    "cold_open": null,
+    "cuts": 0
+  },
+  "captions": true,
+  "caption_words": 13,
+  "caption": "RealKatieB vs Vice City\n\n\ud83c\udfa5 RealKatieB\n\ud83c\udfa5 RealKatieB on Twitch: twitch.tv/realkatieb\n\n#gtavi #shorts #gaming #gta6",
+  "title": "RealKatieB vs Vice City | GTA 6",
+  "disclosure_rendered": false,
+  "muted_words": 0,
+  "transcript": "I'm in heaven. It's the gun had to reload Don't shoot just threaten, but what if they have a gun at me? I didn't mean to shoot but",
+  "inspect": {
+    "letterbox": 0.0,
+    "black": 0.283,
+    "hash": [
+      17578240270245590256,
+      0,
+      0,
+      0,
+      17629536174108500000,
+      7564073616936051452,
+      15686216589164296821,
+      16877517366180130620,
+      10334454268511335216,
+      11410569166184263547,
+      14746514094276812848,
+      15897181816799961136
+    ],
+    "mean_db": -35.3,
+    "duration": 30.016
+  },
+  "status": "rejected",
+  "created": "2026-12-01T17:42:54.971656",
+  "checks": {
+    "no_story_spoiler": true,
+    "no_licensed_music": null,
+    "footage_rights_ok": true,
+    "disclosure_ok": true
+  },
+  "quality": 0.74,
+  "reaction_score": 0,
+  "compliance": {
+    "platform_allowed": {
+      "pass": true,
+      "why": ""
+    },
+    "campaign_window": {
+      "pass": true,
+      "why": ""
+    },
+    "source_authorized": {
+      "pass": true,
+      "why": ""
+    },
+    "duration": {
+      "pass": true,
+      "why": ""
+    },
+    "captions_present": {
+      "pass": true,
+      "why": ""
+    },
+    "transcript_safe": {
+      "pass": true,
+      "why": ""
+    },
+    "title_clean": {
+      "pass": true,
+      "why": ""
+    },
+    "no_spoiler_in_title": {
+      "pass": true,
+      "why": ""
+    },
+    "title_accurate": {
+      "pass": true,
+      "why": ""
+    },
+    "unique_to_campaign": {
+      "pass": true,
+      "why": ""
+    },
+    "daily_cap": {
+      "pass": true,
+      "why": ""
+    },
+    "quality_floor": {
+      "pass": true,
+      "why": ""
+    }
+  },
+  "twitch_clip": {
+    "slug": "LuckySaltyPuppyDancingBanana-U-Aj5WPWs_KxbLah",
+    "views": 555,
+    "login": "realkatieb",
+    "title": "LMAO"
+  },
+  "reject_reasons": [
+    "no_reaction: only 0 reaction words within 4 s of the peak"
+  ]
+}
