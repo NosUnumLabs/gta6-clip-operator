@@ -119,7 +119,7 @@ def new_vods(campaign, limit=3):
             if src["url"].startswith("twitch-top-clips:"):
                 rows = twitch_top_clips(src["url"].split(":", 1)[1], src.get("period", "LAST_DAY"))
                 rows = [v for v in rows if v["views"] >= src.get("min_views", 0)
-                        and (not src.get("languages") or (v.get("language") or "").split("-")[0] in src["languages"])
+                        and (not src.get("languages") or (v.get("language") or "").split("-")[0].lower() in [x.lower() for x in src["languages"]])
                         and v["login"] not in src.get("exclude", [])]
                 for v in rows:
                     if v["id"] not in s["processed"]:
