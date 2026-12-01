@@ -488,3 +488,6 @@
 2026-12-01 10:39:36 [clip] Swagg 'dont drive slow' (544 views) -> pending
 2026-12-01 10:40:13 [gate] reject 20261201-103936-517e0d (Fanum): captions_present: no clean subtitles (too little detected speech); quality_floor: quality 0.43 below floor; no_reaction: only 0 reaction words within 4 s of the peak
 2026-12-01 10:40:16 [cycle] made=1 approved=0 scheduled=0 posted=0 learned=0
+2026-12-01 10:57:31 [clip] twitch listing failed: twitch gql: {'errors': [{'message': 'service error', 'path': ['game', 'clips']}], 'data': {'game': {'clips': None}}, 'extensions': {'durationMilliseconds': 9, 'requestID': '01M8RM1AMH7QQ9V2NMCMRKJRE3'}}
+2026-12-01 10:57:31 [clip] 0 new clips pass filters
+2026-12-01 10:57:31 [cycle] made=0 approved=0 scheduled=0 posted=0 learned=0
