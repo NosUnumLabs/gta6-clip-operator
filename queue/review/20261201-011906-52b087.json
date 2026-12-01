@@ -1,0 +1,146 @@
+{
+  "id": "20261201-011906-52b087",
+  "account_id": "yt_main",
+  "platform": "youtube",
+  "campaign_id": "vicecast_own",
+  "campaign_url": "",
+  "submit_within_min": 0,
+  "after_post_note": "",
+  "source": "https://clips.twitch.tv/AltruisticCrackyEchidnaANELE-Ycfmd1FteqED-ajQ",
+  "vod_title": "OH SHIT",
+  "streamer": "HasanAbi",
+  "rights_ok": true,
+  "highlight": {
+    "start": 16.5,
+    "end": 26.5,
+    "score": 1.5,
+    "peak": 23.5,
+    "peak_rel": 23.5
+  },
+  "render": {
+    "start": 0.0,
+    "duration": 9.57,
+    "zoom": 1.008,
+    "layout": "blurfill"
+  },
+  "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-011906-52b087.mp4",
+  "hook": "HasanAbi's first hours in GTA 6",
+  "hook_id": "s_firsthour",
+  "hook_kind": "template",
+  "edit": {
+    "bounds": [
+      17.37,
+      28.43
+    ],
+    "segments": [
+      [
+        17.37,
+        19.93
+      ],
+      [
+        23.15,
+        28.43
+      ]
+    ],
+    "cold_open": [
+      23.0,
+      24.7
+    ],
+    "cuts": 1
+  },
+  "captions": true,
+  "caption_words": 14,
+  "caption": "HasanAbi's first hours in GTA 6\n\n\ud83c\udfa5 HasanAbi\n\ud83c\udfa5 HasanAbi on Twitch: twitch.tv/hasanabi\n\n#shorts #gta6 #gtavi #gaming",
+  "title": "HasanAbi's first hours in GTA 6 | GTA 6",
+  "disclosure_rendered": false,
+  "muted_words": 0,
+  "transcript": "Son of a bitch no longer professional amount wait is that what that means?",
+  "inspect": {
+    "letterbox": 0.0,
+    "black": 0.017,
+    "hash": [
+      17855554000939571396,
+      14837652882012306544,
+      13030847680635368032,
+      6220751248958836034,
+      15123034600256478930,
+      8203527160392874480,
+      18003675873757923484,
+      8866858539669048666,
+      12617722327768172439,
+      4046030499383796846,
+      15679440221076904929,
+      2695197025738050892
+    ],
+    "mean_db": -22.8,
+    "duration": 30.016
+  },
+  "status": "review",
+  "created": "2026-12-01T01:19:45.466289",
+  "checks": {
+    "no_story_spoiler": true,
+    "no_licensed_music": null,
+    "footage_rights_ok": true,
+    "disclosure_ok": true
+  },
+  "quality": 0.72,
+  "reaction_score": 3,
+  "compliance": {
+    "platform_allowed": {
+      "pass": true,
+      "why": ""
+    },
+    "campaign_window": {
+      "pass": true,
+      "why": ""
+    },
+    "source_authorized": {
+      "pass": true,
+      "why": ""
+    },
+    "duration": {
+      "pass": true,
+      "why": ""
+    },
+    "captions_present": {
+      "pass": true,
+      "why": ""
+    },
+    "transcript_safe": {
+      "pass": true,
+      "why": ""
+    },
+    "title_clean": {
+      "pass": true,
+      "why": ""
+    },
+    "no_spoiler_in_title": {
+      "pass": true,
+      "why": ""
+    },
+    "title_accurate": {
+      "pass": true,
+      "why": ""
+    },
+    "unique_to_campaign": {
+      "pass": true,
+      "why": ""
+    },
+    "daily_cap": {
+      "pass": true,
+      "why": ""
+    },
+    "quality_floor": {
+      "pass": true,
+      "why": ""
+    }
+  },
+  "twitch_clip": {
+    "slug": "AltruisticCrackyEchidnaANELE-Ycfmd1FteqED-ajQ",
+    "views": 1112,
+    "login": "hasanabi",
+    "title": "OH SHIT"
+  },
+  "value": 0.7653,
+  "review_asset": "draft:review-queue/yt_main__20261201-011906-52b087.mp4"
+}

@@ -1,0 +1,146 @@
+{
+  "id": "20261201-011736-11f6d1",
+  "account_id": "yt_main",
+  "platform": "youtube",
+  "campaign_id": "vicecast_own",
+  "campaign_url": "",
+  "submit_within_min": 0,
+  "after_post_note": "",
+  "source": "https://clips.twitch.tv/NurturingNastyOilUncleNox-lQuORqwPuYP08MN3",
+  "vod_title": "Ironmouse encountered a creepy ghost in GTA 6",
+  "streamer": "ironmouse",
+  "rights_ok": true,
+  "highlight": {
+    "start": 37.5,
+    "end": 47.5,
+    "score": 2.063,
+    "peak": 44.5,
+    "peak_rel": 44.5
+  },
+  "render": {
+    "start": 0.0,
+    "duration": 11.7,
+    "zoom": 1.026,
+    "layout": "blurfill"
+  },
+  "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-011736-11f6d1.mp4",
+  "hook": "Chat lost it at this part",
+  "hook_id": "s_chat",
+  "hook_kind": "template",
+  "edit": {
+    "bounds": [
+      37.5,
+      47.5
+    ],
+    "segments": [
+      [
+        37.5,
+        47.5
+      ]
+    ],
+    "cold_open": [
+      44.0,
+      45.7
+    ],
+    "cuts": 0
+  },
+  "captions": false,
+  "caption_words": 0,
+  "caption": "Chat lost it at this part\n\n\ud83c\udfa5 ironmouse\n\ud83c\udfa5 ironmouse on Twitch: twitch.tv/ironmouse\n\n#gta6 #gaming #shorts #gtavi",
+  "title": "Chat lost it at this part | GTA 6",
+  "disclosure_rendered": false,
+  "muted_words": 0,
+  "transcript": "uh oh my god what the fuck am i inside a hill",
+  "inspect": {
+    "letterbox": 0.0,
+    "black": 0.242,
+    "hash": [
+      16181586082012646583,
+      8276989322561111267,
+      1880827932399047495,
+      7234825985306436689,
+      18258825308498356241,
+      9132874518478427911,
+      17325480584949173803,
+      16195164922333534033,
+      229250605042716,
+      16753601998151492367,
+      16753602547915694861,
+      871734707586231455
+    ],
+    "mean_db": -19.4,
+    "duration": 60.01
+  },
+  "status": "rejected",
+  "created": "2026-12-01T01:18:16.075292",
+  "checks": {
+    "no_story_spoiler": true,
+    "no_licensed_music": null,
+    "footage_rights_ok": true,
+    "disclosure_ok": true
+  },
+  "quality": 0.43,
+  "reaction_score": 0,
+  "compliance": {
+    "platform_allowed": {
+      "pass": true,
+      "why": ""
+    },
+    "campaign_window": {
+      "pass": true,
+      "why": ""
+    },
+    "source_authorized": {
+      "pass": true,
+      "why": ""
+    },
+    "duration": {
+      "pass": true,
+      "why": ""
+    },
+    "captions_present": {
+      "pass": false,
+      "why": "no clean subtitles (too little detected speech)"
+    },
+    "transcript_safe": {
+      "pass": true,
+      "why": ""
+    },
+    "title_clean": {
+      "pass": true,
+      "why": ""
+    },
+    "no_spoiler_in_title": {
+      "pass": true,
+      "why": ""
+    },
+    "title_accurate": {
+      "pass": true,
+      "why": ""
+    },
+    "unique_to_campaign": {
+      "pass": true,
+      "why": ""
+    },
+    "daily_cap": {
+      "pass": true,
+      "why": ""
+    },
+    "quality_floor": {
+      "pass": false,
+      "why": "quality 0.43 below floor"
+    }
+  },
+  "twitch_clip": {
+    "slug": "NurturingNastyOilUncleNox-lQuORqwPuYP08MN3",
+    "views": 2657,
+    "login": "ironmouse",
+    "title": "Ironmouse encountered a creepy ghost in GTA 6"
+  },
+  "reject_reasons": [
+    "technical: duration 60.0s out of range",
+    "captions_present: no clean subtitles (too little detected speech)",
+    "quality_floor: quality 0.43 below floor",
+    "no_reaction: only 0 reaction words within 4 s of the peak"
+  ]
+}

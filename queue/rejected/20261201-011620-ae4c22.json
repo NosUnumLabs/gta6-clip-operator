@@ -1,0 +1,148 @@
+{
+  "id": "20261201-011620-ae4c22",
+  "account_id": "yt_main",
+  "platform": "youtube",
+  "campaign_id": "vicecast_own",
+  "campaign_url": "",
+  "submit_within_min": 0,
+  "after_post_note": "",
+  "source": "https://clips.twitch.tv/MushyRamshackleWaterFunRun-Fztfk7M2t1maMZyc",
+  "vod_title": "NickEh30's thoughts on GTA 6 after completing it in 128 hours",
+  "streamer": "NickEh30",
+  "rights_ok": true,
+  "highlight": {
+    "start": 14.0,
+    "end": 24.0,
+    "score": 1.5,
+    "peak": 21.0,
+    "peak_rel": 21.0
+  },
+  "render": {
+    "start": 0.0,
+    "duration": 18.67,
+    "zoom": 1.023,
+    "layout": "blurfill"
+  },
+  "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-011620-ae4c22.mp4",
+  "hook": "Rockstar really added this \ud83d\udc80",
+  "hook_id": "s_rockstar",
+  "hook_kind": "template",
+  "edit": {
+    "bounds": [
+      13.48,
+      31.47
+    ],
+    "segments": [
+      [
+        13.48,
+        15.84
+      ],
+      [
+        16.89,
+        31.47
+      ]
+    ],
+    "cold_open": [
+      20.5,
+      22.2
+    ],
+    "cuts": 1
+  },
+  "captions": true,
+  "caption_words": 39,
+  "caption": "Rockstar really added this \ud83d\udc80\n\n\ud83c\udfa5 NickEh30\n\ud83c\udfa5 NickEh30 on Twitch: twitch.tv/nickeh30\n\n#gaming #shorts #gta6 #gtavi",
+  "title": "Rockstar really added this \ud83d\udc80 | GTA 6",
+  "disclosure_rendered": false,
+  "muted_words": 0,
+  "transcript": "And Grand Theft Auto VI is the best game I've played probably since The Last of Us Part 2. And I would honestly say, now story -wise The Last of Us Part 2 is better, however GTA VI as a whole is probably the best game I've played of all time in terms of how fun it is. Tied with Fortnite. Tied with Fortnite. And that's because like the free roam, the liveliness of the environments in the NPCs, the way the way everything just comes together so well like it literally feels like you're in real life the way the characters are talking. I mean just where do I even where do I even go like there's just so much all the Easter eggs",
+  "inspect": {
+    "letterbox": 0.0,
+    "black": 0.0,
+    "hash": [
+      17361640937825038577,
+      18013258811748643827,
+      17578379972764234482,
+      17506603840782266608,
+      17578521260016792563,
+      17577744180307882209,
+      17356929259912999593,
+      16950268561169052659,
+      17506604403444060819,
+      10862387591080195025,
+      17506604399155475379,
+      17578661721010269490
+    ],
+    "mean_db": -19.4,
+    "duration": 60.01
+  },
+  "status": "rejected",
+  "created": "2026-12-01T01:17:10.261012",
+  "checks": {
+    "no_story_spoiler": true,
+    "no_licensed_music": null,
+    "footage_rights_ok": true,
+    "disclosure_ok": true
+  },
+  "quality": 0.747,
+  "reaction_score": 0,
+  "compliance": {
+    "platform_allowed": {
+      "pass": true,
+      "why": ""
+    },
+    "campaign_window": {
+      "pass": true,
+      "why": ""
+    },
+    "source_authorized": {
+      "pass": true,
+      "why": ""
+    },
+    "duration": {
+      "pass": true,
+      "why": ""
+    },
+    "captions_present": {
+      "pass": true,
+      "why": ""
+    },
+    "transcript_safe": {
+      "pass": true,
+      "why": ""
+    },
+    "title_clean": {
+      "pass": true,
+      "why": ""
+    },
+    "no_spoiler_in_title": {
+      "pass": true,
+      "why": ""
+    },
+    "title_accurate": {
+      "pass": true,
+      "why": ""
+    },
+    "unique_to_campaign": {
+      "pass": true,
+      "why": ""
+    },
+    "daily_cap": {
+      "pass": true,
+      "why": ""
+    },
+    "quality_floor": {
+      "pass": true,
+      "why": ""
+    }
+  },
+  "twitch_clip": {
+    "slug": "MushyRamshackleWaterFunRun-Fztfk7M2t1maMZyc",
+    "views": 4198,
+    "login": "nickeh30",
+    "title": "NickEh30's thoughts on GTA 6 after completing it in 128 hours"
+  },
+  "reject_reasons": [
+    "technical: duration 60.0s out of range",
+    "no_reaction: only 0 reaction words within 4 s of the peak"
+  ]
+}

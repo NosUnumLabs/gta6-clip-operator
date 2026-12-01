@@ -1,0 +1,143 @@
+{
+  "id": "20261201-011945-fc16f6",
+  "account_id": "yt_main",
+  "platform": "youtube",
+  "campaign_id": "vicecast_own",
+  "campaign_url": "",
+  "submit_within_min": 0,
+  "after_post_note": "",
+  "source": "https://clips.twitch.tv/ClearSpunkyJamYouWHY-KqvYnFHRsAlN6nld",
+  "vod_title": "\ud83d\ude2d\ud83d\ude2d\ud83d\ude2d",
+  "streamer": "yourragegaming",
+  "rights_ok": true,
+  "highlight": {
+    "start": 8.5,
+    "end": 18.5,
+    "score": 1.5,
+    "peak": 15.5,
+    "peak_rel": 15.5
+  },
+  "render": {
+    "start": 0.0,
+    "duration": 12.5,
+    "zoom": 1.09,
+    "layout": "blurfill"
+  },
+  "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-011945-fc16f6.mp4",
+  "hook": "\u201cShe was smoking a little thing\u201d",
+  "hook_id": "quote",
+  "hook_kind": "quote",
+  "edit": {
+    "bounds": [
+      7.7,
+      18.5
+    ],
+    "segments": [
+      [
+        7.7,
+        18.5
+      ]
+    ],
+    "cold_open": [
+      15.0,
+      16.7
+    ],
+    "cuts": 0
+  },
+  "captions": true,
+  "caption_words": 19,
+  "caption": "\u201cShe was smoking a little thing\u201d\n\n\ud83c\udfa5 yourragegaming\n\ud83c\udfa5 yourragegaming on Twitch: twitch.tv/yourragegaming\n\n#gta6 #shorts #gaming #gtavi",
+  "title": "yourragegaming: \u201cShe was smoking a little thing\u201d | GTA 6",
+  "disclosure_rendered": false,
+  "muted_words": 0,
+  "transcript": "No, oh you I go lie I got that shit faked up. Oh, yo, man. She was smoking a little thing. I Thought this shit was about to blow up out of crime",
+  "inspect": {
+    "letterbox": 0.0,
+    "black": 0.0,
+    "hash": [
+      18373262551731451069,
+      18373262551479792829,
+      18373262551479792829,
+      18373262551479792829,
+      2178178101575464061,
+      14115338762948458544,
+      13292511114969394515,
+      10579639955316087836,
+      3357557597780090266,
+      4930566535342408226,
+      4923811135905415971,
+      2743945841822712097
+    ],
+    "mean_db": -21.8,
+    "duration": 30.016
+  },
+  "status": "rejected",
+  "created": "2026-12-01T01:20:15.383173",
+  "checks": {
+    "no_story_spoiler": true,
+    "no_licensed_music": null,
+    "footage_rights_ok": true,
+    "disclosure_ok": true
+  },
+  "quality": 0.678,
+  "reaction_score": 0,
+  "compliance": {
+    "platform_allowed": {
+      "pass": true,
+      "why": ""
+    },
+    "campaign_window": {
+      "pass": true,
+      "why": ""
+    },
+    "source_authorized": {
+      "pass": true,
+      "why": ""
+    },
+    "duration": {
+      "pass": true,
+      "why": ""
+    },
+    "captions_present": {
+      "pass": true,
+      "why": ""
+    },
+    "transcript_safe": {
+      "pass": true,
+      "why": ""
+    },
+    "title_clean": {
+      "pass": true,
+      "why": ""
+    },
+    "no_spoiler_in_title": {
+      "pass": true,
+      "why": ""
+    },
+    "title_accurate": {
+      "pass": true,
+      "why": ""
+    },
+    "unique_to_campaign": {
+      "pass": true,
+      "why": ""
+    },
+    "daily_cap": {
+      "pass": true,
+      "why": ""
+    },
+    "quality_floor": {
+      "pass": true,
+      "why": ""
+    }
+  },
+  "twitch_clip": {
+    "slug": "ClearSpunkyJamYouWHY-KqvYnFHRsAlN6nld",
+    "views": 1067,
+    "login": "yourragegaming",
+    "title": "\ud83d\ude2d\ud83d\ude2d\ud83d\ude2d"
+  },
+  "reject_reasons": [
+    "no_reaction: only 0 reaction words within 4 s of the peak"
+  ]
+}

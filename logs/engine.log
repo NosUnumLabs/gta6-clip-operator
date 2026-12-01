@@ -440,3 +440,14 @@
 2026-12-01 01:12:19 [clip] twitch returned 49 clips; top: ohnePixel 7873v EN, NickEh30 4172v EN, BauPenner 3971v DE, ZoReee 3036v EN, ironmouse 2652v EN
 2026-12-01 01:12:20 [clip] 0 new clips pass filters
 2026-12-01 01:12:20 [cycle] made=0 approved=0 scheduled=0 posted=0 learned=0
+2026-12-01 01:15:54 [clip] twitch returned 49 clips; top: ohnePixel 7873v EN, NickEh30 4198v EN, BauPenner 3978v DE, ZoReee 3036v EN, ironmouse 2657v EN
+2026-12-01 01:15:54 [clip] 10 new clips pass filters
+2026-12-01 01:16:20 [gate] reject 20261201-011554-a5e1c6 (ohnePixel): no_reaction: only 1 reaction words within 4 s of the peak
+2026-12-01 01:17:10 [gate] reject 20261201-011620-ae4c22 (NickEh30): technical: duration 60.0s out of range; no_reaction: only 0 reaction words within 4 s of the peak
+2026-12-01 01:17:36 [gate] reject 20261201-011710-e300c4 (ZoReee): technical: duration 8.5s out of range; no_reaction: only 0 reaction words within 4 s of the peak
+2026-12-01 01:18:16 [gate] reject 20261201-011736-11f6d1 (ironmouse): technical: duration 60.0s out of range; captions_present: no clean subtitles (too little detected speech); quality_floor: quality 0.43 below floor; no_reaction: only 0 reaction words within 4 s of the peak
+2026-12-01 01:18:37 [gate] reject 20261201-011816-2fd1ec (Chloeyummyyy): technical: duration 60.0s out of range; no_reaction: only 0 reaction words within 4 s of the peak
+2026-12-01 01:19:06 [clip] AvoidingThePuddle 'Average Florida incident' (1356 views) -> pending
+2026-12-01 01:19:45 [clip] HasanAbi 'OH SHIT' (1112 views) -> pending
+2026-12-01 01:20:15 [gate] reject 20261201-011945-fc16f6 (yourragegaming): no_reaction: only 0 reaction words within 4 s of the peak
+2026-12-01 01:20:23 [cycle] made=2 approved=0 scheduled=0 posted=0 learned=0

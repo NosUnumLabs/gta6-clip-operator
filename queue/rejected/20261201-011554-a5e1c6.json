@@ -1,0 +1,143 @@
+{
+  "id": "20261201-011554-a5e1c6",
+  "account_id": "yt_main",
+  "platform": "youtube",
+  "campaign_id": "vicecast_own",
+  "campaign_url": "",
+  "submit_within_min": 0,
+  "after_post_note": "",
+  "source": "https://clips.twitch.tv/WildDeliciousStarVoteNay-wqeCzYPrB53PbXMg",
+  "vod_title": "ohnePixel zap",
+  "streamer": "ohnePixel",
+  "rights_ok": true,
+  "highlight": {
+    "start": 13.0,
+    "end": 21.226,
+    "score": 1.5,
+    "peak": 20.0,
+    "peak_rel": 20.0
+  },
+  "render": {
+    "start": 0.0,
+    "duration": 13.32,
+    "zoom": 1.036,
+    "layout": "blurfill"
+  },
+  "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-011554-a5e1c6.mp4",
+  "hook": "ohnePixel's reaction to GTA 6 \ud83d\ude2d",
+  "hook_id": "s_reaction",
+  "hook_kind": "template",
+  "edit": {
+    "bounds": [
+      9.61,
+      21.23
+    ],
+    "segments": [
+      [
+        9.61,
+        21.23
+      ]
+    ],
+    "cold_open": [
+      19.5,
+      21.2
+    ],
+    "cuts": 0
+  },
+  "captions": true,
+  "caption_words": 40,
+  "caption": "ohnePixel's reaction to GTA 6 \ud83d\ude2d\n\n\ud83c\udfa5 ohnePixel\n\ud83c\udfa5 ohnePixel on Twitch: twitch.tv/ohnepixel\n\n#gtavi #shorts #gaming #gta6",
+  "title": "ohnePixel's reaction to GTA 6 \ud83d\ude2d | GTA 6",
+  "disclosure_rendered": false,
+  "muted_words": 0,
+  "transcript": "toothbrush maybe please no man guys what would have okay chill I didn't even think of that I didn't think of that that's how you can see that I'm not even thinking about the drama at all that was obvious what the hell Hassan may get a deep cut tonight",
+  "inspect": {
+    "letterbox": 0.0,
+    "black": 0.0,
+    "hash": [
+      16204215912472789012,
+      13684434793202457604,
+      1478326437882662280,
+      1624832654124877972,
+      1338290989857574276,
+      435741063098992772,
+      1626947562585003396,
+      435745460608634244,
+      469518609523248516,
+      328363308896816516,
+      327237406842488212,
+      12136836726449572260
+    ],
+    "mean_db": -19.5,
+    "duration": 21.226
+  },
+  "status": "rejected",
+  "created": "2026-12-01T01:16:20.702748",
+  "checks": {
+    "no_story_spoiler": true,
+    "no_licensed_music": null,
+    "footage_rights_ok": true,
+    "disclosure_ok": true
+  },
+  "quality": 0.755,
+  "reaction_score": 1,
+  "compliance": {
+    "platform_allowed": {
+      "pass": true,
+      "why": ""
+    },
+    "campaign_window": {
+      "pass": true,
+      "why": ""
+    },
+    "source_authorized": {
+      "pass": true,
+      "why": ""
+    },
+    "duration": {
+      "pass": true,
+      "why": ""
+    },
+    "captions_present": {
+      "pass": true,
+      "why": ""
+    },
+    "transcript_safe": {
+      "pass": true,
+      "why": ""
+    },
+    "title_clean": {
+      "pass": true,
+      "why": ""
+    },
+    "no_spoiler_in_title": {
+      "pass": true,
+      "why": ""
+    },
+    "title_accurate": {
+      "pass": true,
+      "why": ""
+    },
+    "unique_to_campaign": {
+      "pass": true,
+      "why": ""
+    },
+    "daily_cap": {
+      "pass": true,
+      "why": ""
+    },
+    "quality_floor": {
+      "pass": true,
+      "why": ""
+    }
+  },
+  "twitch_clip": {
+    "slug": "WildDeliciousStarVoteNay-wqeCzYPrB53PbXMg",
+    "views": 7873,
+    "login": "ohnepixel",
+    "title": "ohnePixel zap"
+  },
+  "reject_reasons": [
+    "no_reaction: only 1 reaction words within 4 s of the peak"
+  ]
+}

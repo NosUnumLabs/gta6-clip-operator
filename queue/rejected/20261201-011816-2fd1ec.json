@@ -1,0 +1,141 @@
+{
+  "id": "20261201-011816-2fd1ec",
+  "account_id": "yt_main",
+  "platform": "youtube",
+  "campaign_id": "vicecast_own",
+  "campaign_url": "",
+  "submit_within_min": 0,
+  "after_post_note": "",
+  "source": "https://clips.twitch.tv/SmellyHardCrabKappaPride-ltjnMUTJWLcKNa3m",
+  "vod_title": "Chloe a Victim of GTA! LUL",
+  "streamer": "Chloeyummyyy",
+  "rights_ok": true,
+  "highlight": {
+    "start": 26.0,
+    "end": 36.0,
+    "score": 1.5,
+    "peak": 33.0,
+    "peak_rel": 33.0
+  },
+  "render": {
+    "start": 0.0,
+    "duration": 7.07,
+    "zoom": 1.035,
+    "layout": "blurfill"
+  },
+  "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-011816-2fd1ec.mp4",
+  "hook": "Rockstar really added this \ud83d\udc80",
+  "hook_id": "s_rockstar",
+  "hook_kind": "template",
+  "edit": {
+    "bounds": [
+      41.46,
+      48.51
+    ],
+    "segments": [
+      [
+        41.46,
+        48.51
+      ]
+    ],
+    "cold_open": null,
+    "cuts": 0
+  },
+  "captions": true,
+  "caption_words": 7,
+  "caption": "Rockstar really added this \ud83d\udc80\n\n\ud83c\udfa5 Chloeyummyyy\n\ud83c\udfa5 Chloeyummyyy on Twitch: twitch.tv/chloeyummyyy\n\n#gaming #gtavi #gta6 #shorts",
+  "title": "Rockstar really added this \ud83d\udc80 | GTA 6",
+  "disclosure_rendered": false,
+  "muted_words": 0,
+  "transcript": "Get out of the fucking car! Let's go! The freak? Oh my god! You fucking deaf? Hurry up! Fucking idiot, move! Let's go. Let's go. Ha ha ha! Got you! Oh my gosh! Is Jason in the car? Oh, hell no. Who cares? It's a big car. Yep. And I know where we can get another. I just fucking lose the freaking Porsche. I'm - Oh, no. No, this is gonna ruin - Oh my god, why did you shoot -",
+  "inspect": {
+    "letterbox": 0.0,
+    "black": 0.0,
+    "hash": [
+      3707548518534462515,
+      4856991447693384629,
+      16412084332118647665,
+      10353580998097686479,
+      14689575484536724562,
+      3744637228200484767,
+      3735629893656371103,
+      17289194236336278023,
+      17261078681376918019,
+      17260515731691932167,
+      14973232409762994971,
+      12649375070763485955
+    ],
+    "mean_db": -25.5,
+    "duration": 60.01
+  },
+  "status": "rejected",
+  "created": "2026-12-01T01:18:37.152847",
+  "checks": {
+    "no_story_spoiler": true,
+    "no_licensed_music": null,
+    "footage_rights_ok": true,
+    "disclosure_ok": true
+  },
+  "quality": 0.595,
+  "reaction_score": 0,
+  "compliance": {
+    "platform_allowed": {
+      "pass": true,
+      "why": ""
+    },
+    "campaign_window": {
+      "pass": true,
+      "why": ""
+    },
+    "source_authorized": {
+      "pass": true,
+      "why": ""
+    },
+    "duration": {
+      "pass": true,
+      "why": ""
+    },
+    "captions_present": {
+      "pass": true,
+      "why": ""
+    },
+    "transcript_safe": {
+      "pass": true,
+      "why": ""
+    },
+    "title_clean": {
+      "pass": true,
+      "why": ""
+    },
+    "no_spoiler_in_title": {
+      "pass": true,
+      "why": ""
+    },
+    "title_accurate": {
+      "pass": true,
+      "why": ""
+    },
+    "unique_to_campaign": {
+      "pass": true,
+      "why": ""
+    },
+    "daily_cap": {
+      "pass": true,
+      "why": ""
+    },
+    "quality_floor": {
+      "pass": true,
+      "why": ""
+    }
+  },
+  "twitch_clip": {
+    "slug": "SmellyHardCrabKappaPride-ltjnMUTJWLcKNa3m",
+    "views": 1747,
+    "login": "chloeyummyyy",
+    "title": "Chloe a Victim of GTA! LUL"
+  },
+  "reject_reasons": [
+    "technical: duration 60.0s out of range",
+    "no_reaction: only 0 reaction words within 4 s of the peak"
+  ]
+}

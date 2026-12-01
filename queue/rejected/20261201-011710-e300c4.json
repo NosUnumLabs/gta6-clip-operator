@@ -1,0 +1,144 @@
+{
+  "id": "20261201-011710-e300c4",
+  "account_id": "yt_main",
+  "platform": "youtube",
+  "campaign_id": "vicecast_own",
+  "campaign_url": "",
+  "submit_within_min": 0,
+  "after_post_note": "",
+  "source": "https://clips.twitch.tv/SuccessfulCautiousBeanLitty-hAxxx4q0_07rraVq",
+  "vod_title": "Why Didn't She Stop!!!?",
+  "streamer": "ZoReee",
+  "rights_ok": true,
+  "highlight": {
+    "start": 0.5,
+    "end": 8.533333,
+    "score": 1.5,
+    "peak": 7.5,
+    "peak_rel": 7.5
+  },
+  "render": {
+    "start": 0.0,
+    "duration": 10.07,
+    "zoom": 1.017,
+    "layout": "blurfill"
+  },
+  "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-011710-e300c4.mp4",
+  "hook": "This is why you don't do this in GTA 6",
+  "hook_id": "s_whyyoudont",
+  "hook_kind": "template",
+  "edit": {
+    "bounds": [
+      0.0,
+      8.53
+    ],
+    "segments": [
+      [
+        0.0,
+        8.53
+      ]
+    ],
+    "cold_open": [
+      7.0,
+      8.53
+    ],
+    "cuts": 0
+  },
+  "captions": true,
+  "caption_words": 11,
+  "caption": "This is why you don't do this in GTA 6\n\n\ud83c\udfa5 ZoReee\n\ud83c\udfa5 ZoReee on Twitch: twitch.tv/zoreee\n\n#shorts #gta6 #gtavi #gaming",
+  "title": "This is why you don't do this in GTA 6 | GTA 6",
+  "disclosure_rendered": false,
+  "muted_words": 0,
+  "transcript": "Or how long do I get down from this thing quick?",
+  "inspect": {
+    "letterbox": 0.0,
+    "black": 0.0,
+    "hash": [
+      11446137707761867161,
+      9107511900280133390,
+      9476565941603819385,
+      9481948065202380574,
+      17570626638241062167,
+      15770418181268430735,
+      9186625633987616351,
+      17063659928919676750,
+      7883521378581730335,
+      10059240343521020243,
+      9623362604954914186,
+      5352925529191421114
+    ],
+    "mean_db": -21.6,
+    "duration": 8.533333
+  },
+  "status": "rejected",
+  "created": "2026-12-01T01:17:36.501635",
+  "checks": {
+    "no_story_spoiler": true,
+    "no_licensed_music": null,
+    "footage_rights_ok": true,
+    "disclosure_ok": true
+  },
+  "quality": 0.627,
+  "reaction_score": 0,
+  "compliance": {
+    "platform_allowed": {
+      "pass": true,
+      "why": ""
+    },
+    "campaign_window": {
+      "pass": true,
+      "why": ""
+    },
+    "source_authorized": {
+      "pass": true,
+      "why": ""
+    },
+    "duration": {
+      "pass": true,
+      "why": ""
+    },
+    "captions_present": {
+      "pass": true,
+      "why": ""
+    },
+    "transcript_safe": {
+      "pass": true,
+      "why": ""
+    },
+    "title_clean": {
+      "pass": true,
+      "why": ""
+    },
+    "no_spoiler_in_title": {
+      "pass": true,
+      "why": ""
+    },
+    "title_accurate": {
+      "pass": true,
+      "why": ""
+    },
+    "unique_to_campaign": {
+      "pass": true,
+      "why": ""
+    },
+    "daily_cap": {
+      "pass": true,
+      "why": ""
+    },
+    "quality_floor": {
+      "pass": true,
+      "why": ""
+    }
+  },
+  "twitch_clip": {
+    "slug": "SuccessfulCautiousBeanLitty-hAxxx4q0_07rraVq",
+    "views": 3036,
+    "login": "zoreee",
+    "title": "Why Didn't She Stop!!!?"
+  },
+  "reject_reasons": [
+    "technical: duration 8.5s out of range",
+    "no_reaction: only 0 reaction words within 4 s of the peak"
+  ]
+}

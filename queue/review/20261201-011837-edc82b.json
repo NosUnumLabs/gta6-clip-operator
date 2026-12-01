@@ -1,0 +1,142 @@
+{
+  "id": "20261201-011837-edc82b",
+  "account_id": "yt_main",
+  "platform": "youtube",
+  "campaign_id": "vicecast_own",
+  "campaign_url": "",
+  "submit_within_min": 0,
+  "after_post_note": "",
+  "source": "https://clips.twitch.tv/SolidTrappedOtterDoubleRainbow-PyZxLsgT3nfS2fFG",
+  "vod_title": "Average Florida incident",
+  "streamer": "AvoidingThePuddle",
+  "rights_ok": true,
+  "highlight": {
+    "start": 4.5,
+    "end": 14.5,
+    "score": 1.5,
+    "peak": 11.5,
+    "peak_rel": 11.5
+  },
+  "render": {
+    "start": 0.0,
+    "duration": 16.6,
+    "zoom": 1.061,
+    "layout": "blurfill"
+  },
+  "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-011837-edc82b.mp4",
+  "hook": "This is why you don't do this in GTA 6",
+  "hook_id": "s_whyyoudont",
+  "hook_kind": "template",
+  "edit": {
+    "bounds": [
+      1.4,
+      16.29
+    ],
+    "segments": [
+      [
+        1.4,
+        16.29
+      ]
+    ],
+    "cold_open": [
+      11.0,
+      12.7
+    ],
+    "cuts": 0
+  },
+  "captions": true,
+  "caption_words": 13,
+  "caption": "This is why you don't do this in GTA 6\n\n\ud83c\udfa5 AvoidingThePuddle\n\ud83c\udfa5 AvoidingThePuddle on Twitch: twitch.tv/avoidingthepuddle\n\n#gtavi #shorts #gaming #gta6",
+  "title": "This is why you don't do this in GTA 6 | GTA 6",
+  "disclosure_rendered": false,
+  "muted_words": 0,
+  "transcript": "what she picked up my gun oh my god what the oh is this my fault",
+  "inspect": {
+    "letterbox": 0.0,
+    "black": 0.0,
+    "hash": [
+      12338512360386778826,
+      10999187664874902038,
+      2984130508119937186,
+      7058261848543600738,
+      7058086031910907962,
+      11429305999078249528,
+      15387708179597806316,
+      15750006887193040630,
+      15200606328504463544,
+      12306511955867818180,
+      4218404787278909588,
+      6258394676576981140
+    ],
+    "mean_db": -18.2,
+    "duration": 30.003
+  },
+  "status": "review",
+  "created": "2026-12-01T01:19:06.947644",
+  "checks": {
+    "no_story_spoiler": true,
+    "no_licensed_music": null,
+    "footage_rights_ok": true,
+    "disclosure_ok": true
+  },
+  "quality": 0.555,
+  "reaction_score": 3,
+  "compliance": {
+    "platform_allowed": {
+      "pass": true,
+      "why": ""
+    },
+    "campaign_window": {
+      "pass": true,
+      "why": ""
+    },
+    "source_authorized": {
+      "pass": true,
+      "why": ""
+    },
+    "duration": {
+      "pass": true,
+      "why": ""
+    },
+    "captions_present": {
+      "pass": true,
+      "why": ""
+    },
+    "transcript_safe": {
+      "pass": true,
+      "why": ""
+    },
+    "title_clean": {
+      "pass": true,
+      "why": ""
+    },
+    "no_spoiler_in_title": {
+      "pass": true,
+      "why": ""
+    },
+    "title_accurate": {
+      "pass": true,
+      "why": ""
+    },
+    "unique_to_campaign": {
+      "pass": true,
+      "why": ""
+    },
+    "daily_cap": {
+      "pass": true,
+      "why": ""
+    },
+    "quality_floor": {
+      "pass": true,
+      "why": ""
+    }
+  },
+  "twitch_clip": {
+    "slug": "SolidTrappedOtterDoubleRainbow-PyZxLsgT3nfS2fFG",
+    "views": 1356,
+    "login": "avoidingthepuddle",
+    "title": "Average Florida incident"
+  },
+  "value": 0.3952,
+  "review_asset": "draft:review-queue/yt_main__20261201-011837-edc82b.mp4"
+}
