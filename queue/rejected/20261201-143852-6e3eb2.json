@@ -1,0 +1,142 @@
+{
+  "id": "20261201-143852-6e3eb2",
+  "account_id": "yt_main",
+  "platform": "youtube",
+  "campaign_id": "vicecast_own",
+  "campaign_url": "",
+  "submit_within_min": 0,
+  "after_post_note": "",
+  "source": "https://clips.twitch.tv/SuspiciousElatedPenguinPlanking-pJNaZm9CfHNqD3VF",
+  "vod_title": "Gravity did it",
+  "streamer": "MissMikkaa",
+  "rights_ok": true,
+  "highlight": {
+    "start": 10.5,
+    "end": 20.5,
+    "score": 2.033,
+    "peak": 17.5,
+    "peak_rel": 17.5
+  },
+  "render": {
+    "start": 0.0,
+    "duration": 7.0,
+    "zoom": 1.005,
+    "layout": "blurfill"
+  },
+  "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-143852-6e3eb2.mp4",
+  "hook": "This is why you don't do this in GTA 6",
+  "hook_id": "s_whyyoudont",
+  "hook_kind": "template",
+  "edit": {
+    "bounds": [
+      17.11,
+      24.11
+    ],
+    "segments": [
+      [
+        17.11,
+        24.11
+      ]
+    ],
+    "cold_open": null,
+    "cuts": 0
+  },
+  "captions": true,
+  "caption_words": 1,
+  "caption": "This is why you don't do this in GTA 6\n\n\ud83c\udfa5 MissMikkaa\n\ud83c\udfa5 MissMikkaa on Twitch: twitch.tv/missmikkaa\n\n#gta6 #shorts #gtavi #gaming",
+  "title": "This is why you don't do this in GTA 6 | GTA 6",
+  "disclosure_rendered": false,
+  "muted_words": 0,
+  "transcript": "Loser four dollars. I didn't kill him gravity did",
+  "inspect": {
+    "letterbox": 0.0,
+    "black": 0.0,
+    "hash": [
+      10491627756857004819,
+      18224076692026505169,
+      11356631139864930533,
+      14887094557129627830,
+      2542730837165839327,
+      12480571211687615737,
+      871190898941093349,
+      8342809959563810277,
+      12011864998956043081,
+      14236917721495541107,
+      1737329785661954172,
+      18410573713485820280
+    ],
+    "mean_db": -29.4,
+    "duration": 60.01
+  },
+  "status": "rejected",
+  "created": "2026-12-01T14:39:36.618543",
+  "checks": {
+    "no_story_spoiler": true,
+    "no_licensed_music": null,
+    "footage_rights_ok": true,
+    "disclosure_ok": true
+  },
+  "quality": 0.484,
+  "reaction_score": 0,
+  "compliance": {
+    "platform_allowed": {
+      "pass": true,
+      "why": ""
+    },
+    "campaign_window": {
+      "pass": true,
+      "why": ""
+    },
+    "source_authorized": {
+      "pass": true,
+      "why": ""
+    },
+    "duration": {
+      "pass": true,
+      "why": ""
+    },
+    "captions_present": {
+      "pass": false,
+      "why": "no clean subtitles (too little detected speech)"
+    },
+    "transcript_safe": {
+      "pass": true,
+      "why": ""
+    },
+    "title_clean": {
+      "pass": true,
+      "why": ""
+    },
+    "no_spoiler_in_title": {
+      "pass": true,
+      "why": ""
+    },
+    "title_accurate": {
+      "pass": true,
+      "why": ""
+    },
+    "unique_to_campaign": {
+      "pass": true,
+      "why": ""
+    },
+    "daily_cap": {
+      "pass": true,
+      "why": ""
+    },
+    "quality_floor": {
+      "pass": false,
+      "why": "quality 0.48 below floor"
+    }
+  },
+  "twitch_clip": {
+    "slug": "SuspiciousElatedPenguinPlanking-pJNaZm9CfHNqD3VF",
+    "views": 557,
+    "login": "missmikkaa",
+    "title": "Gravity did it"
+  },
+  "reject_reasons": [
+    "captions_present: no clean subtitles (too little detected speech)",
+    "quality_floor: quality 0.48 below floor",
+    "no_reaction: only 0 reaction words within 4 s of the peak"
+  ]
+}

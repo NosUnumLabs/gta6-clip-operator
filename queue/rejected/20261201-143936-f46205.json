@@ -1,0 +1,141 @@
+{
+  "id": "20261201-143936-f46205",
+  "account_id": "yt_main",
+  "platform": "youtube",
+  "campaign_id": "vicecast_own",
+  "campaign_url": "",
+  "submit_within_min": 0,
+  "after_post_note": "",
+  "source": "https://clips.twitch.tv/AttractiveWiseCoffeeRickroll-B2zeQU8XOIzItW_m",
+  "vod_title": "WE ARE BACK TO OG VICE CITY",
+  "streamer": "Aryssa614",
+  "rights_ok": true,
+  "highlight": {
+    "start": 0.0,
+    "end": 5.5,
+    "score": 1.5,
+    "peak": 2.5,
+    "peak_rel": 2.5
+  },
+  "render": {
+    "start": 0.0,
+    "duration": 2.58,
+    "zoom": 1.022,
+    "layout": "blurfill"
+  },
+  "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-143936-f46205.mp4",
+  "hook": "This is why you don't do this in GTA 6",
+  "hook_id": "s_whyyoudont",
+  "hook_kind": "template",
+  "edit": {
+    "bounds": [
+      19.85,
+      26.85
+    ],
+    "segments": [
+      [
+        19.85,
+        26.85
+      ]
+    ],
+    "cold_open": null,
+    "cuts": 0
+  },
+  "captions": true,
+  "caption_words": 10,
+  "caption": "This is why you don't do this in GTA 6\n\n\ud83c\udfa5 Aryssa614\n\ud83c\udfa5 Aryssa614 on Twitch: twitch.tv/aryssa614\n\n#gaming #gtavi #gta6 #shorts",
+  "title": "This is why you don't do this in GTA 6 | GTA 6",
+  "disclosure_rendered": false,
+  "muted_words": 0,
+  "transcript": "Oh my god, after three hours of this, he's dead.",
+  "inspect": {
+    "letterbox": 0.0,
+    "black": 0.044,
+    "hash": [
+      15155407438547018850,
+      11321360260224888495,
+      12407531686962973882,
+      7237473602584540192,
+      13892909855835024843,
+      9571434088590591616,
+      2181654869979139887,
+      1033042967760835359,
+      1033043105201984319,
+      1033042967760933663,
+      2181460872740411199,
+      12913709329783947071
+    ],
+    "mean_db": -29.3,
+    "duration": 22.421
+  },
+  "status": "rejected",
+  "created": "2026-12-01T14:39:55.988303",
+  "checks": {
+    "no_story_spoiler": true,
+    "no_licensed_music": null,
+    "footage_rights_ok": true,
+    "disclosure_ok": true
+  },
+  "quality": 0.71,
+  "reaction_score": 0,
+  "compliance": {
+    "platform_allowed": {
+      "pass": true,
+      "why": ""
+    },
+    "campaign_window": {
+      "pass": true,
+      "why": ""
+    },
+    "source_authorized": {
+      "pass": true,
+      "why": ""
+    },
+    "duration": {
+      "pass": false,
+      "why": "2.6s outside 7-20s"
+    },
+    "captions_present": {
+      "pass": true,
+      "why": ""
+    },
+    "transcript_safe": {
+      "pass": true,
+      "why": ""
+    },
+    "title_clean": {
+      "pass": true,
+      "why": ""
+    },
+    "no_spoiler_in_title": {
+      "pass": true,
+      "why": ""
+    },
+    "title_accurate": {
+      "pass": true,
+      "why": ""
+    },
+    "unique_to_campaign": {
+      "pass": true,
+      "why": ""
+    },
+    "daily_cap": {
+      "pass": true,
+      "why": ""
+    },
+    "quality_floor": {
+      "pass": true,
+      "why": ""
+    }
+  },
+  "twitch_clip": {
+    "slug": "AttractiveWiseCoffeeRickroll-B2zeQU8XOIzItW_m",
+    "views": 518,
+    "login": "aryssa614",
+    "title": "WE ARE BACK TO OG VICE CITY"
+  },
+  "reject_reasons": [
+    "duration: 2.6s outside 7-20s",
+    "no_reaction: only 0 reaction words within 4 s of the peak"
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "20261201-143955-a57c50",
+  "account_id": "yt_main",
+  "platform": "youtube",
+  "campaign_id": "vicecast_own",
+  "campaign_url": "",
+  "submit_within_min": 0,
+  "after_post_note": "",
+  "source": "https://clips.twitch.tv/StrongObliviousElephantThisIsSparta-ml-Dv3aG13OsvtDT",
+  "vod_title": "mental breakdown MONKA",
+  "streamer": "Yoon_Froggy",
+  "rights_ok": true,
+  "highlight": {
+    "start": 26.0,
+    "end": 36.0,
+    "score": 1.576,
+    "peak": 33.0,
+    "peak_rel": 33.0
+  },
+  "render": {
+    "start": 0.0,
+    "duration": 7.0,
+    "zoom": 1.113,
+    "layout": "blurfill"
+  },
+  "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-143955-a57c50.mp4",
+  "hook": "Yoon_Froggy wasn't ready for this",
+  "hook_id": "s_notready",
+  "hook_kind": "template",
+  "edit": {
+    "bounds": [
+      30.4,
+      37.4
+    ],
+    "segments": [
+      [
+        30.4,
+        37.4
+      ]
+    ],
+    "cold_open": null,
+    "cuts": 0
+  },
+  "captions": true,
+  "caption_words": 6,
+  "caption": "Yoon_Froggy wasn't ready for this\n\n\ud83c\udfa5 Yoon_Froggy\n\ud83c\udfa5 Yoon_Froggy on Twitch: twitch.tv/yoon_froggy\n\n#gtavi #gaming #gta6 #shorts",
+  "title": "Yoon_Froggy wasn't ready for this | GTA 6",
+  "disclosure_rendered": false,
+  "muted_words": 0,
+  "transcript": "Maserati, Maserati! And it's a girl! Hey, get out! Get out, get out! You're going to kill me, NPC! Jesus! Dude, that...",
+  "inspect": {
+    "letterbox": 0.0,
+    "black": 0.0,
+    "hash": [
+      10146025898819488940,
+      17184004788240477997,
+      9494656374301779926,
+      14798722335188470021,
+      4872223654913055519,
+      10607451778025331483,
+      7148672268355422035,
+      13579941080778316747,
+      1781451600826582517,
+      14247012642373578090,
+      16341238469641555719,
+      9042549457495705539
+    ],
+    "mean_db": -22.9,
+    "duration": 39.552
+  },
+  "status": "review",
+  "created": "2026-12-01T14:40:38.367342",
+  "checks": {
+    "no_story_spoiler": true,
+    "no_licensed_music": null,
+    "footage_rights_ok": true,
+    "disclosure_ok": true
+  },
+  "quality": 0.56,
+  "reaction_score": 1,
+  "compliance": {
+    "platform_allowed": {
+      "pass": true,
+      "why": ""
+    },
+    "campaign_window": {
+      "pass": true,
+      "why": ""
+    },
+    "source_authorized": {
+      "pass": true,
+      "why": ""
+    },
+    "duration": {
+      "pass": true,
+      "why": ""
+    },
+    "captions_present": {
+      "pass": true,
+      "why": ""
+    },
+    "transcript_safe": {
+      "pass": true,
+      "why": ""
+    },
+    "title_clean": {
+      "pass": true,
+      "why": ""
+    },
+    "no_spoiler_in_title": {
+      "pass": true,
+      "why": ""
+    },
+    "title_accurate": {
+      "pass": true,
+      "why": ""
+    },
+    "unique_to_campaign": {
+      "pass": true,
+      "why": ""
+    },
+    "daily_cap": {
+      "pass": true,
+      "why": ""
+    },
+    "quality_floor": {
+      "pass": true,
+      "why": ""
+    }
+  },
+  "twitch_clip": {
+    "slug": "StrongObliviousElephantThisIsSparta-ml-Dv3aG13OsvtDT",
+    "views": 500,
+    "login": "yoon_froggy",
+    "title": "mental breakdown MONKA"
+  },
+  "value": 0.7898,
+  "review_asset": "draft:review-queue/yt_main__20261201-143955-a57c50.mp4"
+}

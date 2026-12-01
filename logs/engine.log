@@ -499,3 +499,9 @@
 2026-12-01 13:03:01 [clip] twitch returned 49 clips; top: ohnePixel 9761v EN, lilypichu 3744v EN, HappyDies 2487v RU, donatchottv 1702v FR, ohnePixel 1411v EN
 2026-12-01 13:03:01 [clip] 0 new clips pass filters
 2026-12-01 13:03:01 [cycle] made=0 approved=0 scheduled=0 posted=0 learned=0
+2026-12-01 14:38:52 [clip] twitch returned 49 clips; top: lilypichu 4471v EN, HappyDies 2532v RU, donatchottv 1760v FR, sashagrey 1686v EN, bratishkinOFF 1400v RU
+2026-12-01 14:38:52 [clip] 3 new clips pass filters
+2026-12-01 14:39:36 [gate] reject 20261201-143852-6e3eb2 (MissMikkaa): captions_present: no clean subtitles (too little detected speech); quality_floor: quality 0.48 below floor; no_reaction: only 0 reaction words within 4 s of the peak
+2026-12-01 14:39:55 [gate] reject 20261201-143936-f46205 (Aryssa614): duration: 2.6s outside 7-20s; no_reaction: only 0 reaction words within 4 s of the peak
+2026-12-01 14:40:38 [clip] Yoon_Froggy 'mental breakdown MONKA' (500 views) -> pending
+2026-12-01 14:40:40 [cycle] made=1 approved=0 scheduled=0 posted=0 learned=0
