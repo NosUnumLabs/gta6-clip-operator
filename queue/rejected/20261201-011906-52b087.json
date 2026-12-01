@@ -50,7 +50,7 @@
   },
   "captions": true,
   "caption_words": 14,
-  "caption": "HasanAbi's first hours in GTA 6\n\n\ud83c\udfa5 HasanAbi\n\ud83c\udfa5 HasanAbi on Twitch: twitch.tv/hasanabi\n\n#shorts #gta6 #gtavi #gaming",
+  "caption": "HasanAbi's first hours in GTA 6\n\n🎥 HasanAbi\n🎥 HasanAbi on Twitch: twitch.tv/hasanabi\n\n#shorts #gta6 #gtavi #gaming",
   "title": "HasanAbi's first hours in GTA 6 | GTA 6",
   "disclosure_rendered": false,
   "muted_words": 0,
@@ -75,7 +75,7 @@
     "mean_db": -22.8,
     "duration": 30.016
   },
-  "status": "review",
+  "status": "rejected",
   "created": "2026-12-01T01:19:45.466289",
   "checks": {
     "no_story_spoiler": true,
@@ -142,5 +142,20 @@
     "title": "OH SHIT"
   },
   "value": 0.7653,
-  "review_asset": "draft:review-queue/yt_main__20261201-011906-52b087.mp4"
+  "review_asset": "draft:review-queue/yt_main__20261201-011906-52b087.mp4",
+  "critic": {
+    "hook": 3,
+    "retention": 4,
+    "shareability": 3,
+    "cut": 4,
+    "avg": 3.5,
+    "fixes": [
+      "Skip: body lying in a blood pool on screen at ~2-4 s (graphic violence inside first 7 s)",
+      "No discernible setup->payoff: transcript 'no longer professional amount, wait is that what that means?' is a confused HUD/stat reaction, not a moment a viewer understands without context",
+      "Jump cut 19.93->23.15 removes context; facecam is a tiny inset inside blurfill - use 50/50 with Hasan's face on top",
+      "Template hook 'HasanAbi's first hours in GTA 6' promises nothing specific"
+    ]
+  },
+  "rejected_reason": "Graphic violence in first 7 s (NPC body in blood pool at ~2.5 s) plus no clear moment/payoff (confused reaction to an on-screen stat), tiny facecam, filler template hook. Critic avg 3.5.",
+  "rejected_at": 1796091309
 }

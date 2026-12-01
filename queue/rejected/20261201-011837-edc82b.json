@@ -46,7 +46,7 @@
   },
   "captions": true,
   "caption_words": 13,
-  "caption": "This is why you don't do this in GTA 6\n\n\ud83c\udfa5 AvoidingThePuddle\n\ud83c\udfa5 AvoidingThePuddle on Twitch: twitch.tv/avoidingthepuddle\n\n#gtavi #shorts #gaming #gta6",
+  "caption": "This is why you don't do this in GTA 6\n\n🎥 AvoidingThePuddle\n🎥 AvoidingThePuddle on Twitch: twitch.tv/avoidingthepuddle\n\n#gtavi #shorts #gaming #gta6",
   "title": "This is why you don't do this in GTA 6 | GTA 6",
   "disclosure_rendered": false,
   "muted_words": 0,
@@ -71,7 +71,7 @@
     "mean_db": -18.2,
     "duration": 30.003
   },
-  "status": "review",
+  "status": "rejected",
   "created": "2026-12-01T01:19:06.947644",
   "checks": {
     "no_story_spoiler": true,
@@ -138,5 +138,23 @@
     "title": "Average Florida incident"
   },
   "value": 0.3952,
-  "review_asset": "draft:review-queue/yt_main__20261201-011837-edc82b.mp4"
+  "review_asset": "draft:review-queue/yt_main__20261201-011837-edc82b.mp4",
+  "critic": {
+    "hook": 5,
+    "retention": 6,
+    "shareability": 6,
+    "cut": 4,
+    "avg": 5.25,
+    "fixes": [
+      "Use a 50/50 stack: crop the gameplay to the full top half; blurfill leaves the game at ~1/4 of the frame and the action unreadable on a phone",
+      "Streamer cam is an unlit green-screen box with no visible face - use full-frame gameplay (cam off) instead of a 'facecam' slot showing nothing",
+      "Source has Twitch burned-in subtitles ('Oh my god!', 'What the f') - our pop captions duplicate them; either crop them out or skip our captions",
+      "Move pop captions to the seam; they currently sit in the blurred lower band, under nothing",
+      "Cold open should be the gun-steal beat (NPC grabbing the gun ~3.5 s in render), not the truck shot at 0 s; drop the grey desaturated flash at ~1.8 s",
+      "Cut ~1.5 s after the player hits the ground ('is this my fault' ~13.5 s) instead of 16.6 s",
+      "Replace template hook 'This is why you don't do this in GTA 6' with a specific banner e.g. 'An NPC stole AvoidingThePuddle's gun in GTA 6'"
+    ]
+  },
+  "rejected_reason": "Critic avg 5.25 (cut 4, hook 5): blurfill shrinks gameplay to ~25% of frame, no visible streamer face (dark green-screen box), double captions (Twitch burned-in subs + ours), cold open not on the punchline, generic template hook. Moment itself (NPC picks up his gun and shoots him) is good - worth re-cutting.",
+  "rejected_at": 1796091309
 }
