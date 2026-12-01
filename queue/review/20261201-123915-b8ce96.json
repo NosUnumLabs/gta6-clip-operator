@@ -1,0 +1,142 @@
+{
+  "id": "20261201-123915-b8ce96",
+  "account_id": "yt_main",
+  "platform": "youtube",
+  "campaign_id": "vicecast_own",
+  "campaign_url": "",
+  "submit_within_min": 0,
+  "after_post_note": "",
+  "source": "https://clips.twitch.tv/MushyHelplessCodMrDestructoid-pULx7jwAnsFllnTc",
+  "vod_title": "Saved this for Sophie",
+  "streamer": "CohhCarnage",
+  "rights_ok": true,
+  "highlight": {
+    "start": 1.5,
+    "end": 11.5,
+    "score": 1.5,
+    "peak": 8.5,
+    "peak_rel": 8.5
+  },
+  "render": {
+    "start": 0.0,
+    "duration": 18.2,
+    "zoom": 1.038,
+    "layout": "blurfill"
+  },
+  "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-123915-b8ce96.mp4",
+  "hook": "CohhCarnage's first hours in GTA 6",
+  "hook_id": "s_firsthour",
+  "hook_kind": "template",
+  "edit": {
+    "bounds": [
+      0.0,
+      16.5
+    ],
+    "segments": [
+      [
+        0.0,
+        16.5
+      ]
+    ],
+    "cold_open": [
+      8.0,
+      9.7
+    ],
+    "cuts": 0
+  },
+  "captions": true,
+  "caption_words": 37,
+  "caption": "CohhCarnage's first hours in GTA 6\n\n\ud83c\udfa5 CohhCarnage\n\ud83c\udfa5 CohhCarnage on Twitch: twitch.tv/cohhcarnage\n\n#gta6 #shorts #gtavi #gaming",
+  "title": "CohhCarnage's first hours in GTA 6 | GTA 6",
+  "disclosure_rendered": false,
+  "muted_words": 0,
+  "transcript": "every one of you in your gut damn knees and then i will kick this dog and not stop i don't want to kill you stop stop it stop it i don't want to kill you stop",
+  "inspect": {
+    "letterbox": 0.0,
+    "black": 0.0,
+    "hash": [
+      2370707816021762144,
+      8678457452395524336,
+      8678460768110272752,
+      6945727542648283568,
+      13382741293050041105,
+      15824226744702818228,
+      11614516511908443188,
+      5897339592777637670,
+      3901319066433759923,
+      7812748599243660250,
+      12659415656124849063,
+      12048029718829756668
+    ],
+    "mean_db": -22.5,
+    "duration": 19.562
+  },
+  "status": "review",
+  "created": "2026-12-01T12:39:48.933186",
+  "checks": {
+    "no_story_spoiler": true,
+    "no_licensed_music": null,
+    "footage_rights_ok": true,
+    "disclosure_ok": true
+  },
+  "quality": 0.748,
+  "reaction_score": 4,
+  "compliance": {
+    "platform_allowed": {
+      "pass": true,
+      "why": ""
+    },
+    "campaign_window": {
+      "pass": true,
+      "why": ""
+    },
+    "source_authorized": {
+      "pass": true,
+      "why": ""
+    },
+    "duration": {
+      "pass": true,
+      "why": ""
+    },
+    "captions_present": {
+      "pass": true,
+      "why": ""
+    },
+    "transcript_safe": {
+      "pass": true,
+      "why": ""
+    },
+    "title_clean": {
+      "pass": true,
+      "why": ""
+    },
+    "no_spoiler_in_title": {
+      "pass": true,
+      "why": ""
+    },
+    "title_accurate": {
+      "pass": true,
+      "why": ""
+    },
+    "unique_to_campaign": {
+      "pass": true,
+      "why": ""
+    },
+    "daily_cap": {
+      "pass": true,
+      "why": ""
+    },
+    "quality_floor": {
+      "pass": true,
+      "why": ""
+    }
+  },
+  "twitch_clip": {
+    "slug": "MushyHelplessCodMrDestructoid-pULx7jwAnsFllnTc",
+    "views": 504,
+    "login": "cohhcarnage",
+    "title": "Saved this for Sophie"
+  },
+  "value": 0.4327,
+  "review_asset": "draft:review-queue/yt_main__20261201-123915-b8ce96.mp4"
+}

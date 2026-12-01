@@ -1,0 +1,139 @@
+{
+  "id": "20261201-123948-9db530",
+  "account_id": "yt_main",
+  "platform": "youtube",
+  "campaign_id": "vicecast_own",
+  "campaign_url": "",
+  "submit_within_min": 0,
+  "after_post_note": "",
+  "source": "https://clips.twitch.tv/BlindingGracefulParrotHassaanChop-XSFmNAk5-3CiykrN",
+  "vod_title": "krillion-guess-country-ia",
+  "streamer": "ohnePixel",
+  "rights_ok": true,
+  "highlight": {
+    "start": 19.5,
+    "end": 29.5,
+    "score": 1.5,
+    "peak": 26.5,
+    "peak_rel": 26.5
+  },
+  "render": {
+    "start": 0.0,
+    "duration": 7.0,
+    "zoom": 1.069,
+    "layout": "blurfill"
+  },
+  "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-123948-9db530.mp4",
+  "hook": "\u201cA deep cut\u201d",
+  "hook_id": "quote",
+  "hook_kind": "quote",
+  "edit": {
+    "bounds": [
+      27.43,
+      34.43
+    ],
+    "segments": [
+      [
+        27.43,
+        34.43
+      ]
+    ],
+    "cold_open": null,
+    "cuts": 0
+  },
+  "captions": true,
+  "caption_words": 17,
+  "caption": "\u201cA deep cut\u201d\n\n\ud83c\udfa5 ohnePixel\n\ud83c\udfa5 ohnePixel on Twitch: twitch.tv/ohnepixel\n\n#gaming #gta6 #shorts #gtavi",
+  "title": "ohnePixel: \u201cA deep cut\u201d | GTA 6",
+  "disclosure_rendered": false,
+  "muted_words": 0,
+  "transcript": "one name a country ending in India and North Macedonia North Macedonia what else Pakistan near Jerusalem no Egypt now bro North Macedonia is OD but No, that's a deep cut. That's a deep cut. Oh my god. Come on. Come on. Come on Turn the radio on Good stuff good stuff good stuff don't slow down though don't slow down though",
+  "inspect": {
+    "letterbox": 0.0,
+    "black": 0.048,
+    "hash": [
+      17299618436282912416,
+      7288801551826210691,
+      8441442663785744007,
+      7324972460720439943,
+      9018343109071112071,
+      8585556640680560387,
+      9126129350633506439,
+      8174579714144416418,
+      1553759536912929170,
+      39004144506248200,
+      38861212272856200,
+      1514322672093301800
+    ],
+    "mean_db": -20.4,
+    "duration": 41.621
+  },
+  "status": "review",
+  "created": "2026-12-01T12:40:11.747502",
+  "checks": {
+    "no_story_spoiler": true,
+    "no_licensed_music": null,
+    "footage_rights_ok": true,
+    "disclosure_ok": true
+  },
+  "quality": 0.724,
+  "reaction_score": 1,
+  "compliance": {
+    "platform_allowed": {
+      "pass": true,
+      "why": ""
+    },
+    "campaign_window": {
+      "pass": true,
+      "why": ""
+    },
+    "source_authorized": {
+      "pass": true,
+      "why": ""
+    },
+    "duration": {
+      "pass": true,
+      "why": ""
+    },
+    "captions_present": {
+      "pass": true,
+      "why": ""
+    },
+    "transcript_safe": {
+      "pass": true,
+      "why": ""
+    },
+    "title_clean": {
+      "pass": true,
+      "why": ""
+    },
+    "no_spoiler_in_title": {
+      "pass": true,
+      "why": ""
+    },
+    "title_accurate": {
+      "pass": true,
+      "why": ""
+    },
+    "unique_to_campaign": {
+      "pass": true,
+      "why": ""
+    },
+    "daily_cap": {
+      "pass": true,
+      "why": ""
+    },
+    "quality_floor": {
+      "pass": true,
+      "why": ""
+    }
+  },
+  "twitch_clip": {
+    "slug": "BlindingGracefulParrotHassaanChop-XSFmNAk5-3CiykrN",
+    "views": 503,
+    "login": "ohnepixel",
+    "title": "krillion-guess-country-ia"
+  },
+  "value": 0.7235,
+  "review_asset": "draft:review-queue/yt_main__20261201-123948-9db530.mp4"
+}

@@ -491,3 +491,8 @@
 2026-12-01 10:57:31 [clip] twitch listing failed: twitch gql: {'errors': [{'message': 'service error', 'path': ['game', 'clips']}], 'data': {'game': {'clips': None}}, 'extensions': {'durationMilliseconds': 9, 'requestID': '01M8RM1AMH7QQ9V2NMCMRKJRE3'}}
 2026-12-01 10:57:31 [clip] 0 new clips pass filters
 2026-12-01 10:57:31 [cycle] made=0 approved=0 scheduled=0 posted=0 learned=0
+2026-12-01 12:39:15 [clip] twitch returned 49 clips; top: ohnePixel 9703v EN, lilypichu 3573v EN, HappyDies 2472v RU, 喬希啊 1894v ZH, donatchottv 1687v FR
+2026-12-01 12:39:15 [clip] 2 new clips pass filters
+2026-12-01 12:39:48 [clip] CohhCarnage 'Saved this for Sophie' (504 views) -> pending
+2026-12-01 12:40:11 [clip] ohnePixel 'krillion-guess-country-ia' (503 views) -> pending
+2026-12-01 12:40:17 [cycle] made=2 approved=0 scheduled=0 posted=0 learned=0
