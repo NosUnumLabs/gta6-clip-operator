@@ -43,7 +43,7 @@
   },
   "captions": true,
   "caption_words": 6,
-  "caption": "Yoon_Froggy wasn't ready for this\n\n\ud83c\udfa5 Yoon_Froggy\n\ud83c\udfa5 Yoon_Froggy on Twitch: twitch.tv/yoon_froggy\n\n#gtavi #gaming #gta6 #shorts",
+  "caption": "Yoon_Froggy wasn't ready for this\n\n🎥 Yoon_Froggy\n🎥 Yoon_Froggy on Twitch: twitch.tv/yoon_froggy\n\n#gtavi #gaming #gta6 #shorts",
   "title": "Yoon_Froggy wasn't ready for this | GTA 6",
   "disclosure_rendered": false,
   "muted_words": 0,
@@ -68,7 +68,7 @@
     "mean_db": -22.9,
     "duration": 39.552
   },
-  "status": "review",
+  "status": "rejected",
   "created": "2026-12-01T14:40:38.367342",
   "checks": {
     "no_story_spoiler": true,
@@ -135,5 +135,21 @@
     "title": "mental breakdown MONKA"
   },
   "value": 0.7898,
-  "review_asset": "draft:review-queue/yt_main__20261201-143955-a57c50.mp4"
+  "review_asset": "draft:review-queue/yt_main__20261201-143955-a57c50.mp4",
+  "critic": {
+    "hook": 5,
+    "retention": 4,
+    "shareability": 4,
+    "cut": 3,
+    "avg": 4.0,
+    "fixes": [
+      "Captions garbled: 'you're going to kill me, NPC' rendered as 'YOU'RE GOING' / 'ME, NPC!' (drops 'to kill'), then 'ME, NPC!' stays frozen for ~4 s over unrelated audio ('Jesus! Dude, that...')",
+      "Ends mid-sentence on 'Dude, that...' - extend to finish her line or cut right after 'Jesus!'",
+      "Second half (~3.5-7 s) is just the NPC driving her car away from behind with no visible reaction - payoff never lands",
+      "Use 50/50 split with facecam on top: blurfill shrinks gameplay to ~1/3 of frame and her face to a thumbnail inset",
+      "Cold open is OK (NPC already in her car on frame one) but needs the 'Hey, get out!' beat audible; consider starting ~1 s earlier at the pull-out",
+      "Replace template hook 'wasn't ready for this' with a specific banner, e.g. 'An NPC steals Yoon's car right in front of her in GTA 6'"
+    ]
+  },
+  "rejected_reason": "Garbled/stuck captions ('YOU'RE GOING' / 'ME, NPC!' frozen ~4 s), cut mid-sentence ('Dude, that...'), back half is just the car driving off with no reaction; blurfill layout makes face a tiny inset. avg 4.0"
 }

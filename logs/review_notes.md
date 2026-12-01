@@ -43,3 +43,7 @@
 - 20261201-123915-b8ce96 REJECT (avg 4.25): CohhCarnage vs a small dog - frame one is him kicking the dog + pistol fire at NPCs, captioned threat "kick this dog" (not brand-safe); blurfill, face a tiny inset; Twitch burned-in subs doubled; template "first hours" hook. Re-cut: open on the dog chasing him, ~10 s, end on the last "stop".
 - 20261201-123948-9db530 REJECT: Off-game - ohnePixel playing a browser geography quiz with chat on screen, no GTA 6 gameplay (Twitch category != gameplay); filler quote hook "A deep cut".
 - SYSTEMIC: Twitch GTA VI category clips include non-GTA content - need a gameplay-presence check on own-channel sources too; blurfill + burned-in subs still unresolved (issue open); quality_floor passed reaction_score 1 again.
+
+## 2026-12-01 run 5: 0 approved, 1 rejected (vicecast_own)
+- 20261201-143955-a57c50 REJECT (avg 4.0): Yoon_Froggy - NPC carjacks her car; frame one is decent (NPC climbing in) but captions are garbled ("you're going to kill me, NPC" -> "YOU'RE GOING" / "ME, NPC!", which then freezes ~4 s over other audio), cut ends mid-sentence ("Dude, that..."), back half is the car driving off with no reaction; blurfill, face a thumbnail; template hook "wasn't ready for this".
+- SYSTEMIC: caption renderer drops words and holds the last caption over later speech (only 6 caption words for 7 s); blurfill still the own-channel layout (issue open); edit ends at a fixed 7 s window instead of a sentence/reaction boundary.
