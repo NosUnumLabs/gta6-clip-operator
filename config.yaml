@@ -76,7 +76,7 @@ accounts:
   channel_url: https://www.youtube.com/@vicecastclips/shorts
 campaigns:
 - id: ruckus_dasgasd3m
-  active: true
+  active: false   # campaign closed (Dom: stopped Nov 24; Tomo: budget used up Nov 19)
   name: Dasgasd3m x RUCKUS | GTA 6
   url: https://contentrewards.com/c/campaigns/051002dd-5c46-43d0-a446-43f2957ba3a9
   platforms:
@@ -110,7 +110,7 @@ campaigns:
   min_clip_s: 15
   max_clip_s: 58
 - id: tomo_gta6
-  active: true
+  active: false   # campaign closed (Dom: stopped Nov 24; Tomo: budget used up Nov 19)
   name: TOMO GTA VI Clipping
   url: https://contentrewards.com/c/campaigns/df6de26f-86ec-4782-b818-1fc8053b99a4
   platforms:
