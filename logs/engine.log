@@ -466,3 +466,10 @@
 2026-12-01 03:10:41 [clip] 1 new clips pass filters
 2026-12-01 03:11:18 [gate] reject 20261201-031041-7714e2 (ohnePixel): transcript_safe: explicit or hateful language in clip; quality_floor: quality 0.52 below floor; no_reaction: only 0 reaction words within 4 s of the peak
 2026-12-01 03:11:18 [cycle] made=0 approved=0 scheduled=0 posted=0 learned=0
+2026-12-01 04:38:59 [clip] twitch returned 49 clips; top: ohnePixel 8598v EN, BauPenner 4227v DE, ZoReee 3082v EN, ironmouse 2907v EN, HappyDies 2287v RU
+2026-12-01 04:38:59 [clip] 4 new clips pass filters
+2026-12-01 04:39:19 [gate] reject 20261201-043859-130c14 (Joe_Bartolozzi): cutscene: letterbox on 68% of frames; quality_floor: quality 0.25 below floor
+2026-12-01 04:39:40 [gate] reject 20261201-043919-193ea2 (RealKatieB): no_reaction: only 0 reaction words within 4 s of the peak
+2026-12-01 04:40:15 [gate] reject 20261201-043940-c5f863 (NickEh30): no_reaction: only 0 reaction words within 4 s of the peak
+2026-12-01 04:41:10 [gate] reject 20261201-044015-040136 (CohhCarnage): cutscene: letterbox on 89% of frames; quality_floor: quality 0.25 below floor
+2026-12-01 04:41:10 [cycle] made=0 approved=0 scheduled=0 posted=0 learned=0

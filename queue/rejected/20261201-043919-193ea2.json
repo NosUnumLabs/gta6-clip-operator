@@ -1,0 +1,147 @@
+{
+  "id": "20261201-043919-193ea2",
+  "account_id": "yt_main",
+  "platform": "youtube",
+  "campaign_id": "vicecast_own",
+  "campaign_url": "",
+  "submit_within_min": 0,
+  "after_post_note": "",
+  "source": "https://clips.twitch.tv/HonorablePreciousAubergineHassaanChop-4bam4jsU2EzDrrFt",
+  "vod_title": "w vocals",
+  "streamer": "RealKatieB",
+  "rights_ok": true,
+  "highlight": {
+    "start": 0.0,
+    "end": 7.5,
+    "score": 1.5,
+    "peak": 4.5,
+    "peak_rel": 4.5
+  },
+  "render": {
+    "start": 0.0,
+    "duration": 11.11,
+    "zoom": 1.09,
+    "layout": "blurfill"
+  },
+  "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-043919-193ea2.mp4",
+  "hook": "\u201cCan i try a whistle though maybe\u201d",
+  "hook_id": "quote",
+  "hook_kind": "quote",
+  "edit": {
+    "bounds": [
+      0.0,
+      10.4
+    ],
+    "segments": [
+      [
+        0.0,
+        3.13
+      ],
+      [
+        4.12,
+        10.4
+      ]
+    ],
+    "cold_open": [
+      4.0,
+      5.7
+    ],
+    "cuts": 1
+  },
+  "captions": true,
+  "caption_words": 19,
+  "caption": "\u201cCan i try a whistle though maybe\u201d\n\n\ud83c\udfa5 RealKatieB\n\ud83c\udfa5 RealKatieB on Twitch: twitch.tv/realkatieb\n\n#shorts #gaming #gtavi #gta6",
+  "title": "RealKatieB: \u201cCan i try a whistle though maybe\u201d | GTA 6",
+  "disclosure_rendered": false,
+  "muted_words": 0,
+  "transcript": "can i try a whistle though maybe i don't have to try like i can just do one actually not bad though was that like",
+  "inspect": {
+    "letterbox": 0.0,
+    "black": 0.0,
+    "hash": [
+      16384203619071059875,
+      16240017805903619875,
+      16242913667035230392,
+      16167971230089934519,
+      16964053143832157875,
+      16169728582090419057,
+      16240821301037883696,
+      16386042033006699449,
+      16313985538480399281,
+      16169869323890785209,
+      16315545801230578683,
+      16171428405507979249
+    ],
+    "mean_db": -31.0,
+    "duration": 25.8
+  },
+  "status": "rejected",
+  "created": "2026-12-01T04:39:40.432475",
+  "checks": {
+    "no_story_spoiler": true,
+    "no_licensed_music": null,
+    "footage_rights_ok": true,
+    "disclosure_ok": true
+  },
+  "quality": 0.753,
+  "reaction_score": 0,
+  "compliance": {
+    "platform_allowed": {
+      "pass": true,
+      "why": ""
+    },
+    "campaign_window": {
+      "pass": true,
+      "why": ""
+    },
+    "source_authorized": {
+      "pass": true,
+      "why": ""
+    },
+    "duration": {
+      "pass": true,
+      "why": ""
+    },
+    "captions_present": {
+      "pass": true,
+      "why": ""
+    },
+    "transcript_safe": {
+      "pass": true,
+      "why": ""
+    },
+    "title_clean": {
+      "pass": true,
+      "why": ""
+    },
+    "no_spoiler_in_title": {
+      "pass": true,
+      "why": ""
+    },
+    "title_accurate": {
+      "pass": true,
+      "why": ""
+    },
+    "unique_to_campaign": {
+      "pass": true,
+      "why": ""
+    },
+    "daily_cap": {
+      "pass": true,
+      "why": ""
+    },
+    "quality_floor": {
+      "pass": true,
+      "why": ""
+    }
+  },
+  "twitch_clip": {
+    "slug": "HonorablePreciousAubergineHassaanChop-4bam4jsU2EzDrrFt",
+    "views": 656,
+    "login": "realkatieb",
+    "title": "w vocals"
+  },
+  "reject_reasons": [
+    "no_reaction: only 0 reaction words within 4 s of the peak"
+  ]
+}

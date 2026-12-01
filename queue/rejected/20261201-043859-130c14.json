@@ -1,0 +1,148 @@
+{
+  "id": "20261201-043859-130c14",
+  "account_id": "yt_main",
+  "platform": "youtube",
+  "campaign_id": "vicecast_own",
+  "campaign_url": "",
+  "submit_within_min": 0,
+  "after_post_note": "",
+  "source": "https://clips.twitch.tv/CuriousVictoriousTapirKeepo-pizs9ZdMzfs9s_R1",
+  "vod_title": "ron ?",
+  "streamer": "Joe_Bartolozzi",
+  "rights_ok": true,
+  "highlight": {
+    "start": 14.0,
+    "end": 24.0,
+    "score": 1.5,
+    "peak": 21.0,
+    "peak_rel": 21.0
+  },
+  "render": {
+    "start": 0.0,
+    "duration": 13.03,
+    "zoom": 1.043,
+    "layout": "blurfill"
+  },
+  "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-043859-130c14.mp4",
+  "hook": "Joe_Bartolozzi wasn't ready for this",
+  "hook_id": "s_notready",
+  "hook_kind": "template",
+  "edit": {
+    "bounds": [
+      13.31,
+      25.28
+    ],
+    "segments": [
+      [
+        13.31,
+        17.61
+      ],
+      [
+        18.26,
+        25.28
+      ]
+    ],
+    "cold_open": [
+      20.5,
+      22.2
+    ],
+    "cuts": 1
+  },
+  "captions": true,
+  "caption_words": 23,
+  "caption": "Joe_Bartolozzi wasn't ready for this\n\n\ud83c\udfa5 Joe_Bartolozzi\n\ud83c\udfa5 Joe_Bartolozzi on Twitch: twitch.tv/joe_bartolozzi\n\n#gta6 #shorts #gaming #gtavi",
+  "title": "Joe_Bartolozzi wasn't ready for this | GTA 6",
+  "disclosure_rendered": false,
+  "muted_words": 0,
+  "transcript": "Hours keep the ship sailing through storm, you know. Hey Mella. Can you look after Rafa? See of course. We'll send a couple guys with you No, that's unnecessary. I got my own team. Are you sure that's wise? Are you sure you know who you're talking to? I'm sorry, sir. Yeah Come on. We could take the company car. Oh Not raspberry. Oh my god. He's actually watching stable Ronaldo. Am I crazier was that actually Ron and the fucking?",
+  "inspect": {
+    "letterbox": 0.683,
+    "black": 0.0,
+    "hash": [
+      14764155077475406610,
+      9648334954099673624,
+      3300392343302362251,
+      17026997817271216321,
+      17680389201563605393,
+      12496763620229228769,
+      15124571225355019233,
+      5568991257744249566,
+      11574816273245254017,
+      13863418940133421827,
+      13863418940133421571,
+      13863418940135913777
+    ],
+    "mean_db": -37.8,
+    "duration": 30.0
+  },
+  "status": "rejected",
+  "created": "2026-12-01T04:39:19.569576",
+  "checks": {
+    "no_story_spoiler": true,
+    "no_licensed_music": null,
+    "footage_rights_ok": true,
+    "disclosure_ok": true
+  },
+  "quality": 0.249,
+  "reaction_score": 3,
+  "compliance": {
+    "platform_allowed": {
+      "pass": true,
+      "why": ""
+    },
+    "campaign_window": {
+      "pass": true,
+      "why": ""
+    },
+    "source_authorized": {
+      "pass": true,
+      "why": ""
+    },
+    "duration": {
+      "pass": true,
+      "why": ""
+    },
+    "captions_present": {
+      "pass": true,
+      "why": ""
+    },
+    "transcript_safe": {
+      "pass": true,
+      "why": ""
+    },
+    "title_clean": {
+      "pass": true,
+      "why": ""
+    },
+    "no_spoiler_in_title": {
+      "pass": true,
+      "why": ""
+    },
+    "title_accurate": {
+      "pass": true,
+      "why": ""
+    },
+    "unique_to_campaign": {
+      "pass": true,
+      "why": ""
+    },
+    "daily_cap": {
+      "pass": true,
+      "why": ""
+    },
+    "quality_floor": {
+      "pass": false,
+      "why": "quality 0.25 below floor"
+    }
+  },
+  "twitch_clip": {
+    "slug": "CuriousVictoriousTapirKeepo-pizs9ZdMzfs9s_R1",
+    "views": 766,
+    "login": "joe_bartolozzi",
+    "title": "ron ?"
+  },
+  "reject_reasons": [
+    "cutscene: letterbox on 68% of frames",
+    "quality_floor: quality 0.25 below floor"
+  ]
+}

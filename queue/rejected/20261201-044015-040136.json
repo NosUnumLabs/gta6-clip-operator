@@ -1,0 +1,148 @@
+{
+  "id": "20261201-044015-040136",
+  "account_id": "yt_main",
+  "platform": "youtube",
+  "campaign_id": "vicecast_own",
+  "campaign_url": "",
+  "submit_within_min": 0,
+  "after_post_note": "",
+  "source": "https://clips.twitch.tv/FaintAgitatedVelociraptorTheTarFu-nz8KmWQE7h0KG6PH",
+  "vod_title": "Cohh about to become a ...star of some sort",
+  "streamer": "CohhCarnage",
+  "rights_ok": true,
+  "highlight": {
+    "start": 26.0,
+    "end": 36.0,
+    "score": 1.5,
+    "peak": 33.0,
+    "peak_rel": 33.0
+  },
+  "render": {
+    "start": 0.0,
+    "duration": 16.07,
+    "zoom": 1.055,
+    "layout": "blurfill"
+  },
+  "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-044015-040136.mp4",
+  "hook": "CohhCarnage's first hours in GTA 6",
+  "hook_id": "s_firsthour",
+  "hook_kind": "template",
+  "edit": {
+    "bounds": [
+      25.19,
+      40.18
+    ],
+    "segments": [
+      [
+        25.19,
+        32.51
+      ],
+      [
+        33.16,
+        40.18
+      ]
+    ],
+    "cold_open": [
+      32.5,
+      34.2
+    ],
+    "cuts": 1
+  },
+  "captions": true,
+  "caption_words": 36,
+  "caption": "CohhCarnage's first hours in GTA 6\n\n\ud83c\udfa5 CohhCarnage\n\ud83c\udfa5 CohhCarnage on Twitch: twitch.tv/cohhcarnage\n\n#shorts #gtavi #gaming #gta6",
+  "title": "CohhCarnage's first hours in GTA 6 | GTA 6",
+  "disclosure_rendered": false,
+  "muted_words": 0,
+  "transcript": "and he was completely inappropriate. Completely. Maybe we can thank him together. Great, cut, cut, excellent work, ladies. You can now disrobe. We're gonna be moving on to Pool Boy on Sasha, then Pool Boy on Samantha, BJ, Missionary, Anal, a little two -on -one. I'm gonna want some close -ups for that, guys. And then Rodney. Yeah. I'm gonna want you to stiffen up and get involved. Sounds good. Alright, um, okay, everybody get into your positions. Yeah, looking good. Okay, is everybody good? Yeah, I am good. Good boy, are you good? What is that? Co -co -check on that. That's gonna fuck sound.",
+  "inspect": {
+    "letterbox": 0.892,
+    "black": 0.0,
+    "hash": [
+      10555565347110243486,
+      7333352059934690907,
+      4338042633542212121,
+      14689081828867197890,
+      11031876416647748838,
+      5717158602632424687,
+      12908737369123563044,
+      16923217545013601316,
+      7957678114595726432,
+      3345989897145082976,
+      10887320871684815416,
+      836422209970473384
+    ],
+    "mean_db": -26.8,
+    "duration": 60.01
+  },
+  "status": "rejected",
+  "created": "2026-12-01T04:41:10.777951",
+  "checks": {
+    "no_story_spoiler": true,
+    "no_licensed_music": null,
+    "footage_rights_ok": true,
+    "disclosure_ok": true
+  },
+  "quality": 0.247,
+  "reaction_score": 1,
+  "compliance": {
+    "platform_allowed": {
+      "pass": true,
+      "why": ""
+    },
+    "campaign_window": {
+      "pass": true,
+      "why": ""
+    },
+    "source_authorized": {
+      "pass": true,
+      "why": ""
+    },
+    "duration": {
+      "pass": true,
+      "why": ""
+    },
+    "captions_present": {
+      "pass": true,
+      "why": ""
+    },
+    "transcript_safe": {
+      "pass": true,
+      "why": ""
+    },
+    "title_clean": {
+      "pass": true,
+      "why": ""
+    },
+    "no_spoiler_in_title": {
+      "pass": true,
+      "why": ""
+    },
+    "title_accurate": {
+      "pass": true,
+      "why": ""
+    },
+    "unique_to_campaign": {
+      "pass": true,
+      "why": ""
+    },
+    "daily_cap": {
+      "pass": true,
+      "why": ""
+    },
+    "quality_floor": {
+      "pass": false,
+      "why": "quality 0.25 below floor"
+    }
+  },
+  "twitch_clip": {
+    "slug": "FaintAgitatedVelociraptorTheTarFu-nz8KmWQE7h0KG6PH",
+    "views": 505,
+    "login": "cohhcarnage",
+    "title": "Cohh about to become a ...star of some sort"
+  },
+  "reject_reasons": [
+    "cutscene: letterbox on 89% of frames",
+    "quality_floor: quality 0.25 below floor"
+  ]
+}

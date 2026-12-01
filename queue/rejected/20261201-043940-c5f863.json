@@ -1,0 +1,140 @@
+{
+  "id": "20261201-043940-c5f863",
+  "account_id": "yt_main",
+  "platform": "youtube",
+  "campaign_id": "vicecast_own",
+  "campaign_url": "",
+  "submit_within_min": 0,
+  "after_post_note": "",
+  "source": "https://clips.twitch.tv/GrossEnchantingSparrowAllenHuhu-QyNuVscXEuS6bJl9",
+  "vod_title": "PSYCHO NICK",
+  "streamer": "NickEh30",
+  "rights_ok": true,
+  "highlight": {
+    "start": 28.0,
+    "end": 38.0,
+    "score": 1.5,
+    "peak": 35.0,
+    "peak_rel": 35.0
+  },
+  "render": {
+    "start": 0.0,
+    "duration": 7.0,
+    "zoom": 1.002,
+    "layout": "blurfill"
+  },
+  "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-043940-c5f863.mp4",
+  "hook": "\u201cLet's get out of here\u201d",
+  "hook_id": "quote",
+  "hook_kind": "quote",
+  "edit": {
+    "bounds": [
+      36.53,
+      43.53
+    ],
+    "segments": [
+      [
+        36.53,
+        43.53
+      ]
+    ],
+    "cold_open": null,
+    "cuts": 0
+  },
+  "captions": true,
+  "caption_words": 13,
+  "caption": "\u201cLet's get out of here\u201d\n\n\ud83c\udfa5 NickEh30\n\ud83c\udfa5 NickEh30 on Twitch: twitch.tv/nickeh30\n\n#shorts #gta6 #gaming #gtavi",
+  "title": "NickEh30: \u201cLet's get out of here\u201d | GTA 6",
+  "disclosure_rendered": false,
+  "muted_words": 0,
+  "transcript": "Just go around treating people like this. There's like a social code or whatever, you know That's what I think about your social code Let's get out of here. We're out. We're out. They didn't even try. They didn't even try.",
+  "inspect": {
+    "letterbox": 0.0,
+    "black": 0.0,
+    "hash": [
+      9180367627350382102,
+      11320252545858679603,
+      4498567951711344157,
+      18203091869754570647,
+      18203021604629583771,
+      15897319367262975251,
+      8610494181915172758,
+      17253113540241470419,
+      813820400146724775,
+      2168933589169680174,
+      18209103153563505236,
+      8623177722885021631
+    ],
+    "mean_db": -25.3,
+    "duration": 47.722
+  },
+  "status": "rejected",
+  "created": "2026-12-01T04:40:15.969812",
+  "checks": {
+    "no_story_spoiler": true,
+    "no_licensed_music": null,
+    "footage_rights_ok": true,
+    "disclosure_ok": true
+  },
+  "quality": 0.739,
+  "reaction_score": 0,
+  "compliance": {
+    "platform_allowed": {
+      "pass": true,
+      "why": ""
+    },
+    "campaign_window": {
+      "pass": true,
+      "why": ""
+    },
+    "source_authorized": {
+      "pass": true,
+      "why": ""
+    },
+    "duration": {
+      "pass": true,
+      "why": ""
+    },
+    "captions_present": {
+      "pass": true,
+      "why": ""
+    },
+    "transcript_safe": {
+      "pass": true,
+      "why": ""
+    },
+    "title_clean": {
+      "pass": true,
+      "why": ""
+    },
+    "no_spoiler_in_title": {
+      "pass": true,
+      "why": ""
+    },
+    "title_accurate": {
+      "pass": true,
+      "why": ""
+    },
+    "unique_to_campaign": {
+      "pass": true,
+      "why": ""
+    },
+    "daily_cap": {
+      "pass": true,
+      "why": ""
+    },
+    "quality_floor": {
+      "pass": true,
+      "why": ""
+    }
+  },
+  "twitch_clip": {
+    "slug": "GrossEnchantingSparrowAllenHuhu-QyNuVscXEuS6bJl9",
+    "views": 513,
+    "login": "nickeh30",
+    "title": "PSYCHO NICK"
+  },
+  "reject_reasons": [
+    "no_reaction: only 0 reaction words within 4 s of the peak"
+  ]
+}
