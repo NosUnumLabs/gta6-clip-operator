@@ -526,3 +526,8 @@
 2026-12-01 21:46:24 [clip] 1 new clips pass filters
 2026-12-01 21:46:57 [gate] reject 20261201-214624-8f9da1 (Burn): technical: mostly black frames
 2026-12-01 21:46:57 [cycle] made=0 approved=0 scheduled=0 posted=0 learned=0
+2026-12-01 23:30:50 [learner] market scan: {'scanned': 50, 'trend_terms': ['kpop', 'who']}
+2026-12-01 23:30:51 [clip] twitch returned 45 clips; top: lilypichu 8899v EN, CohhCarnage 4335v EN, alanzoka 2876v PT, BauPenner 2215v DE, Joe_Bartolozzi 1786v EN
+2026-12-01 23:30:51 [clip] 1 new clips pass filters
+2026-12-01 23:31:06 [gate] reject 20261201-233051-71c01b (GiantBomb): no_reaction: only 0 reaction words within 4 s of the peak
+2026-12-01 23:31:06 [cycle] made=0 approved=0 scheduled=0 posted=0 learned=0

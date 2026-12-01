@@ -1,0 +1,140 @@
+{
+  "id": "20261201-233051-71c01b",
+  "account_id": "yt_main",
+  "platform": "youtube",
+  "campaign_id": "vicecast_own",
+  "campaign_url": "",
+  "submit_within_min": 0,
+  "after_post_note": "",
+  "source": "https://clips.twitch.tv/CautiousFunHeronVoHiYo-UnUlQ3Hu3d8J6PMI",
+  "vod_title": "not for you",
+  "streamer": "GiantBomb",
+  "rights_ok": true,
+  "highlight": {
+    "start": 0.0,
+    "end": 7.0,
+    "score": 1.5,
+    "peak": 4.0,
+    "peak_rel": 4.0
+  },
+  "render": {
+    "start": 0.0,
+    "duration": 7.99,
+    "zoom": 1.105,
+    "layout": "blurfill"
+  },
+  "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-233051-71c01b.mp4",
+  "hook": "\u201cBeen manifesting power like crazy\u201d",
+  "hook_id": "quote",
+  "hook_kind": "quote",
+  "edit": {
+    "bounds": [
+      1.14,
+      9.13
+    ],
+    "segments": [
+      [
+        1.14,
+        9.13
+      ]
+    ],
+    "cold_open": null,
+    "cuts": 0
+  },
+  "captions": true,
+  "caption_words": 11,
+  "caption": "\u201cBeen manifesting power like crazy\u201d\n\n\ud83c\udfa5 GiantBomb\n\ud83c\udfa5 GiantBomb on Twitch: twitch.tv/giantbomb\n\n#gtavi #shorts #gaming #gta6",
+  "title": "GiantBomb: \u201cBeen manifesting power like crazy\u201d | GTA 6",
+  "disclosure_rendered": false,
+  "muted_words": 0,
+  "transcript": "Andy you look great. Thanks girl. Been manifesting power like crazy",
+  "inspect": {
+    "letterbox": 0.0,
+    "black": 0.0,
+    "hash": [
+      3583351219266821772,
+      3583386403622132910,
+      4304208626016099470,
+      4159530492281790094,
+      4160656392723406478,
+      4160656392738086543,
+      3836433258765934287,
+      3836433258635886319,
+      3836291971398033134,
+      9042418231144144622,
+      9042488565528633006,
+      17689679712338353823
+    ],
+    "mean_db": -32.7,
+    "duration": 9.088
+  },
+  "status": "rejected",
+  "created": "2026-12-01T23:31:06.515071",
+  "checks": {
+    "no_story_spoiler": true,
+    "no_licensed_music": null,
+    "footage_rights_ok": true,
+    "disclosure_ok": true
+  },
+  "quality": 0.702,
+  "reaction_score": 0,
+  "compliance": {
+    "platform_allowed": {
+      "pass": true,
+      "why": ""
+    },
+    "campaign_window": {
+      "pass": true,
+      "why": ""
+    },
+    "source_authorized": {
+      "pass": true,
+      "why": ""
+    },
+    "duration": {
+      "pass": true,
+      "why": ""
+    },
+    "captions_present": {
+      "pass": true,
+      "why": ""
+    },
+    "transcript_safe": {
+      "pass": true,
+      "why": ""
+    },
+    "title_clean": {
+      "pass": true,
+      "why": ""
+    },
+    "no_spoiler_in_title": {
+      "pass": true,
+      "why": ""
+    },
+    "title_accurate": {
+      "pass": true,
+      "why": ""
+    },
+    "unique_to_campaign": {
+      "pass": true,
+      "why": ""
+    },
+    "daily_cap": {
+      "pass": true,
+      "why": ""
+    },
+    "quality_floor": {
+      "pass": true,
+      "why": ""
+    }
+  },
+  "twitch_clip": {
+    "slug": "CautiousFunHeronVoHiYo-UnUlQ3Hu3d8J6PMI",
+    "views": 532,
+    "login": "giantbomb",
+    "title": "not for you"
+  },
+  "reject_reasons": [
+    "no_reaction: only 0 reaction words within 4 s of the peak"
+  ]
+}
