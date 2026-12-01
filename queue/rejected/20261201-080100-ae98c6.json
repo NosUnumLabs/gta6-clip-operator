@@ -24,7 +24,7 @@
     "layout": "blurfill"
   },
   "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-080100-ae98c6.mp4",
-  "hook": "\u201cDo I have to abandon this house?\u201d",
+  "hook": "“Do I have to abandon this house?”",
   "hook_id": "quote",
   "hook_kind": "quote",
   "edit": {
@@ -46,8 +46,8 @@
   },
   "captions": true,
   "caption_words": 13,
-  "caption": "\u201cDo I have to abandon this house?\u201d\n\n\ud83c\udfa5 lilypichu\n\ud83c\udfa5 lilypichu on Twitch: twitch.tv/lilypichu\n\n#shorts #gaming #gtavi #gta6",
-  "title": "lilypichu: \u201cDo I have to abandon this house?\u201d | GTA 6",
+  "caption": "“Do I have to abandon this house?”\n\n🎥 lilypichu\n🎥 lilypichu on Twitch: twitch.tv/lilypichu\n\n#shorts #gaming #gtavi #gta6",
+  "title": "lilypichu: “Do I have to abandon this house?” | GTA 6",
   "disclosure_rendered": false,
   "muted_words": 0,
   "transcript": "No, no, don't come here. I'll call you. I'm just stressed. I'm stressed. Oh, fuck. That was... this is really stressful. Am I free now? Oh, wait. I got... do I have to abandon this house? I... I... I... I have to go pee. I think I almost pissed myself. Sorry. I'll be right back.",
@@ -71,7 +71,7 @@
     "mean_db": -23.2,
     "duration": 40.816667
   },
-  "status": "review",
+  "status": "rejected",
   "created": "2026-12-01T08:01:32.413490",
   "checks": {
     "no_story_spoiler": true,
@@ -138,5 +138,21 @@
     "title": "Lily let her guard down at the worst moment"
   },
   "value": 0.6319,
-  "review_asset": "draft:review-queue/yt_main__20261201-080100-ae98c6.mp4"
+  "review_asset": "draft:review-queue/yt_main__20261201-080100-ae98c6.mp4",
+  "critic": {
+    "hook": 4,
+    "retention": 4,
+    "shareability": 4,
+    "cut": 4,
+    "avg": 4.0,
+    "fixes": [
+      "Swap blurfill for 50/50 split: gameplay band is ~1/3 of frame, VTuber cam a small inset",
+      "Clip ends on 4 s of the pause-map screen (dead air) and cuts before the payoff line 'I have to go pee, I think I almost pissed myself' - extend to include it, then hard-cut ~2 s after",
+      "Cold open shows the masked attacker pinning Lucia (story mission 'Home Sweet Home') - mission objective text on screen; avoid story-mission UI",
+      "Quote hook 'Do I have to abandon this house?' is not a situation banner; reaction_score 3 but the reaction is mostly stammering"
+    ]
+  },
+  "rejected_reason": "Payoff cut off (ends on 4 s of pause-map dead air before her actual punchline), story-mission objective on screen, blurfill layout shrinks gameplay to ~1/3 of frame. Scores below bar.",
+  "rejected_at": 1796112885,
+  "rejected_by": "reviewer"
 }

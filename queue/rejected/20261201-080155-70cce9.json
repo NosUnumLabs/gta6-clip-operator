@@ -24,7 +24,7 @@
     "layout": "blurfill"
   },
   "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-080155-70cce9.mp4",
-  "hook": "Wait for it\u2026 (MissMikkaa in GTA 6)",
+  "hook": "Wait for it… (MissMikkaa in GTA 6)",
   "hook_id": "s_waitforit",
   "hook_kind": "template",
   "edit": {
@@ -50,8 +50,8 @@
   },
   "captions": true,
   "caption_words": 10,
-  "caption": "Wait for it\u2026 (MissMikkaa in GTA 6)\n\n\ud83c\udfa5 MissMikkaa\n\ud83c\udfa5 MissMikkaa on Twitch: twitch.tv/missmikkaa\n\n#shorts #gtavi #gaming #gta6",
-  "title": "Wait for it\u2026 (MissMikkaa in GTA 6) | GTA 6",
+  "caption": "Wait for it… (MissMikkaa in GTA 6)\n\n🎥 MissMikkaa\n🎥 MissMikkaa on Twitch: twitch.tv/missmikkaa\n\n#shorts #gtavi #gaming #gta6",
+  "title": "Wait for it… (MissMikkaa in GTA 6) | GTA 6",
   "disclosure_rendered": false,
   "muted_words": 0,
   "transcript": "Eek! Oh! Okay... I don't... How do I succeed in this kind of shit? What's... Like, how... I don't get it! It's always me! I'm playing... I'm out here playing rockedly, bro.",
@@ -75,7 +75,7 @@
     "mean_db": -20.7,
     "duration": 32.05
   },
-  "status": "review",
+  "status": "rejected",
   "created": "2026-12-01T08:02:23.936422",
   "checks": {
     "no_story_spoiler": true,
@@ -142,5 +142,22 @@
     "title": "how does she always manage to do things like this"
   },
   "value": 0.4216,
-  "review_asset": "draft:review-queue/yt_main__20261201-080155-70cce9.mp4"
+  "review_asset": "draft:review-queue/yt_main__20261201-080155-70cce9.mp4",
+  "critic": {
+    "hook": 4,
+    "retention": 5,
+    "shareability": 4,
+    "cut": 4,
+    "avg": 4.25,
+    "fixes": [
+      "The event (truck into the tree/bush at ~2 s) is not the first frame - cold open must land on the crash",
+      "Twitch burned-in subs ('do I succeed', 'of shit?') duplicated by our captions - double captions",
+      "Mid-clip radio-wheel overlay and a jump cut at 3.8 s; ends on her laughing with nothing new - cut ~1.5 s earlier",
+      "Generic 'Wait for it...' template hook; banner should state what happened",
+      "Blurfill layout: gameplay ~1/3 of frame, face small"
+    ]
+  },
+  "rejected_reason": "Unclear mishap that isn't on frame one, double captions (Twitch burned-in subs + ours), generic 'Wait for it' hook, blurfill layout. Scores below bar.",
+  "rejected_at": 1796112885,
+  "rejected_by": "reviewer"
 }
