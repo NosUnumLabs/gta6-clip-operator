@@ -462,3 +462,7 @@
 2026-12-01 02:39:51 [gate] reject 20261201-023926-bc024f (Agent00): no_reaction: only 0 reaction words within 4 s of the peak
 2026-12-01 02:40:39 [gate] reject 20261201-023951-6df2b7 (Loserfruit): transcript_safe: explicit or hateful language in clip; no_reaction: only 0 reaction words within 4 s of the peak
 2026-12-01 02:40:39 [cycle] made=0 approved=0 scheduled=0 posted=0 learned=0
+2026-12-01 03:10:41 [clip] twitch returned 49 clips; top: ohnePixel 8265v EN, BauPenner 4124v DE, ZoReee 3059v EN, ironmouse 2794v EN, HappyDies 2236v RU
+2026-12-01 03:10:41 [clip] 1 new clips pass filters
+2026-12-01 03:11:18 [gate] reject 20261201-031041-7714e2 (ohnePixel): transcript_safe: explicit or hateful language in clip; quality_floor: quality 0.52 below floor; no_reaction: only 0 reaction words within 4 s of the peak
+2026-12-01 03:11:18 [cycle] made=0 approved=0 scheduled=0 posted=0 learned=0

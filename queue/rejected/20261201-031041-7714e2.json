@@ -1,0 +1,142 @@
+{
+  "id": "20261201-031041-7714e2",
+  "account_id": "yt_main",
+  "platform": "youtube",
+  "campaign_id": "vicecast_own",
+  "campaign_url": "",
+  "submit_within_min": 0,
+  "after_post_note": "",
+  "source": "https://clips.twitch.tv/SmellyDrabPeachCurseLit--S6KLSkD5DpJaMZi",
+  "vod_title": "arrow",
+  "streamer": "ohnePixel",
+  "rights_ok": true,
+  "highlight": {
+    "start": 21.0,
+    "end": 31.0,
+    "score": 1.5,
+    "peak": 28.0,
+    "peak_rel": 28.0
+  },
+  "render": {
+    "start": 0.0,
+    "duration": 9.47,
+    "zoom": 1.034,
+    "layout": "blurfill"
+  },
+  "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-031041-7714e2.mp4",
+  "hook": "Wait for it\u2026 (ohnePixel in GTA 6)",
+  "hook_id": "s_waitforit",
+  "hook_kind": "template",
+  "edit": {
+    "bounds": [
+      25.43,
+      34.88
+    ],
+    "segments": [
+      [
+        25.43,
+        34.88
+      ]
+    ],
+    "cold_open": null,
+    "cuts": 0
+  },
+  "captions": true,
+  "caption_words": 6,
+  "caption": "Wait for it\u2026 (ohnePixel in GTA 6)\n\n\ud83c\udfa5 ohnePixel\n\ud83c\udfa5 ohnePixel on Twitch: twitch.tv/ohnepixel\n\n#shorts #gta6 #gtavi #gaming",
+  "title": "Wait for it\u2026 (ohnePixel in GTA 6) | GTA 6",
+  "disclosure_rendered": false,
+  "muted_words": 0,
+  "transcript": "Why is he naked? He looks like he's about to record a scene. Oh, no, I'm trying to be prepared for for bed Soon as this is over I'm Fronkin out Brush my teeth for me I Looks like he's about to die",
+  "inspect": {
+    "letterbox": 0.0,
+    "black": 0.0,
+    "hash": [
+      10319969587993363860,
+      18066956251747938451,
+      8099980025017461804,
+      15698299891839064981,
+      14323354075338801801,
+      14829975970990539155,
+      15913707243719847565,
+      14974066986540045244,
+      17577798809725366700,
+      3385718687696082579,
+      2743397999216854682,
+      5533997816926348955
+    ],
+    "mean_db": -21.0,
+    "duration": 41.322
+  },
+  "status": "rejected",
+  "created": "2026-12-01T03:11:18.895049",
+  "checks": {
+    "no_story_spoiler": true,
+    "no_licensed_music": null,
+    "footage_rights_ok": true,
+    "disclosure_ok": true
+  },
+  "quality": 0.518,
+  "reaction_score": 0,
+  "compliance": {
+    "platform_allowed": {
+      "pass": true,
+      "why": ""
+    },
+    "campaign_window": {
+      "pass": true,
+      "why": ""
+    },
+    "source_authorized": {
+      "pass": true,
+      "why": ""
+    },
+    "duration": {
+      "pass": true,
+      "why": ""
+    },
+    "captions_present": {
+      "pass": true,
+      "why": ""
+    },
+    "transcript_safe": {
+      "pass": false,
+      "why": "explicit or hateful language in clip"
+    },
+    "title_clean": {
+      "pass": true,
+      "why": ""
+    },
+    "no_spoiler_in_title": {
+      "pass": true,
+      "why": ""
+    },
+    "title_accurate": {
+      "pass": true,
+      "why": ""
+    },
+    "unique_to_campaign": {
+      "pass": true,
+      "why": ""
+    },
+    "daily_cap": {
+      "pass": true,
+      "why": ""
+    },
+    "quality_floor": {
+      "pass": false,
+      "why": "quality 0.52 below floor"
+    }
+  },
+  "twitch_clip": {
+    "slug": "SmellyDrabPeachCurseLit--S6KLSkD5DpJaMZi",
+    "views": 501,
+    "login": "ohnepixel",
+    "title": "arrow"
+  },
+  "reject_reasons": [
+    "transcript_safe: explicit or hateful language in clip",
+    "quality_floor: quality 0.52 below floor",
+    "no_reaction: only 0 reaction words within 4 s of the peak"
+  ]
+}
