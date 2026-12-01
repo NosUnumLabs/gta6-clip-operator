@@ -75,6 +75,32 @@ accounts:
   - 20:00-23:30
   channel_url: https://www.youtube.com/@vicecastclips/shorts
 campaigns:
+- id: vicecast_own
+  active: true
+  own_channel: true          # independent Vicecast channel (not a paid campaign): VI Moments-style
+  name: Vicecast own channel - top Twitch GTA 6 moments
+  platforms:
+  - youtube
+  rate_per_1k: 0
+  disclosure_required: false
+  required_hashtags: []
+  required_credit: []
+  title_blocklist:
+  - ending
+  - finale
+  - final mission
+  min_clip_s: 7              # their data + ours: 7-12 s wins when no campaign minimum applies
+  max_clip_s: 20
+  lead_s: 7.0                # seconds of setup before the punchline
+  cold_open_min_lead: 3      # first frame = the punchline
+  max_posts_per_day: 4
+  max_items_per_cycle: 8
+  sources:
+  - name: Twitch GTA VI top clips
+    url: 'twitch-top-clips:Grand Theft Auto VI'
+    period: LAST_DAY
+    min_views: 500
+    languages: [en]
 - id: ruckus_dasgasd3m
   active: false   # campaign closed (Dom: stopped Nov 24; Tomo: budget used up Nov 19)
   name: Dasgasd3m x RUCKUS | GTA 6

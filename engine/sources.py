@@ -51,6 +51,33 @@ def _kick_vods(slug, limit):
     return out
 
 
+TWITCH_GQL = "https://gql.twitch.tv/gql"
+TWITCH_CLIENT_ID = "kimne78kx3ncx6brgo4mv6wki5h1ko"   # Twitch web client id (public; same one yt-dlp uses)
+
+
+def twitch_top_clips(game, period="LAST_DAY", first=50):
+    """Most-viewed viewer-made clips for a game category: viewers clip the funniest moments
+    themselves, so this is both the moment finder and the streamer scorer."""
+    import requests
+    q = ('query($g:String!,$n:Int!){game(name:$g){clips(first:$n,criteria:{period:%s,sort:VIEWS_DESC})'
+         '{edges{node{slug title viewCount durationSeconds createdAt language '
+         'broadcaster{login displayName}}}}}}' % period)
+    r = requests.post(TWITCH_GQL, json={"query": q, "variables": {"g": game, "n": first}},
+                      headers={"Client-Id": TWITCH_CLIENT_ID}, timeout=30)
+    r.raise_for_status()
+    game_ = (r.json().get("data") or {}).get("game") or {}
+    out = []
+    for e in ((game_.get("clips") or {}).get("edges") or []):
+        n = e["node"]
+        b = n.get("broadcaster") or {}
+        out.append({"id": "twclip:" + n["slug"], "url": "https://clips.twitch.tv/" + n["slug"],
+                    "title": n.get("title", ""), "views": n.get("viewCount", 0),
+                    "duration": n.get("durationSeconds"), "date": (n.get("createdAt") or "")[:10],
+                    "language": n.get("language"), "login": b.get("login", ""),
+                    "streamer": b.get("displayName") or b.get("login", ""), "clip": True})
+    return out
+
+
 def list_vods(url, limit=5):
     """Return [{id, url, title, duration, date}] newest first. Local paths are listed directly."""
     m = re.match(r"https?://(www\.)?kick\.com/([^/]+)/videos/?$", url)
@@ -86,6 +113,16 @@ def new_vods(campaign, limit=3):
     found = []
     for src in campaign.get("sources", []):
         try:
+            if src["url"].startswith("twitch-top-clips:"):
+                rows = twitch_top_clips(src["url"].split(":", 1)[1], src.get("period", "LAST_DAY"))
+                rows = [v for v in rows if v["views"] >= src.get("min_views", 0)
+                        and (not src.get("languages") or (v.get("language") or "").split("-")[0] in src["languages"])
+                        and v["login"] not in src.get("exclude", [])]
+                for v in rows:
+                    if v["id"] not in s["processed"]:
+                        v["campaign_id"] = campaign["id"]
+                        found.append(v)
+                continue
             for v in list_vods(src["url"], limit=limit):
                 if v["id"] in s["processed"]:
                     continue
@@ -102,6 +139,14 @@ def new_vods(campaign, limit=3):
         except Exception as e:
             print(f"[sources] cannot list {src['url']}: {e}")
     return found
+
+
+def fetch_clip(vod, workdir, tag):
+    """Download a whole Twitch clip (they are short, so no sectioning)."""
+    out = Path(workdir) / f"{tag}.mp4"
+    subprocess.run([_ytdlp(), "-f", "b[height<=1080]/b", "--merge-output-format", "mp4", "-o", str(out),
+                    "--no-part", vod["url"]], check=True, timeout=600, capture_output=True)
+    return out
 
 
 def mark_processed(vod_id):

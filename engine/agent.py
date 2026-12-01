@@ -55,6 +55,9 @@ def produce(cfg, L, max_vods=2, per_vod=6):
                         and a.get("active", True)]
             if not accounts:
                 continue
+            if camp.get("own_channel"):
+                made += _produce_clips(cfg, L, camp, accounts, work, made)
+                continue
             for vod in sources.new_vods(camp)[:max_vods]:
                 try:
                     audio = sources.fetch_audio(vod, work)
@@ -118,6 +121,55 @@ def produce(cfg, L, max_vods=2, per_vod=6):
     return made
 
 
+def _produce_clips(cfg, L, camp, accounts, work, made0):
+    """Own-channel track: viewer-made Twitch clips (top of the GTA VI category) -> short,
+    punchline-first Shorts. Viewers already found the moment; we find its exact peak and recut."""
+    made = 0
+    items = sources.new_vods(camp)
+    items.sort(key=lambda v: -v.get("views", 0))
+    for vod in items[: camp.get("max_items_per_cycle", 8)]:
+        tag = new_id()
+        try:
+            sec = sources.fetch_clip(vod, work, tag)
+            clips, dur = find_highlights(str(sec), cfg, chat_offsets=None)
+            if not dur:
+                raise ValueError("empty clip")
+            peak = clips[0]["peak"] if clips else dur * 0.6
+            score = clips[0]["score"] if clips else 1.5
+            lead = camp.get("lead_s", 8.0)
+            local = {"start": max(0.0, peak - lead), "end": min(dur, peak + 3.0), "score": max(score, 1.5),
+                     "peak": peak, "peak_rel": peak}
+            from .layout import big_face_ratio
+            if big_face_ratio(sec) > cfg["autoreview"].get("max_big_face_ratio", 0.4) and not camp.get("allow_irl"):
+                log(cfg, f"[gate] skip {tag}: off-game ({vod['streamer']} full-screen camera)")
+                sources.mark_processed(vod["id"]); continue
+            c2 = dict(camp, streamer=vod["streamer"],
+                      caption_suffix=f"\U0001F3A5 {vod['streamer']} on Twitch: twitch.tv/{vod['login']}")
+            insp = autoreview.inspect(sec, cfg)
+            acc = accounts[(made0 + made) % len(accounts)]
+            job = _render_job(cfg, L, c2, acc, vod, sec, local, insp, tag)
+            job["twitch_clip"] = {"slug": vod["id"].split(":", 1)[1], "views": vod.get("views"),
+                                  "login": vod["login"], "title": vod.get("title")}
+            reasons = autoreview.gates(job, insp, cfg, _history_hashes(cfg, L), c2)
+            reasons += job.pop("_compliance_fail", [])
+            if reasons:
+                job["status"] = "rejected"; job["reject_reasons"] = reasons
+                write_json(Path(cfg["paths"]["queue"], "rejected", f"{tag}.json"), job)
+                Path(job["file"]).unlink(missing_ok=True)
+                log(cfg, f"[gate] reject {tag} ({vod['streamer']}): {'; '.join(reasons)}")
+            else:
+                write_json(Path(cfg["paths"]["queue"], "pending", f"{tag}.json"), job)
+                made += 1
+                log(cfg, f"[clip] {vod['streamer']} '{vod.get('title','')[:40]}' ({vod.get('views')} views) -> pending")
+        except Exception as e:
+            log(cfg, f"[clip] failed {vod.get('url')}: {e}")
+        finally:
+            sources.mark_processed(vod["id"])
+            for f in work.glob("*"):
+                f.unlink(missing_ok=True)
+    return made
+
+
 def _loud_fn(path):
     """Returns loud(t0, t1): True if that stretch has notable game audio (keep, don't cut)."""
     import numpy as np
@@ -163,7 +215,7 @@ def _render_job(cfg, L, camp, acc, vod, sec, clip, insp, tag):
         segs = [(s, e)]  # trimming would drop it under the campaign minimum: keep it whole
     # 3) cold open: flash the payoff first when the setup is long
     cold = None
-    if q.get("cold_open", True) and clip["peak_rel"] - s > 6:
+    if q.get("cold_open", True) and clip["peak_rel"] - s > camp.get("cold_open_min_lead", 6):
         cold = (max(s, clip["peak_rel"] - 0.5), min(e, clip["peak_rel"] + 1.2))
     edited = Path(cfg["paths"]["output"], f"{tag}_edit.mp4")
     edited, cold_len, total = assemble(sec, segs, edited, cold_open=cold)
