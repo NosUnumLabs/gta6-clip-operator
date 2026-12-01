@@ -1,0 +1,147 @@
+{
+  "id": "20261201-214624-8f9da1",
+  "account_id": "yt_main",
+  "platform": "youtube",
+  "campaign_id": "vicecast_own",
+  "campaign_url": "",
+  "submit_within_min": 0,
+  "after_post_note": "",
+  "source": "https://clips.twitch.tv/BusyTubularGiraffeVoteYea-038PjE8kJBhX1VTH",
+  "vod_title": "Burn when he's not streaming",
+  "streamer": "Burn",
+  "rights_ok": true,
+  "highlight": {
+    "start": 21.5,
+    "end": 29.888,
+    "score": 1.5,
+    "peak": 28.5,
+    "peak_rel": 28.5
+  },
+  "render": {
+    "start": 0.0,
+    "duration": 7.9,
+    "zoom": 1.072,
+    "layout": "blurfill"
+  },
+  "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-214624-8f9da1.mp4",
+  "hook": "This GTA 6 moment broke Burn",
+  "hook_id": "s_broke",
+  "hook_kind": "template",
+  "edit": {
+    "bounds": [
+      21.05,
+      32.04
+    ],
+    "segments": [
+      [
+        21.05,
+        25.33
+      ],
+      [
+        28.06,
+        32.04
+      ]
+    ],
+    "cold_open": [
+      28.0,
+      29.7
+    ],
+    "cuts": 1
+  },
+  "captions": true,
+  "caption_words": 13,
+  "caption": "This GTA 6 moment broke Burn\n\n\ud83c\udfa5 Burn\n\ud83c\udfa5 Burn on Twitch: twitch.tv/burn\n\n#shorts #gta6 #gaming #gtavi",
+  "title": "This GTA 6 moment broke Burn | GTA 6",
+  "disclosure_rendered": false,
+  "muted_words": 0,
+  "transcript": "Oh my god. Oh my fucking love Grand Theft Auto. Oh my fucking God. I love Grand Theft Auto so fucking. I did. We need a ref. Fistly done. Oh my god. Oh my fucking love Grand Theft Auto. Oh my fucking God. I love Grand Theft Auto so fucking. Oh boy.",
+  "inspect": {
+    "letterbox": 0.0,
+    "black": 0.85,
+    "hash": [
+      84534934439617107,
+      84534922477462371,
+      87912557538599747,
+      74953820716819011,
+      11340475980210787,
+      289553030471278802,
+      2383745686174769409,
+      2388126887824236931,
+      2383622548759331073,
+      2380233879842906913,
+      2380233879841831193,
+      2383604948652876033
+    ],
+    "mean_db": -31.2,
+    "duration": 29.888
+  },
+  "status": "rejected",
+  "created": "2026-12-01T21:46:57.563230",
+  "checks": {
+    "no_story_spoiler": true,
+    "no_licensed_music": null,
+    "footage_rights_ok": true,
+    "disclosure_ok": true
+  },
+  "quality": 0.714,
+  "reaction_score": 1,
+  "compliance": {
+    "platform_allowed": {
+      "pass": true,
+      "why": ""
+    },
+    "campaign_window": {
+      "pass": true,
+      "why": ""
+    },
+    "source_authorized": {
+      "pass": true,
+      "why": ""
+    },
+    "duration": {
+      "pass": true,
+      "why": ""
+    },
+    "captions_present": {
+      "pass": true,
+      "why": ""
+    },
+    "transcript_safe": {
+      "pass": true,
+      "why": ""
+    },
+    "title_clean": {
+      "pass": true,
+      "why": ""
+    },
+    "no_spoiler_in_title": {
+      "pass": true,
+      "why": ""
+    },
+    "title_accurate": {
+      "pass": true,
+      "why": ""
+    },
+    "unique_to_campaign": {
+      "pass": true,
+      "why": ""
+    },
+    "daily_cap": {
+      "pass": true,
+      "why": ""
+    },
+    "quality_floor": {
+      "pass": true,
+      "why": ""
+    }
+  },
+  "twitch_clip": {
+    "slug": "BusyTubularGiraffeVoteYea-038PjE8kJBhX1VTH",
+    "views": 546,
+    "login": "burn",
+    "title": "Burn when he's not streaming"
+  },
+  "reject_reasons": [
+    "technical: mostly black frames"
+  ]
+}

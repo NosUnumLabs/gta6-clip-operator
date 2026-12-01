@@ -522,3 +522,7 @@
 2026-12-01 19:40:45 [clip] twitch returned 49 clips; top: lilypichu 7207v EN, CohhCarnage 2368v EN, sashagrey 2061v EN, alanzoka 1999v PT, BauPenner 1777v DE
 2026-12-01 19:40:45 [clip] 0 new clips pass filters
 2026-12-01 19:40:45 [cycle] made=0 approved=0 scheduled=0 posted=0 learned=0
+2026-12-01 21:46:24 [clip] twitch returned 47 clips; top: lilypichu 8163v EN, CohhCarnage 3497v EN, alanzoka 2435v PT, BauPenner 2063v DE, Joe_Bartolozzi 1673v EN
+2026-12-01 21:46:24 [clip] 1 new clips pass filters
+2026-12-01 21:46:57 [gate] reject 20261201-214624-8f9da1 (Burn): technical: mostly black frames
+2026-12-01 21:46:57 [cycle] made=0 approved=0 scheduled=0 posted=0 learned=0
