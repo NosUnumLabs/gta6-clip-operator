@@ -1,0 +1,146 @@
+{
+  "id": "20261201-103850-406a2c",
+  "account_id": "yt_main",
+  "platform": "youtube",
+  "campaign_id": "vicecast_own",
+  "campaign_url": "",
+  "submit_within_min": 0,
+  "after_post_note": "",
+  "source": "https://clips.twitch.tv/MoistNaiveSrirachaYouWHY-oknSoFkYE3OIWJaS",
+  "vod_title": "dont drive slow",
+  "streamer": "Swagg",
+  "rights_ok": true,
+  "highlight": {
+    "start": 9.0,
+    "end": 19.0,
+    "score": 1.626,
+    "peak": 16.0,
+    "peak_rel": 16.0
+  },
+  "render": {
+    "start": 0.0,
+    "duration": 14.1,
+    "zoom": 1.039,
+    "layout": "blurfill"
+  },
+  "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-103850-406a2c.mp4",
+  "hook": "Chat lost it at this part",
+  "hook_id": "s_chat",
+  "hook_kind": "template",
+  "edit": {
+    "bounds": [
+      7.04,
+      21.91
+    ],
+    "segments": [
+      [
+        7.04,
+        11.02
+      ],
+      [
+        12.55,
+        21.91
+      ]
+    ],
+    "cold_open": [
+      15.5,
+      17.2
+    ],
+    "cuts": 1
+  },
+  "captions": true,
+  "caption_words": 13,
+  "caption": "Chat lost it at this part\n\n\ud83c\udfa5 Swagg\n\ud83c\udfa5 Swagg on Twitch: twitch.tv/swagg\n\n#gaming #gta6 #gtavi #shorts",
+  "title": "Chat lost it at this part | GTA 6",
+  "disclosure_rendered": false,
+  "muted_words": 0,
+  "transcript": "Cops we gotta lose them Do not drive slow, maybe drive slow No, no, no, no, no, no",
+  "inspect": {
+    "letterbox": 0.0,
+    "black": 0.0,
+    "hash": [
+      17400110093647842318,
+      18003590279190580366,
+      15336078879983175318,
+      17905253275825251998,
+      13866998803250595470,
+      4918426050043876879,
+      3491399817989579969,
+      16312921457780562329,
+      14007060168643420723,
+      17651503204578201228,
+      17337902662666936015,
+      17307393543845502140
+    ],
+    "mean_db": -32.7,
+    "duration": 20.928
+  },
+  "status": "review",
+  "created": "2026-12-01T10:39:36.042903",
+  "checks": {
+    "no_story_spoiler": true,
+    "no_licensed_music": null,
+    "footage_rights_ok": true,
+    "disclosure_ok": true
+  },
+  "quality": 0.592,
+  "reaction_score": 6,
+  "compliance": {
+    "platform_allowed": {
+      "pass": true,
+      "why": ""
+    },
+    "campaign_window": {
+      "pass": true,
+      "why": ""
+    },
+    "source_authorized": {
+      "pass": true,
+      "why": ""
+    },
+    "duration": {
+      "pass": true,
+      "why": ""
+    },
+    "captions_present": {
+      "pass": true,
+      "why": ""
+    },
+    "transcript_safe": {
+      "pass": true,
+      "why": ""
+    },
+    "title_clean": {
+      "pass": true,
+      "why": ""
+    },
+    "no_spoiler_in_title": {
+      "pass": true,
+      "why": ""
+    },
+    "title_accurate": {
+      "pass": true,
+      "why": ""
+    },
+    "unique_to_campaign": {
+      "pass": true,
+      "why": ""
+    },
+    "daily_cap": {
+      "pass": true,
+      "why": ""
+    },
+    "quality_floor": {
+      "pass": true,
+      "why": ""
+    }
+  },
+  "twitch_clip": {
+    "slug": "MoistNaiveSrirachaYouWHY-oknSoFkYE3OIWJaS",
+    "views": 544,
+    "login": "swagg",
+    "title": "dont drive slow"
+  },
+  "value": 0.6871,
+  "review_asset": "draft:review-queue/yt_main__20261201-103850-406a2c.mp4"
+}

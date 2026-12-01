@@ -483,3 +483,8 @@
 2026-12-01 08:01:55 [clip] sashagrey 'Lag' (599 views) -> pending
 2026-12-01 08:02:23 [clip] MissMikkaa 'how does she always manage to do things ' (554 views) -> pending
 2026-12-01 08:02:30 [cycle] made=3 approved=0 scheduled=0 posted=0 learned=0
+2026-12-01 10:38:50 [clip] twitch returned 49 clips; top: ohnePixel 9450v EN, BauPenner 5087v DE, ironmouse 3165v EN, ZoReee 3137v EN, lilypichu 2660v EN
+2026-12-01 10:38:50 [clip] 2 new clips pass filters
+2026-12-01 10:39:36 [clip] Swagg 'dont drive slow' (544 views) -> pending
+2026-12-01 10:40:13 [gate] reject 20261201-103936-517e0d (Fanum): captions_present: no clean subtitles (too little detected speech); quality_floor: quality 0.43 below floor; no_reaction: only 0 reaction words within 4 s of the peak
+2026-12-01 10:40:16 [cycle] made=1 approved=0 scheduled=0 posted=0 learned=0

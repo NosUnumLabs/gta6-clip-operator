@@ -1,0 +1,142 @@
+{
+  "id": "20261201-103936-517e0d",
+  "account_id": "yt_main",
+  "platform": "youtube",
+  "campaign_id": "vicecast_own",
+  "campaign_url": "",
+  "submit_within_min": 0,
+  "after_post_note": "",
+  "source": "https://clips.twitch.tv/UgliestAmericanTitanStrawBeary-8JHNMFLJAMT6GxnL",
+  "vod_title": "Fanum \u00b7 Grand Theft Auto VI",
+  "streamer": "Fanum",
+  "rights_ok": true,
+  "highlight": {
+    "start": 0.0,
+    "end": 5.0,
+    "score": 1.5,
+    "peak": 2.0,
+    "peak_rel": 2.0
+  },
+  "render": {
+    "start": 0.0,
+    "duration": 7.0,
+    "zoom": 1.013,
+    "layout": "blurfill"
+  },
+  "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-103936-517e0d.mp4",
+  "hook": "Fanum's reaction to GTA 6 \ud83d\ude2d",
+  "hook_id": "s_reaction",
+  "hook_kind": "template",
+  "edit": {
+    "bounds": [
+      9.37,
+      16.37
+    ],
+    "segments": [
+      [
+        9.37,
+        16.37
+      ]
+    ],
+    "cold_open": null,
+    "cuts": 0
+  },
+  "captions": true,
+  "caption_words": 3,
+  "caption": "Fanum's reaction to GTA 6 \ud83d\ude2d\n\n\ud83c\udfa5 Fanum\n\ud83c\udfa5 Fanum on Twitch: twitch.tv/fanum\n\n#shorts #gta6 #gtavi #gaming",
+  "title": "Fanum's reaction to GTA 6 \ud83d\ude2d | GTA 6",
+  "disclosure_rendered": false,
+  "muted_words": 0,
+  "transcript": "There we go.",
+  "inspect": {
+    "letterbox": 0.0,
+    "black": 0.0,
+    "hash": [
+      18302290184511466818,
+      13109132882045688281,
+      16999369999850641795,
+      17430325833833112688,
+      18343576562364762064,
+      18301910812680112101,
+      17795546126949928013,
+      13455131408207935263,
+      2680102482451739966,
+      9910464978703916230,
+      3148619675463357576,
+      18001266900055019078
+    ],
+    "mean_db": -23.0,
+    "duration": 30.016
+  },
+  "status": "rejected",
+  "created": "2026-12-01T10:40:13.220629",
+  "checks": {
+    "no_story_spoiler": true,
+    "no_licensed_music": null,
+    "footage_rights_ok": true,
+    "disclosure_ok": true
+  },
+  "quality": 0.426,
+  "reaction_score": 0,
+  "compliance": {
+    "platform_allowed": {
+      "pass": true,
+      "why": ""
+    },
+    "campaign_window": {
+      "pass": true,
+      "why": ""
+    },
+    "source_authorized": {
+      "pass": true,
+      "why": ""
+    },
+    "duration": {
+      "pass": true,
+      "why": ""
+    },
+    "captions_present": {
+      "pass": false,
+      "why": "no clean subtitles (too little detected speech)"
+    },
+    "transcript_safe": {
+      "pass": true,
+      "why": ""
+    },
+    "title_clean": {
+      "pass": true,
+      "why": ""
+    },
+    "no_spoiler_in_title": {
+      "pass": true,
+      "why": ""
+    },
+    "title_accurate": {
+      "pass": true,
+      "why": ""
+    },
+    "unique_to_campaign": {
+      "pass": true,
+      "why": ""
+    },
+    "daily_cap": {
+      "pass": true,
+      "why": ""
+    },
+    "quality_floor": {
+      "pass": false,
+      "why": "quality 0.43 below floor"
+    }
+  },
+  "twitch_clip": {
+    "slug": "UgliestAmericanTitanStrawBeary-8JHNMFLJAMT6GxnL",
+    "views": 522,
+    "login": "fanum",
+    "title": "Fanum \u00b7 Grand Theft Auto VI"
+  },
+  "reject_reasons": [
+    "captions_present: no clean subtitles (too little detected speech)",
+    "quality_floor: quality 0.43 below floor",
+    "no_reaction: only 0 reaction words within 4 s of the peak"
+  ]
+}
