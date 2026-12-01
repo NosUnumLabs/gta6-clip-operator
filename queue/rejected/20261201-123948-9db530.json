@@ -24,7 +24,7 @@
     "layout": "blurfill"
   },
   "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-123948-9db530.mp4",
-  "hook": "\u201cA deep cut\u201d",
+  "hook": "“A deep cut”",
   "hook_id": "quote",
   "hook_kind": "quote",
   "edit": {
@@ -43,8 +43,8 @@
   },
   "captions": true,
   "caption_words": 17,
-  "caption": "\u201cA deep cut\u201d\n\n\ud83c\udfa5 ohnePixel\n\ud83c\udfa5 ohnePixel on Twitch: twitch.tv/ohnepixel\n\n#gaming #gta6 #shorts #gtavi",
-  "title": "ohnePixel: \u201cA deep cut\u201d | GTA 6",
+  "caption": "“A deep cut”\n\n🎥 ohnePixel\n🎥 ohnePixel on Twitch: twitch.tv/ohnepixel\n\n#gaming #gta6 #shorts #gtavi",
+  "title": "ohnePixel: “A deep cut” | GTA 6",
   "disclosure_rendered": false,
   "muted_words": 0,
   "transcript": "one name a country ending in India and North Macedonia North Macedonia what else Pakistan near Jerusalem no Egypt now bro North Macedonia is OD but No, that's a deep cut. That's a deep cut. Oh my god. Come on. Come on. Come on Turn the radio on Good stuff good stuff good stuff don't slow down though don't slow down though",
@@ -68,7 +68,7 @@
     "mean_db": -20.4,
     "duration": 41.621
   },
-  "status": "review",
+  "status": "rejected",
   "created": "2026-12-01T12:40:11.747502",
   "checks": {
     "no_story_spoiler": true,
@@ -135,5 +135,18 @@
     "title": "krillion-guess-country-ia"
   },
   "value": 0.7235,
-  "review_asset": "draft:review-queue/yt_main__20261201-123948-9db530.mp4"
+  "review_asset": "draft:review-queue/yt_main__20261201-123948-9db530.mp4",
+  "critic": {
+    "hook": 2,
+    "retention": 3,
+    "shareability": 2,
+    "cut": 4,
+    "avg": 2.75,
+    "fixes": [
+      "Off-game: this is a browser geography quiz ('Name a country ending in...') with chat on screen, no GTA 6 gameplay - the Twitch clip was filed under the GTA VI category but isn't GTA content; add a gameplay-presence check",
+      "Hook 'A deep cut' is a meaningless filler quote",
+      "Radio/'turn the radio on' line and 7 s with no payoff"
+    ]
+  },
+  "rejected_reason": "Off-game footage: ohnePixel playing a browser country-guessing quiz with chat overlay - no GTA 6 gameplay; filler quote hook."
 }

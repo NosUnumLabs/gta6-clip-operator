@@ -46,7 +46,7 @@
   },
   "captions": true,
   "caption_words": 37,
-  "caption": "CohhCarnage's first hours in GTA 6\n\n\ud83c\udfa5 CohhCarnage\n\ud83c\udfa5 CohhCarnage on Twitch: twitch.tv/cohhcarnage\n\n#gta6 #shorts #gtavi #gaming",
+  "caption": "CohhCarnage's first hours in GTA 6\n\n🎥 CohhCarnage\n🎥 CohhCarnage on Twitch: twitch.tv/cohhcarnage\n\n#gta6 #shorts #gtavi #gaming",
   "title": "CohhCarnage's first hours in GTA 6 | GTA 6",
   "disclosure_rendered": false,
   "muted_words": 0,
@@ -71,7 +71,7 @@
     "mean_db": -22.5,
     "duration": 19.562
   },
-  "status": "review",
+  "status": "rejected",
   "created": "2026-12-01T12:39:48.933186",
   "checks": {
     "no_story_spoiler": true,
@@ -138,5 +138,20 @@
     "title": "Saved this for Sophie"
   },
   "value": 0.4327,
-  "review_asset": "draft:review-queue/yt_main__20261201-123915-b8ce96.mp4"
+  "review_asset": "draft:review-queue/yt_main__20261201-123915-b8ce96.mp4",
+  "critic": {
+    "hook": 4,
+    "retention": 5,
+    "shareability": 5,
+    "cut": 3,
+    "avg": 4.25,
+    "fixes": [
+      "Frame one shows the player kicking the dog and firing a pistol at NPCs - open instead on the dog chasing him in the street (~src 11-12 s) so the joke (tiny dog vs armed man begging 'stop, I don't want to kill you') leads without animal-kicking/gunfire up front",
+      "Drop the opening threat monologue ('in your goddamn knees... kick this dog') - it reads as animal cruelty, not comedy; cut to ~10 s ending on the last 'stop'",
+      "Use the 50/50 split: Cohh's face is a ~150px inset in a blurfill band, so the reaction is invisible",
+      "Twitch burned-in subtitles are doubled by our captions - detect and crop/skip them",
+      "Replace template hook 's_firsthour' with a specific banner (e.g. a small dog that won't leave him alone)"
+    ]
+  },
+  "rejected_reason": "Not brand-safe on frame one (player kicking a dog + pistol fire at NPCs in first 2 s, captioned threat to 'kick this dog'); blurfill with tiny facecam; Twitch burned-in subs doubled by ours; generic 'first hours' hook. avg 4.25."
 }
