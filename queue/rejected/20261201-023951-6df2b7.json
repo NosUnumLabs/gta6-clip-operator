@@ -1,0 +1,144 @@
+{
+  "id": "20261201-023951-6df2b7",
+  "account_id": "yt_main",
+  "platform": "youtube",
+  "campaign_id": "vicecast_own",
+  "campaign_url": "",
+  "submit_within_min": 0,
+  "after_post_note": "",
+  "source": "https://clips.twitch.tv/SmoggyPuzzledNightingaleDogFace-PH7o56um9APln0Wl",
+  "vod_title": "Jason finds the special yoga set",
+  "streamer": "Loserfruit",
+  "rights_ok": true,
+  "highlight": {
+    "start": 36.5,
+    "end": 46.5,
+    "score": 1.5,
+    "peak": 43.5,
+    "peak_rel": 43.5
+  },
+  "render": {
+    "start": 0.0,
+    "duration": 11.07,
+    "zoom": 1.103,
+    "layout": "blurfill"
+  },
+  "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-023951-6df2b7.mp4",
+  "hook": "This is why you don't do this in GTA 6",
+  "hook_id": "s_whyyoudont",
+  "hook_kind": "template",
+  "edit": {
+    "bounds": [
+      37.27,
+      46.62
+    ],
+    "segments": [
+      [
+        37.27,
+        46.62
+      ]
+    ],
+    "cold_open": [
+      43.0,
+      44.7
+    ],
+    "cuts": 0
+  },
+  "captions": true,
+  "caption_words": 14,
+  "caption": "This is why you don't do this in GTA 6\n\n\ud83c\udfa5 Loserfruit\n\ud83c\udfa5 Loserfruit on Twitch: twitch.tv/loserfruit\n\n#gta6 #gtavi #gaming #shorts",
+  "title": "This is why you don't do this in GTA 6 | GTA 6",
+  "disclosure_rendered": false,
+  "muted_words": 0,
+  "transcript": "each other. Wait, I, excuse me. this moment all right let's go for another one okay it's not get distracted what am i hearing right now sexy yoga you can't tell sexy yoga what the fuck don't get distracted",
+  "inspect": {
+    "letterbox": 0.0,
+    "black": 0.0,
+    "hash": [
+      9234967040495125265,
+      4556515750179692223,
+      17466485347810008798,
+      7288268735495259855,
+      7525219204257253528,
+      6875587859960491749,
+      17832001463435085712,
+      17255540710863259536,
+      11285068063059986107,
+      6140426277018075664,
+      4512142599931088073,
+      3978872868123340397
+    ],
+    "mean_db": -30.4,
+    "duration": 60.01
+  },
+  "status": "rejected",
+  "created": "2026-12-01T02:40:39.106360",
+  "checks": {
+    "no_story_spoiler": true,
+    "no_licensed_music": null,
+    "footage_rights_ok": true,
+    "disclosure_ok": true
+  },
+  "quality": 0.668,
+  "reaction_score": 0,
+  "compliance": {
+    "platform_allowed": {
+      "pass": true,
+      "why": ""
+    },
+    "campaign_window": {
+      "pass": true,
+      "why": ""
+    },
+    "source_authorized": {
+      "pass": true,
+      "why": ""
+    },
+    "duration": {
+      "pass": true,
+      "why": ""
+    },
+    "captions_present": {
+      "pass": true,
+      "why": ""
+    },
+    "transcript_safe": {
+      "pass": false,
+      "why": "explicit or hateful language in clip"
+    },
+    "title_clean": {
+      "pass": true,
+      "why": ""
+    },
+    "no_spoiler_in_title": {
+      "pass": true,
+      "why": ""
+    },
+    "title_accurate": {
+      "pass": true,
+      "why": ""
+    },
+    "unique_to_campaign": {
+      "pass": true,
+      "why": ""
+    },
+    "daily_cap": {
+      "pass": true,
+      "why": ""
+    },
+    "quality_floor": {
+      "pass": true,
+      "why": ""
+    }
+  },
+  "twitch_clip": {
+    "slug": "SmoggyPuzzledNightingaleDogFace-PH7o56um9APln0Wl",
+    "views": 533,
+    "login": "loserfruit",
+    "title": "Jason finds the special yoga set"
+  },
+  "reject_reasons": [
+    "transcript_safe: explicit or hateful language in clip",
+    "no_reaction: only 0 reaction words within 4 s of the peak"
+  ]
+}

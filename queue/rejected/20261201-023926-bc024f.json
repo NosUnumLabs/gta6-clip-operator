@@ -1,0 +1,144 @@
+{
+  "id": "20261201-023926-bc024f",
+  "account_id": "yt_main",
+  "platform": "youtube",
+  "campaign_id": "vicecast_own",
+  "campaign_url": "",
+  "submit_within_min": 0,
+  "after_post_note": "",
+  "source": "https://clips.twitch.tv/CleanHelpfulPeanutDancingBanana-Pg-rif1eFuYeFt87",
+  "vod_title": "Z",
+  "streamer": "Agent00",
+  "rights_ok": true,
+  "highlight": {
+    "start": 4.0,
+    "end": 14.0,
+    "score": 1.5,
+    "peak": 11.0,
+    "peak_rel": 11.0
+  },
+  "render": {
+    "start": 0.0,
+    "duration": 9.07,
+    "zoom": 1.101,
+    "layout": "blurfill"
+  },
+  "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-023926-bc024f.mp4",
+  "hook": "GTA 6 NPCs are something else",
+  "hook_id": "s_npcs",
+  "hook_kind": "template",
+  "edit": {
+    "bounds": [
+      8.08,
+      18.08
+    ],
+    "segments": [
+      [
+        8.08,
+        13.3
+      ],
+      [
+        14.26,
+        18.08
+      ]
+    ],
+    "cold_open": null,
+    "cuts": 1
+  },
+  "captions": true,
+  "caption_words": 11,
+  "caption": "GTA 6 NPCs are something else\n\n\ud83c\udfa5 Agent00\n\ud83c\udfa5 Agent00 on Twitch: twitch.tv/agent00\n\n#gaming #shorts #gtavi #gta6",
+  "title": "GTA 6 NPCs are something else | GTA 6",
+  "disclosure_rendered": false,
+  "muted_words": 0,
+  "transcript": "wait if I have unlimited focus would it not be easy to escape because with unlimited focus you literally can't crash we out we out",
+  "inspect": {
+    "letterbox": 0.0,
+    "black": 0.0,
+    "hash": [
+      8635983018609487406,
+      8105022943681482308,
+      16963244074119482906,
+      17569263667405835994,
+      16552400851984215238,
+      8241265109151550809,
+      17967603848131284122,
+      15254233862455707738,
+      9930687731183667416,
+      4833422539710269028,
+      7378640385828283508,
+      10642837804591932644
+    ],
+    "mean_db": -21.7,
+    "duration": 23.893
+  },
+  "status": "rejected",
+  "created": "2026-12-01T02:39:51.369536",
+  "checks": {
+    "no_story_spoiler": true,
+    "no_licensed_music": null,
+    "footage_rights_ok": true,
+    "disclosure_ok": true
+  },
+  "quality": 0.659,
+  "reaction_score": 0,
+  "compliance": {
+    "platform_allowed": {
+      "pass": true,
+      "why": ""
+    },
+    "campaign_window": {
+      "pass": true,
+      "why": ""
+    },
+    "source_authorized": {
+      "pass": true,
+      "why": ""
+    },
+    "duration": {
+      "pass": true,
+      "why": ""
+    },
+    "captions_present": {
+      "pass": true,
+      "why": ""
+    },
+    "transcript_safe": {
+      "pass": true,
+      "why": ""
+    },
+    "title_clean": {
+      "pass": true,
+      "why": ""
+    },
+    "no_spoiler_in_title": {
+      "pass": true,
+      "why": ""
+    },
+    "title_accurate": {
+      "pass": true,
+      "why": ""
+    },
+    "unique_to_campaign": {
+      "pass": true,
+      "why": ""
+    },
+    "daily_cap": {
+      "pass": true,
+      "why": ""
+    },
+    "quality_floor": {
+      "pass": true,
+      "why": ""
+    }
+  },
+  "twitch_clip": {
+    "slug": "CleanHelpfulPeanutDancingBanana-Pg-rif1eFuYeFt87",
+    "views": 590,
+    "login": "agent00",
+    "title": "Z"
+  },
+  "reject_reasons": [
+    "no_reaction: only 0 reaction words within 4 s of the peak"
+  ]
+}

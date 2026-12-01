@@ -456,3 +456,9 @@
 2026-12-01 01:22:29 [gate] reject 20261201-012131-bf3fa7 (NickEh30): spoiler: VOD title contains 'ending'
 2026-12-01 01:23:03 [gate] reject 20261201-012229-9970a9 (0072Gaming): captions_present: no clean subtitles (too little detected speech); quality_floor: quality 0.29 below floor; no_reaction: only 0 reaction words within 4 s of the peak
 2026-12-01 01:23:03 [cycle] made=0 approved=0 scheduled=0 posted=0 learned=0
+2026-12-01 02:39:26 [learner] market scan: {'scanned': 50, 'trend_terms': ['kpop', 'funny', 'indian']}
+2026-12-01 02:39:26 [clip] twitch returned 50 clips; top: ohnePixel 8163v EN, NickEh30 4501v EN, BauPenner 4081v DE, ZoReee 3055v EN, ironmouse 2768v EN
+2026-12-01 02:39:26 [clip] 2 new clips pass filters
+2026-12-01 02:39:51 [gate] reject 20261201-023926-bc024f (Agent00): no_reaction: only 0 reaction words within 4 s of the peak
+2026-12-01 02:40:39 [gate] reject 20261201-023951-6df2b7 (Loserfruit): transcript_safe: explicit or hateful language in clip; no_reaction: only 0 reaction words within 4 s of the peak
+2026-12-01 02:40:39 [cycle] made=0 approved=0 scheduled=0 posted=0 learned=0
