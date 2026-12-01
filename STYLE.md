@@ -40,3 +40,9 @@ Evidence: 1,038 GTA 6 Shorts published since launch (YouTube API), 468 streamer 
 - **Shared emotion spreads.** Watching someone react syncs viewers emotionally and drives sharing -> pick moments with a genuine, visible reaction.
 - **Sound cues tell people when to laugh.** Laugh-track research shows added laughter makes jokes rate funnier, and timing of comedic sound changes how funny a scene feels. Meme sounds ("fahh", boom, etc.) are the modern laugh track plus an in-group signal: ONE cue on the payoff, timed just after the beat; never on every beat; never a stale or explained meme; never where it reads as the streamer's own reaction (Dom's brief: don't fabricate reactions). Viewers do notice silence: clip-channel commenters complain when a meme video loses its sounds.
 - **Licensing:** meme sounds are recordings someone owns -> only royalty-free/licensed or our own recordings.
+
+## Own-channel rules (adopted Nov 30 from VI Moments' public write-up + our data)
+- Source = the most-viewed viewer-made Twitch clips in the GTA VI category (last 24 h): viewers already found the moment.
+- First frame is the punchline (cold open), 7-12 s is the sweet spot (max 20 s), no streamer reaction = no clip.
+- Credit the streamer in the caption (twitch.tv/<login>); never present it as our own gameplay.
+- Every clip is scored by the independent critic (hook, retention, shareability, cut); only avg >= 7 posts.
