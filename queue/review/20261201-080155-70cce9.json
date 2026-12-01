@@ -1,0 +1,146 @@
+{
+  "id": "20261201-080155-70cce9",
+  "account_id": "yt_main",
+  "platform": "youtube",
+  "campaign_id": "vicecast_own",
+  "campaign_url": "",
+  "submit_within_min": 0,
+  "after_post_note": "",
+  "source": "https://clips.twitch.tv/PiliablePleasantRuffBudBlast-xYKIeZA8dkyrDx8m",
+  "vod_title": "how does she always manage to do things like this",
+  "streamer": "MissMikkaa",
+  "rights_ok": true,
+  "highlight": {
+    "start": 5.5,
+    "end": 15.5,
+    "score": 1.5,
+    "peak": 12.5,
+    "peak_rel": 12.5
+  },
+  "render": {
+    "start": 0.0,
+    "duration": 9.8,
+    "zoom": 1.115,
+    "layout": "blurfill"
+  },
+  "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-080155-70cce9.mp4",
+  "hook": "Wait for it\u2026 (MissMikkaa in GTA 6)",
+  "hook_id": "s_waitforit",
+  "hook_kind": "template",
+  "edit": {
+    "bounds": [
+      6.7,
+      16.12
+    ],
+    "segments": [
+      [
+        6.7,
+        10.5
+      ],
+      [
+        11.84,
+        16.12
+      ]
+    ],
+    "cold_open": [
+      12.0,
+      13.7
+    ],
+    "cuts": 1
+  },
+  "captions": true,
+  "caption_words": 10,
+  "caption": "Wait for it\u2026 (MissMikkaa in GTA 6)\n\n\ud83c\udfa5 MissMikkaa\n\ud83c\udfa5 MissMikkaa on Twitch: twitch.tv/missmikkaa\n\n#shorts #gtavi #gaming #gta6",
+  "title": "Wait for it\u2026 (MissMikkaa in GTA 6) | GTA 6",
+  "disclosure_rendered": false,
+  "muted_words": 0,
+  "transcript": "Eek! Oh! Okay... I don't... How do I succeed in this kind of shit? What's... Like, how... I don't get it! It's always me! I'm playing... I'm out here playing rockedly, bro.",
+  "inspect": {
+    "letterbox": 0.0,
+    "black": 0.0,
+    "hash": [
+      8141099618546779727,
+      14541434694260605273,
+      1677370508024681879,
+      15465022524710438534,
+      1112261077385551375,
+      8229189171081063227,
+      7234583547385195327,
+      8427329276915202863,
+      7777618454968782342,
+      10760525305399226891,
+      12876243693053333132,
+      17822392860506181519
+    ],
+    "mean_db": -20.7,
+    "duration": 32.05
+  },
+  "status": "review",
+  "created": "2026-12-01T08:02:23.936422",
+  "checks": {
+    "no_story_spoiler": true,
+    "no_licensed_music": null,
+    "footage_rights_ok": true,
+    "disclosure_ok": true
+  },
+  "quality": 0.61,
+  "reaction_score": 1,
+  "compliance": {
+    "platform_allowed": {
+      "pass": true,
+      "why": ""
+    },
+    "campaign_window": {
+      "pass": true,
+      "why": ""
+    },
+    "source_authorized": {
+      "pass": true,
+      "why": ""
+    },
+    "duration": {
+      "pass": true,
+      "why": ""
+    },
+    "captions_present": {
+      "pass": true,
+      "why": ""
+    },
+    "transcript_safe": {
+      "pass": true,
+      "why": ""
+    },
+    "title_clean": {
+      "pass": true,
+      "why": ""
+    },
+    "no_spoiler_in_title": {
+      "pass": true,
+      "why": ""
+    },
+    "title_accurate": {
+      "pass": true,
+      "why": ""
+    },
+    "unique_to_campaign": {
+      "pass": true,
+      "why": ""
+    },
+    "daily_cap": {
+      "pass": true,
+      "why": ""
+    },
+    "quality_floor": {
+      "pass": true,
+      "why": ""
+    }
+  },
+  "twitch_clip": {
+    "slug": "PiliablePleasantRuffBudBlast-xYKIeZA8dkyrDx8m",
+    "views": 554,
+    "login": "missmikkaa",
+    "title": "how does she always manage to do things like this"
+  },
+  "value": 0.4216,
+  "review_asset": "draft:review-queue/yt_main__20261201-080155-70cce9.mp4"
+}

@@ -1,0 +1,146 @@
+{
+  "id": "20261201-080132-48194a",
+  "account_id": "yt_main",
+  "platform": "youtube",
+  "campaign_id": "vicecast_own",
+  "campaign_url": "",
+  "submit_within_min": 0,
+  "after_post_note": "",
+  "source": "https://clips.twitch.tv/FaintBumblingRuffTakeNRG-UaP9XrSH5kf0ULJt",
+  "vod_title": "Lag",
+  "streamer": "sashagrey",
+  "rights_ok": true,
+  "highlight": {
+    "start": 0.0,
+    "end": 9.5,
+    "score": 1.5,
+    "peak": 6.5,
+    "peak_rel": 6.5
+  },
+  "render": {
+    "start": 0.0,
+    "duration": 11.2,
+    "zoom": 1.063,
+    "layout": "blurfill"
+  },
+  "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-080132-48194a.mp4",
+  "hook": "\u201cBad script, huh cool boy\u201d",
+  "hook_id": "quote",
+  "hook_kind": "quote",
+  "edit": {
+    "bounds": [
+      0.0,
+      11.7
+    ],
+    "segments": [
+      [
+        0.0,
+        4.47
+      ],
+      [
+        6.0,
+        11.7
+      ]
+    ],
+    "cold_open": [
+      6.0,
+      7.7
+    ],
+    "cuts": 1
+  },
+  "captions": true,
+  "caption_words": 9,
+  "caption": "\u201cBad script, huh cool boy\u201d\n\n\ud83c\udfa5 sashagrey\n\ud83c\udfa5 sashagrey on Twitch: twitch.tv/sashagrey\n\n#gaming #gtavi #shorts #gta6",
+  "title": "sashagrey: \u201cBad script, huh cool boy\u201d | GTA 6",
+  "disclosure_rendered": false,
+  "muted_words": 0,
+  "transcript": "Very much like a bad script, huh cool boy",
+  "inspect": {
+    "letterbox": 0.0,
+    "black": 0.0,
+    "hash": [
+      11020563796762414723,
+      8570608347031309318,
+      8991703659138811659,
+      4546128254902994707,
+      6374959938940012038,
+      3969367971515516839,
+      14368214175305387021,
+      687306682487564046,
+      234683213422585543,
+      12998620462447381638,
+      15524735413620868110,
+      5505905946482476686
+    ],
+    "mean_db": -24.2,
+    "duration": 10.966667
+  },
+  "status": "review",
+  "created": "2026-12-01T08:01:55.012986",
+  "checks": {
+    "no_story_spoiler": true,
+    "no_licensed_music": null,
+    "footage_rights_ok": true,
+    "disclosure_ok": true
+  },
+  "quality": 0.562,
+  "reaction_score": 1,
+  "compliance": {
+    "platform_allowed": {
+      "pass": true,
+      "why": ""
+    },
+    "campaign_window": {
+      "pass": true,
+      "why": ""
+    },
+    "source_authorized": {
+      "pass": true,
+      "why": ""
+    },
+    "duration": {
+      "pass": true,
+      "why": ""
+    },
+    "captions_present": {
+      "pass": true,
+      "why": ""
+    },
+    "transcript_safe": {
+      "pass": true,
+      "why": ""
+    },
+    "title_clean": {
+      "pass": true,
+      "why": ""
+    },
+    "no_spoiler_in_title": {
+      "pass": true,
+      "why": ""
+    },
+    "title_accurate": {
+      "pass": true,
+      "why": ""
+    },
+    "unique_to_campaign": {
+      "pass": true,
+      "why": ""
+    },
+    "daily_cap": {
+      "pass": true,
+      "why": ""
+    },
+    "quality_floor": {
+      "pass": true,
+      "why": ""
+    }
+  },
+  "twitch_clip": {
+    "slug": "FaintBumblingRuffTakeNRG-UaP9XrSH5kf0ULJt",
+    "views": 599,
+    "login": "sashagrey",
+    "title": "Lag"
+  },
+  "value": 0.7057,
+  "review_asset": "draft:review-queue/yt_main__20261201-080132-48194a.mp4"
+}

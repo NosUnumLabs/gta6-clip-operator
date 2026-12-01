@@ -1,0 +1,142 @@
+{
+  "id": "20261201-080100-ae98c6",
+  "account_id": "yt_main",
+  "platform": "youtube",
+  "campaign_id": "vicecast_own",
+  "campaign_url": "",
+  "submit_within_min": 0,
+  "after_post_note": "",
+  "source": "https://clips.twitch.tv/AbnegateFlaccidVampireBuddhaBar-1gY5cc6NENFtWGma",
+  "vod_title": "Lily let her guard down at the worst moment",
+  "streamer": "lilypichu",
+  "rights_ok": true,
+  "highlight": {
+    "start": 14.0,
+    "end": 24.0,
+    "score": 2.258,
+    "peak": 21.0,
+    "peak_rel": 21.0
+  },
+  "render": {
+    "start": 0.0,
+    "duration": 9.53,
+    "zoom": 1.035,
+    "layout": "blurfill"
+  },
+  "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-080100-ae98c6.mp4",
+  "hook": "\u201cDo I have to abandon this house?\u201d",
+  "hook_id": "quote",
+  "hook_kind": "quote",
+  "edit": {
+    "bounds": [
+      17.18,
+      25.01
+    ],
+    "segments": [
+      [
+        17.18,
+        25.01
+      ]
+    ],
+    "cold_open": [
+      20.5,
+      22.2
+    ],
+    "cuts": 0
+  },
+  "captions": true,
+  "caption_words": 13,
+  "caption": "\u201cDo I have to abandon this house?\u201d\n\n\ud83c\udfa5 lilypichu\n\ud83c\udfa5 lilypichu on Twitch: twitch.tv/lilypichu\n\n#shorts #gaming #gtavi #gta6",
+  "title": "lilypichu: \u201cDo I have to abandon this house?\u201d | GTA 6",
+  "disclosure_rendered": false,
+  "muted_words": 0,
+  "transcript": "No, no, don't come here. I'll call you. I'm just stressed. I'm stressed. Oh, fuck. That was... this is really stressful. Am I free now? Oh, wait. I got... do I have to abandon this house? I... I... I... I have to go pee. I think I almost pissed myself. Sorry. I'll be right back.",
+  "inspect": {
+    "letterbox": 0.0,
+    "black": 0.0,
+    "hash": [
+      3182969796020317029,
+      11298649419318634522,
+      10439467977317290002,
+      10633940579052505419,
+      10036898879108925139,
+      6474304188263961624,
+      14828461895439163683,
+      3527116969261275663,
+      3527116969263372815,
+      4103577721566796303,
+      4103577721566796303,
+      3527116969261275663
+    ],
+    "mean_db": -23.2,
+    "duration": 40.816667
+  },
+  "status": "review",
+  "created": "2026-12-01T08:01:32.413490",
+  "checks": {
+    "no_story_spoiler": true,
+    "no_licensed_music": null,
+    "footage_rights_ok": true,
+    "disclosure_ok": true
+  },
+  "quality": 0.772,
+  "reaction_score": 3,
+  "compliance": {
+    "platform_allowed": {
+      "pass": true,
+      "why": ""
+    },
+    "campaign_window": {
+      "pass": true,
+      "why": ""
+    },
+    "source_authorized": {
+      "pass": true,
+      "why": ""
+    },
+    "duration": {
+      "pass": true,
+      "why": ""
+    },
+    "captions_present": {
+      "pass": true,
+      "why": ""
+    },
+    "transcript_safe": {
+      "pass": true,
+      "why": ""
+    },
+    "title_clean": {
+      "pass": true,
+      "why": ""
+    },
+    "no_spoiler_in_title": {
+      "pass": true,
+      "why": ""
+    },
+    "title_accurate": {
+      "pass": true,
+      "why": ""
+    },
+    "unique_to_campaign": {
+      "pass": true,
+      "why": ""
+    },
+    "daily_cap": {
+      "pass": true,
+      "why": ""
+    },
+    "quality_floor": {
+      "pass": true,
+      "why": ""
+    }
+  },
+  "twitch_clip": {
+    "slug": "AbnegateFlaccidVampireBuddhaBar-1gY5cc6NENFtWGma",
+    "views": 1382,
+    "login": "lilypichu",
+    "title": "Lily let her guard down at the worst moment"
+  },
+  "value": 0.6319,
+  "review_asset": "draft:review-queue/yt_main__20261201-080100-ae98c6.mp4"
+}
