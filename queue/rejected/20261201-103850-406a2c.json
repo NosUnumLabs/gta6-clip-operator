@@ -50,7 +50,7 @@
   },
   "captions": true,
   "caption_words": 13,
-  "caption": "Chat lost it at this part\n\n\ud83c\udfa5 Swagg\n\ud83c\udfa5 Swagg on Twitch: twitch.tv/swagg\n\n#gaming #gta6 #gtavi #shorts",
+  "caption": "Chat lost it at this part\n\n🎥 Swagg\n🎥 Swagg on Twitch: twitch.tv/swagg\n\n#gaming #gta6 #gtavi #shorts",
   "title": "Chat lost it at this part | GTA 6",
   "disclosure_rendered": false,
   "muted_words": 0,
@@ -75,7 +75,7 @@
     "mean_db": -32.7,
     "duration": 20.928
   },
-  "status": "review",
+  "status": "rejected",
   "created": "2026-12-01T10:39:36.042903",
   "checks": {
     "no_story_spoiler": true,
@@ -142,5 +142,21 @@
     "title": "dont drive slow"
   },
   "value": 0.6871,
-  "review_asset": "draft:review-queue/yt_main__20261201-103850-406a2c.mp4"
+  "review_asset": "draft:review-queue/yt_main__20261201-103850-406a2c.mp4",
+  "critic": {
+    "hook": 5,
+    "retention": 6,
+    "shareability": 5,
+    "cut": 4,
+    "avg": 5.0,
+    "fixes": [
+      "Cold open on the gate crash (~4.5-6 s of the render, when the car smashes through the gate) instead of the bloody aftermath at the pillar - frame one currently shows a masked woman with a gun next to blood splatter and a red damage vignette, which reads as violence, not the joke",
+      "Use the STYLE.md 50/50 split: facecam (Swagg + co-streamer) on top, gameplay below - blurfill again shrinks the game to ~1/3 of the frame and the faces to a thumbnail, so the reaction is invisible",
+      "Move captions onto the face/game seam; they sit in the blurred band",
+      "Cut ~2 s after the final 'no' (~11.5-12 s); the last frames are the character stumbling with no new beat",
+      "Drop the template hook 'Chat lost it at this part'; a banner like 'Swagg says don't drive slow, then crashes through a gate in GTA 6' sets up the incongruity",
+      "inspect.duration (20.9 s) disagrees with the rendered file (14.1 s) - fix the field so the length check uses the real output"
+    ]
+  },
+  "rejected_reason": "avg 5.0 (hook 5, retention 6, shareability 5, cut 4): blurfill layout with thumbnail-size facecam hides the reaction; frame one is bloody crash aftermath with a gun instead of the punchline; template hook."
 }

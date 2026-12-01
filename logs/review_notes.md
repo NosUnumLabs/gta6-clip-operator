@@ -34,3 +34,7 @@
 - 20261201-080132-48194a REJECT (avg 2.75): sashagrey - no moment: 11 s of driving, no event or reaction (reaction_score 1); Twitch burned-in subs duplicated by ours and disagreeing ("Pool boy plumber" vs our text); meaningless quote hook.
 - 20261201-080155-70cce9 REJECT (avg 4.25): MissMikkaa - mishap (truck into tree ~2 s) not on frame one; double captions (burned-in Twitch subs); radio-wheel overlay + jump cut; generic "Wait for it..." hook; blurfill.
 - SYSTEMIC: 3/3 again rendered layout=blurfill (gameplay ~1/3 of frame, face a small inset) despite the prior run's note; 2/3 have Twitch burned-in subtitles doubled by our captions; quality_floor lets reaction_score=1 clips through; cold_open not placed on the punchline. Opened an issue for blurfill + burned-in subs.
+
+## 2026-12-01 run 3: 0 approved, 1 rejected (vicecast_own)
+- 20261201-103850-406a2c REJECT (avg 5.0): Swagg "don't drive slow" -> crash through a gate is a decent moment, but blurfill again (game ~1/3 of frame, faces a thumbnail so the reaction is invisible); frame one is bloody pillar aftermath + gun + red damage tint, not the gate crash; template hook "Chat lost it at this part". Re-cut: cold open on the gate crash, 50/50 split, end ~2 s after the last "no".
+- SYSTEMIC: blurfill still the own-channel layout (issue already open); `inspect.duration` reports 20.9 s for a 14.1 s render (source length, not output) - length compliance may be checking the wrong number.
