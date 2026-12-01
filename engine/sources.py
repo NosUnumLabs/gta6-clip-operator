@@ -65,7 +65,10 @@ def twitch_top_clips(game, period="LAST_DAY", first=50):
     r = requests.post(TWITCH_GQL, json={"query": q, "variables": {"g": game, "n": first}},
                       headers={"Client-Id": TWITCH_CLIENT_ID}, timeout=30)
     r.raise_for_status()
-    game_ = (r.json().get("data") or {}).get("game") or {}
+    js = r.json()
+    if js.get("errors") or not (js.get("data") or {}).get("game"):
+        raise RuntimeError(f"twitch gql: {str(js)[:300]}")
+    game_ = js["data"]["game"]
     out = []
     for e in ((game_.get("clips") or {}).get("edges") or []):
         n = e["node"]

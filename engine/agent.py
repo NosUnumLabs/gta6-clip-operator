@@ -125,7 +125,15 @@ def _produce_clips(cfg, L, camp, accounts, work, made0):
     """Own-channel track: viewer-made Twitch clips (top of the GTA VI category) -> short,
     punchline-first Shorts. Viewers already found the moment; we find its exact peak and recut."""
     made = 0
+    try:
+        src = camp["sources"][0]
+        allc = sources.twitch_top_clips(src["url"].split(":", 1)[1], src.get("period", "LAST_DAY"))
+        log(cfg, f"[clip] twitch returned {len(allc)} clips; top: "
+                 + ", ".join(f"{c['streamer']} {c['views']}v {c.get('language')}" for c in allc[:5]))
+    except Exception as e:
+        log(cfg, f"[clip] twitch listing failed: {e}")
     items = sources.new_vods(camp)
+    log(cfg, f"[clip] {len(items)} new clips pass filters")
     items.sort(key=lambda v: -v.get("views", 0))
     for vod in items[: camp.get("max_items_per_cycle", 8)]:
         tag = new_id()
