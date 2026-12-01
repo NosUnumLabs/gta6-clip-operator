@@ -101,7 +101,7 @@ def gates(job, insp, cfg, history_hashes, campaign):
     if insp["mean_db"] < -50:
         reasons.append("technical: near-silent audio")
     d = cfg["detection"]
-    if not (d["min_clip_s"] - 2 <= insp["duration"] <= d["max_clip_s"] + 6):
+    if not campaign.get("own_channel") and not (d["min_clip_s"] - 2 <= insp["duration"] <= d["max_clip_s"] + 6):
         reasons.append(f"technical: duration {insp['duration']:.1f}s out of range")
     if job["highlight"]["score"] < ar["min_highlight_score"]:
         reasons.append(f"quality: highlight score {job['highlight']['score']} < floor")

@@ -95,6 +95,7 @@ campaigns:
   cold_open_min_lead: 3      # first frame = the punchline
   max_posts_per_day: 4
   max_items_per_cycle: 8
+  min_reaction_words: 1      # viewers already picked these moments
   sources:
   - name: Twitch GTA VI top clips
     url: 'twitch-top-clips:Grand Theft Auto VI'

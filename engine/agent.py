@@ -318,7 +318,7 @@ def _render_job(cfg, L, camp, acc, vod, sec, clip, insp, tag):
     job["reaction_score"] = react
     if cfg.get("quality", {}).get("slur_policy", "skip") == "skip" and any(edit.is_slur(w[2]) for w in cut_words):
         fails.append("slur_in_clip (slur_policy: skip)")
-    if react < cfg["autoreview"].get("min_reaction_words", 2):
+    if react < camp.get("min_reaction_words", cfg["autoreview"].get("min_reaction_words", 2)):
         fails.append(f"no_reaction: only {react} reaction words within 4 s of the peak")
     job["compliance"] = checklist
     job["_compliance_fail"] = fails
