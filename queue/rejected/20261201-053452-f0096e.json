@@ -1,0 +1,140 @@
+{
+  "id": "20261201-053452-f0096e",
+  "account_id": "yt_main",
+  "platform": "youtube",
+  "campaign_id": "vicecast_own",
+  "campaign_url": "",
+  "submit_within_min": 0,
+  "after_post_note": "",
+  "source": "https://clips.twitch.tv/AffluentFamousPuppyVoHiYo-PXDrib_LcagVmLnx",
+  "vod_title": "mission went well",
+  "streamer": "parkenharbor",
+  "rights_ok": true,
+  "highlight": {
+    "start": 4.0,
+    "end": 14.0,
+    "score": 2.647,
+    "peak": 11.0,
+    "peak_rel": 11.0
+  },
+  "render": {
+    "start": 0.0,
+    "duration": 7.0,
+    "zoom": 1.082,
+    "layout": "blurfill"
+  },
+  "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261201-053452-f0096e.mp4",
+  "hook": "parkenharbor's reaction to GTA 6 \ud83d\ude2d",
+  "hook_id": "s_reaction",
+  "hook_kind": "template",
+  "edit": {
+    "bounds": [
+      27.1,
+      34.1
+    ],
+    "segments": [
+      [
+        27.1,
+        34.1
+      ]
+    ],
+    "cold_open": null,
+    "cuts": 0
+  },
+  "captions": true,
+  "caption_words": 10,
+  "caption": "parkenharbor's reaction to GTA 6 \ud83d\ude2d\n\n\ud83c\udfa5 parkenharbor\n\ud83c\udfa5 parkenharbor on Twitch: twitch.tv/parkenharbor\n\n#gta6 #shorts #gaming #gtavi",
+  "title": "parkenharbor's reaction to GTA 6 \ud83d\ude2d | GTA 6",
+  "disclosure_rendered": false,
+  "muted_words": 0,
+  "transcript": "Why is he shooting me? Oh my think the mission's failed, can I just reset? I don't think I'll catch up to -",
+  "inspect": {
+    "letterbox": 0.097,
+    "black": 0.0,
+    "hash": [
+      11283941192974847214,
+      8077852826181365193,
+      15804049660697822893,
+      17361641412419711224,
+      6042986275001057183,
+      18157950747604418559,
+      13519734608812281807,
+      3009743407289256136,
+      17210174871274149004,
+      7125365735352376039,
+      17722141384658613746,
+      11292691998741294823
+    ],
+    "mean_db": -21.3,
+    "duration": 46.421
+  },
+  "status": "rejected",
+  "created": "2026-12-01T05:35:29.035508",
+  "checks": {
+    "no_story_spoiler": true,
+    "no_licensed_music": null,
+    "footage_rights_ok": true,
+    "disclosure_ok": true
+  },
+  "quality": 0.817,
+  "reaction_score": 0,
+  "compliance": {
+    "platform_allowed": {
+      "pass": true,
+      "why": ""
+    },
+    "campaign_window": {
+      "pass": true,
+      "why": ""
+    },
+    "source_authorized": {
+      "pass": true,
+      "why": ""
+    },
+    "duration": {
+      "pass": true,
+      "why": ""
+    },
+    "captions_present": {
+      "pass": true,
+      "why": ""
+    },
+    "transcript_safe": {
+      "pass": true,
+      "why": ""
+    },
+    "title_clean": {
+      "pass": true,
+      "why": ""
+    },
+    "no_spoiler_in_title": {
+      "pass": true,
+      "why": ""
+    },
+    "title_accurate": {
+      "pass": true,
+      "why": ""
+    },
+    "unique_to_campaign": {
+      "pass": true,
+      "why": ""
+    },
+    "daily_cap": {
+      "pass": true,
+      "why": ""
+    },
+    "quality_floor": {
+      "pass": true,
+      "why": ""
+    }
+  },
+  "twitch_clip": {
+    "slug": "AffluentFamousPuppyVoHiYo-PXDrib_LcagVmLnx",
+    "views": 524,
+    "login": "parkenharbor",
+    "title": "mission went well"
+  },
+  "reject_reasons": [
+    "no_reaction: only 0 reaction words within 4 s of the peak"
+  ]
+}

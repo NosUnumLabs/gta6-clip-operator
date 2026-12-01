@@ -473,3 +473,7 @@
 2026-12-01 04:40:15 [gate] reject 20261201-043940-c5f863 (NickEh30): no_reaction: only 0 reaction words within 4 s of the peak
 2026-12-01 04:41:10 [gate] reject 20261201-044015-040136 (CohhCarnage): cutscene: letterbox on 89% of frames; quality_floor: quality 0.25 below floor
 2026-12-01 04:41:10 [cycle] made=0 approved=0 scheduled=0 posted=0 learned=0
+2026-12-01 05:34:51 [clip] twitch returned 50 clips; top: ohnePixel 8756v EN, BauPenner 4334v DE, ZoReee 3090v EN, ironmouse 2973v EN, HappyDies 2314v RU
+2026-12-01 05:34:52 [clip] 1 new clips pass filters
+2026-12-01 05:35:29 [gate] reject 20261201-053452-f0096e (parkenharbor): no_reaction: only 0 reaction words within 4 s of the peak
+2026-12-01 05:35:29 [cycle] made=0 approved=0 scheduled=0 posted=0 learned=0
