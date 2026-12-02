@@ -1,0 +1,139 @@
+{
+  "id": "20261202-012801-e49307",
+  "account_id": "yt_main",
+  "platform": "youtube",
+  "campaign_id": "vicecast_own",
+  "campaign_url": "",
+  "submit_within_min": 0,
+  "after_post_note": "",
+  "source": "https://clips.twitch.tv/HeadstrongSmilingChickpeaDancingBanana-AVYBurKX1mjFOYyA",
+  "vod_title": "viewer unboxing kid baby pregnant",
+  "streamer": "ohnePixel",
+  "rights_ok": true,
+  "highlight": {
+    "start": 0.0,
+    "end": 6.0,
+    "score": 1.5,
+    "peak": 3.0,
+    "peak_rel": 3.0
+  },
+  "render": {
+    "start": 0.0,
+    "duration": 9.27,
+    "zoom": 1.094,
+    "layout": "blurfill"
+  },
+  "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261202-012801-e49307.mp4",
+  "hook": "Wait for it\u2026 (ohnePixel in GTA 6)",
+  "hook_id": "s_waitforit",
+  "hook_kind": "template",
+  "edit": {
+    "bounds": [
+      0.0,
+      9.26
+    ],
+    "segments": [
+      [
+        0.0,
+        9.26
+      ]
+    ],
+    "cold_open": null,
+    "cuts": 0
+  },
+  "captions": true,
+  "caption_words": 24,
+  "caption": "Wait for it\u2026 (ohnePixel in GTA 6)\n\n\ud83c\udfa5 ohnePixel\n\ud83c\udfa5 ohnePixel on Twitch: twitch.tv/ohnepixel\n\n#gtavi #gaming #shorts #gta6",
+  "title": "Wait for it\u2026 (ohnePixel in GTA 6) | GTA 6",
+  "disclosure_rendered": false,
+  "muted_words": 0,
+  "transcript": "It still hurts I listen. Mmm. Oh shit watching you from the hospital waiting for my baby to get out of me Wait, what? You're unboxing it my man sleeping like a pig right now. I'm ready for the stream. Yo fuzas Hey, good luck. I hope everything goes well. Um We're proud of you. That's uh She's a lot of a you got this you got this you got this don't be scared Don't be scared. Don't be scared. There's millions millions unboxing something every day. You feel me whether it's CS Whether it's in real life. Um, you got this shit. You got this shit Well, she doesn't seem scared",
+  "inspect": {
+    "letterbox": 0.0,
+    "black": 0.0,
+    "hash": [
+      8647509574071362186,
+      7210281234759471248,
+      3752642052904489104,
+      3752642190881345680,
+      1446799593446625424,
+      1446816635876810912,
+      3760523351103426704,
+      8363202169202299024,
+      8372244570009014416,
+      8363202738287562896,
+      8363202188269605024,
+      8372209387524362400
+    ],
+    "mean_db": -21.1,
+    "duration": 37.674
+  },
+  "status": "review",
+  "created": "2026-12-02T01:28:20.855414",
+  "checks": {
+    "no_story_spoiler": true,
+    "no_licensed_music": null,
+    "footage_rights_ok": true,
+    "disclosure_ok": true
+  },
+  "quality": 0.753,
+  "reaction_score": 1,
+  "compliance": {
+    "platform_allowed": {
+      "pass": true,
+      "why": ""
+    },
+    "campaign_window": {
+      "pass": true,
+      "why": ""
+    },
+    "source_authorized": {
+      "pass": true,
+      "why": ""
+    },
+    "duration": {
+      "pass": true,
+      "why": ""
+    },
+    "captions_present": {
+      "pass": true,
+      "why": ""
+    },
+    "transcript_safe": {
+      "pass": true,
+      "why": ""
+    },
+    "title_clean": {
+      "pass": true,
+      "why": ""
+    },
+    "no_spoiler_in_title": {
+      "pass": true,
+      "why": ""
+    },
+    "title_accurate": {
+      "pass": true,
+      "why": ""
+    },
+    "unique_to_campaign": {
+      "pass": true,
+      "why": ""
+    },
+    "daily_cap": {
+      "pass": true,
+      "why": ""
+    },
+    "quality_floor": {
+      "pass": true,
+      "why": ""
+    }
+  },
+  "twitch_clip": {
+    "slug": "HeadstrongSmilingChickpeaDancingBanana-AVYBurKX1mjFOYyA",
+    "views": 501,
+    "login": "ohnepixel",
+    "title": "viewer unboxing kid baby pregnant"
+  },
+  "value": 0.7671,
+  "review_asset": "draft:review-queue/yt_main__20261202-012801-e49307.mp4"
+}
