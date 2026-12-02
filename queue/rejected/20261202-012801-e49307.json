@@ -24,7 +24,7 @@
     "layout": "blurfill"
   },
   "file": "/home/runner/work/gta6-clip-operator/gta6-clip-operator/output/yt_main__20261202-012801-e49307.mp4",
-  "hook": "Wait for it\u2026 (ohnePixel in GTA 6)",
+  "hook": "Wait for it… (ohnePixel in GTA 6)",
   "hook_id": "s_waitforit",
   "hook_kind": "template",
   "edit": {
@@ -43,8 +43,8 @@
   },
   "captions": true,
   "caption_words": 24,
-  "caption": "Wait for it\u2026 (ohnePixel in GTA 6)\n\n\ud83c\udfa5 ohnePixel\n\ud83c\udfa5 ohnePixel on Twitch: twitch.tv/ohnepixel\n\n#gtavi #gaming #shorts #gta6",
-  "title": "Wait for it\u2026 (ohnePixel in GTA 6) | GTA 6",
+  "caption": "Wait for it… (ohnePixel in GTA 6)\n\n🎥 ohnePixel\n🎥 ohnePixel on Twitch: twitch.tv/ohnepixel\n\n#gtavi #gaming #shorts #gta6",
+  "title": "Wait for it… (ohnePixel in GTA 6) | GTA 6",
   "disclosure_rendered": false,
   "muted_words": 0,
   "transcript": "It still hurts I listen. Mmm. Oh shit watching you from the hospital waiting for my baby to get out of me Wait, what? You're unboxing it my man sleeping like a pig right now. I'm ready for the stream. Yo fuzas Hey, good luck. I hope everything goes well. Um We're proud of you. That's uh She's a lot of a you got this you got this you got this don't be scared Don't be scared. Don't be scared. There's millions millions unboxing something every day. You feel me whether it's CS Whether it's in real life. Um, you got this shit. You got this shit Well, she doesn't seem scared",
@@ -68,7 +68,7 @@
     "mean_db": -21.1,
     "duration": 37.674
   },
-  "status": "review",
+  "status": "rejected",
   "created": "2026-12-02T01:28:20.855414",
   "checks": {
     "no_story_spoiler": true,
@@ -135,5 +135,20 @@
     "title": "viewer unboxing kid baby pregnant"
   },
   "value": 0.7671,
-  "review_asset": "draft:review-queue/yt_main__20261202-012801-e49307.mp4"
+  "review_asset": "draft:review-queue/yt_main__20261202-012801-e49307.mp4",
+  "critic": {
+    "hook": 2,
+    "retention": 2,
+    "shareability": 2,
+    "cut": 3,
+    "avg": 2.25,
+    "fixes": [
+      "Skip source: no GTA 6 gameplay - ohnePixel reading Twitch chat/donation messages at his desk (Twitch category != gameplay); add a gameplay-presence check (game-frame classifier or HUD/minimap detection) before rendering own-channel clips",
+      "Topic is a real viewer's childbirth/hospital message - personal, not a GTA moment; title 'in GTA 6' would be inaccurate",
+      "Clip ends at 9.3 s before any payoff ('she doesn't seem scared' never reached); blurfill layout with face a small inset",
+      "Generic template hook 's_waitforit' - replace with a specific situation banner"
+    ]
+  },
+  "rejected_reason": "Off-game: ohnePixel reading Twitch chat (viewer's hospital/baby message), no GTA 6 gameplay on screen; title 'in GTA 6' inaccurate; no payoff within the cut; template hook.",
+  "rejected_at": 1796177651
 }

@@ -53,3 +53,7 @@
 - 20261201-174051-243ba1 REJECT (avg 1.75): CohhCarnage - story cutscene (Todd dialogue subtitle) with no visible reaction, then ~4.5 s pause-map dead air under a frozen "OFF OH" caption; quote hook; reaction_score 1.
 - 20261201-174127-f84b40 REJECT (avg 3.0): BanksAtkin bank "glitch" not visible on screen; frame one = armed robber over downed NPCs; caption "RIGHT THERE'S" frozen ~4.5 s, last 3.5 s uncaptioned; flat reaction, tiny face; template hook.
 - SYSTEMIC: 3/3 blurfill again (issue #2). Edit timing: 2/3 renders are exactly 7.0 s (min length) and end mid-sentence; caption renderer freezes a word pair over later speech/dead air (2/3, also a57c50 last run). No cutscene/pause-map detection. quality_floor still passes reaction_score 1. Opened issue for edit window + caption freeze.
+
+## 2026-12-02 run: 0 approved, 1 rejected (vicecast_own)
+- 20261202-012801-e49307 REJECT (avg 2.25): Off-game - ohnePixel at his desk reading Twitch chat/a viewer's hospital-baby message, no GTA 6 gameplay; title "in GTA 6" inaccurate; 9.3 s cut ends before any payoff; blurfill; template "Wait for it..." hook.
+- SYSTEMIC: second off-game ohnePixel clip from the GTA VI Twitch category (after 9db530) - own-channel source picker still has no gameplay-presence check; vod_title keywords ("unboxing kid baby pregnant") could also pre-filter non-game clips.
